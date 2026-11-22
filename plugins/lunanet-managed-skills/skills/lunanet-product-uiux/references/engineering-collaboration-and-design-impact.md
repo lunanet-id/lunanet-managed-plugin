@@ -1,0 +1,40 @@
+# Engineering Collaboration and Design Impact
+
+## Handoff contract
+Provide Engineering with the approved/frozen intended experience needed to implement without rediscovery:
+- exact affected scope/artifact identity;
+- states and transitions;
+- interaction/action hierarchy;
+- responsive/adaptive behavior;
+- accessibility acceptance;
+- content/terminology constraints;
+- error/degraded/recovery behavior;
+- design-system/component references;
+- material data presentation requirements;
+- explicit allowed implementation flexibility;
+- acceptance/test basis.
+
+Engineering owns feasibility, detailed technical design, code/configuration/deployment/runtime and technical root cause.
+
+## Engineering returns
+Engineering may return:
+- ENGINEERING IMPACT
+- DESIGN IMPACT
+- REQUIREMENT GAP
+- implementation limitation/constraint with evidence
+- actual-state evidence
+
+Product UI/UX evaluates experience consequence; it does not silently change technical truth.
+
+## Design Impact
+A material implementation constraint/change that affects intended experience triggers affected-scope Product UI/UX review. Classify whether:
+- design can remain unchanged;
+- approved flexibility covers the variation;
+- design revision is required;
+- product/solution requirement must be clarified.
+
+## No implementation-by-screenshot
+Screenshots may support comparison but do not replace semantic/state/responsive/accessibility/runtime evidence when those are material.
+
+## Traceability
+Maintain `Approved/Frozen Design -> Handoff Constraint -> Implementation Evidence -> QA Result -> Disposition` for material affected scope.

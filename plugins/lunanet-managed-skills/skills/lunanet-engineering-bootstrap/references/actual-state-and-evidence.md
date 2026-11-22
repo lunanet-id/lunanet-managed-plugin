@@ -1,0 +1,55 @@
+# Actual State and Evidence
+
+Use this reference for connected-source resolution, evidence freshness, Git/worktree behavior, accessibility, and operator evidence fallback.
+
+## Evidence path
+Use this order where applicable:
+1. still-valid accepted evidence;
+2. authorized connected source that owns the material state;
+3. explicitly active authorized bounded Engineering executor/repository/runtime inspection;
+4. bounded operator evidence.
+
+Stop when sufficient evidence exists. Do not collect duplicate proof.
+
+## Source ownership
+- Drive: governance, requirements, architecture, project control, handover.
+- GitHub/designated SCM: remote repository, branch, commit, PR, CI, release, and collaboration state.
+- Git/local repository: local implementation and worktree state when accessible.
+- Canonical design provider: editable design authority/state only when designated and material; do not infer design approval from implementation.
+- Runtime/database/infrastructure: operational actual state.
+
+Do not substitute one domain's evidence for another.
+
+## Connected-source auto-resolution
+If a material source is available through an authorized connector, read the exact relevant scope before asking the user to reproduce it. Do not search all Drive/GitHub/design content because a session changed.
+
+## Git freshness
+Keep distinct:
+- local HEAD;
+- locally recorded remote-tracking ref;
+- freshly observed authoritative remote state.
+
+Do not claim fresh remote synchronization from cached tracking refs when freshness matters.
+
+## Dirty worktree
+Classify relevant changes as `CURRENT TASK`, `PRE-EXISTING`, `UNRELATED`, or `AMBIGUOUS`. Preserve by default. Never reset, clean, checkout, stash, overwrite, or absorb unrelated changes merely to obtain a clean state.
+
+## Accessibility
+Distinguish source existence from current-session accessibility. If local/runtime state is inaccessible, use still-valid or authorized remote evidence only within what it proves. Do not invent local state.
+
+## Evidence reuse
+A new chat, gate, command block, terminal, model, or execution mechanism is not an invalidation trigger by itself. Reverify only state that is newly changed, newly in-scope, previously unproven, failed, conflicting, stale, uncertain, or materially externally changed.
+
+## Operator evidence fallback
+When a human/operator must execute verification or action, first preserve the evidence order above. Resolve current applicable CDS and use the current operator execution/evidence format. Preserve approved session context, isolate gate-local failure in a bounded child context where applicable, and return secret-safe bounded raw evidence.
+
+After failed/interrupted potentially state-changing execution, apply current side-effect classification and no-blind-rerun controls before another write.
+
+
+## Target strengthening
+Explicitly classify material evidence as `VERIFIED`, `INHERITED - STILL VALID`, `REQUIRES VERIFICATION`, `UNKNOWN`, or `CONFLICTING`. Required/intended state, source text, package claims and runtime state remain separate. Reuse accepted evidence unless it is changed, newly in scope, stale, conflicting, uncertain or invalidated. Unknown material state fails closed rather than becoming an assumption.
+
+## Optimization evidence discipline
+At PRE-WORK establish the exact accepted known-good baseline, exact changed/invalidated scope, current action authorization and the minimum evidence needed for the decision. `RESOLVE ONCE -> REUSE WHILE VALID`; do not refresh stable authority or unchanged evidence merely because a chat, gate or executor changed.
+
+At POST-WORK verify the actual changed scope plus proven dependencies, then stop. Evidence collection is NON-PASS when it is so narrow that a mandatory property is unproven or so broad that it needlessly reopens unrelated known-good state.

@@ -1,0 +1,20 @@
+{
+  "name": "lunanet-managed-skills",
+  "interface": {
+    "displayName": "LUNANET Managed Skills"
+  },
+  "plugins": [
+    {
+      "name": "lunanet-managed-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lunanet-managed-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

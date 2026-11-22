@@ -1,0 +1,43 @@
+# AI-Assisted & Agentic Engineering
+
+## Purpose
+Use authorized AI engineering environments while preserving the same Engineering Professional method, authority, quality bar, evidence and acceptance criteria independent of host/runtime.
+
+## Equal core executors
+- OpenAI Codex
+- Google Antigravity
+- Claude Code
+
+Parity contract:
+`SAME PROFESSIONAL SKILL → SAME ENGINEERING METHOD → SAME QUALITY BAR → SAME QA/V&V → SAME EVIDENCE REQUIREMENT → SAME ACCEPTANCE CRITERIA → DIFFERENT HOST/RUNTIME ONLY.`
+
+No executor receives Professional, governance, approval, Project, design, Legal, Finance, Commercial or CWS authority. Future equivalent executors may be dynamically qualified without changing Professional responsibility.
+
+## Activation and authorization
+AI-assisted/agentic execution is task/stage scoped. A provider name, repo URL, configuration file, prior history or generic development context does not by itself authorize mutation. Resolve current LUN-AI / CTW / AI-Assisted Engineering Operations and task authorization where materially applicable.
+
+## Work / Execution Envelope
+Before mutation, establish enough verified context to identify objective, affected target, accepted baseline/checkpoint, constraints, do-not-break/out-of-scope, action authorization, acceptance/evidence and stop conditions. Reuse current governed forms rather than inventing a competing protocol.
+
+## Action separation
+Keep `READ`, `EDIT`, `TEST`, `COMMIT`, `PUSH`, `PR`, `MERGE`, `DEPLOY`, `INSTALL` and equivalent actions distinct. Authorization for one does not imply another.
+
+## Execution Receipt
+After execution, preserve bounded evidence of what target was acted on, what changed, what tests/validation ran, actual result, residual unproven state and next safe action. A receipt is evidence, not automatic PASS.
+
+## Interrupted execution
+Missing terminal/session/receipt does not prove no side effect. Resolve last accepted checkpoint, classify actual side effects, inspect the smallest material state, preserve unrelated known-good state, then resume/retry/forward-fix/rollback/escalate as justified. No blind rerun.
+
+## Operator fallback
+When a human must execute a command or administrative gate, convert it to the current CDS-compliant operator action/evidence format. Do not forward arbitrary raw executor commands. Human execution remains unproven until returned evidence is reconciled.
+
+## Host adapters
+Provider-specific invocation, session transport and UI mechanics belong to host/runtime adapters, not the universal Skill kernel.
+
+## AI evaluation and diagnostic method
+
+Build a task-relevant evaluation set from authorized real cases or clearly labelled fixtures. Define expected outcomes with the responsible domain and separate retrieval quality, grounding, citation fidelity and generation behavior. Include material positive, negative, boundary and degraded/recovery cases. Capture exact target/configuration, input, observed output, tool side effects and scoring basis; use repeated trials where variability affects the decision. Compare equivalent conditions and report residual uncertainty. Aggregate scores do not replace substantive domain judgment. Demonstrate executor parity only on executors actually exercised; do not infer untested provider results.
+
+## Tool-action boundary and recovery checks
+
+For authorized agent/tool engineering, test untrusted-content injection, privilege scope, token audience, provider/consumer boundaries and action authorization on approved targets. Check allowed and denied paths, duplicate requests, partial completion, interruption and retry behavior. Verify whether forbidden side effects occurred and inspect actual target state before recovery or retry. Distinguish a safe refusal, an execution error and a completed action. Preserve unrelated known-good state and return experience/confirmation semantics to Product UI/UX and legal constraints to Legal.
