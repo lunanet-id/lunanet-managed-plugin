@@ -1,0 +1,17 @@
+# Release-control record for the managed-skills bundle (schema_version 1, flat fields).
+# Flat key: value pairs per baseline entry so that tests/validate-derivative-pins.ps1 can read it without a YAML library.
+bundle: lunanet-managed-skills
+schema_version: 1
+content_hash_algorithm: sorted-sha-path-list-v1
+content_hash_excludes: agents/, assets/
+
+# sorted-sha-path-list-v1: for the skill directory, take every file except those under top-level agents/ and assets/;
+# name each file as './<relative path>' with '/' separators; hash each file's raw bytes with SHA-256 (lowercase hex);
+# sort the names by ordinal (byte) order; build one line per file '<sha256>  <name>' ending in LF;
+# the content SHA-256 is the SHA-256 of the UTF-8 bytes (no BOM) of those lines.
+
+baselines:
+  - skill: lunanet-cws-service
+    directory: skills/lunanet-cws-service
+    source_commit: 95b2d9c289ba2a7d3669d52f8abbcea7493c6ec3
+    content_sha256: 1d0f82796bb0b39e6ba900a7235f96ac0b43b24b960798708a72ba61f20f58ed
