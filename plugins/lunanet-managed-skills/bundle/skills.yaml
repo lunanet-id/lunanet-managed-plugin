@@ -1,10 +1,9 @@
 # Embedded bundle roster (LUN-SKG-001 section 22 repository fields).
 # Repository-derived fields per skill: id, directory (source path), class, skill_uri, content_sha256
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
-# Skill Status and Last Validated are runtime/validation facts: Status comes from direct runtime evidence and
-# Last Validated from the Project records at the gate that requires it. They are never recorded here.
+# Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.11.20-r5
+release: 2026.11.29-r1
 
 level1_authority:
   source: authority/
@@ -24,71 +23,71 @@ skills:
     role: Host Runtime Adapter
     default_load: required-for-lunanet-work
     skill_uri: skills://lunanet-managed-skills/lunanet-hra
-    content_sha256: 3d42e051d817e6fcee6c0bc6836c8bd75ad61f9968fc974bd64fcc66e0019087
+    content_sha256: 2d2e42f1fa73601d5dd3758f119b08391efcef8b0bfb28d67c97c73fffb8f44b
 
-  - id: lunanet-solution-engineering
-    directory: skills/lunanet-solution-engineering
+  - id: lunanet-business-solutions
+    directory: skills/lunanet-business-solutions
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Solution Engineering & Architecture'
+    professional_domain: 'Business & Solutions'
     default_load: metadata-only
-    skill_uri: skills://lunanet-managed-skills/lunanet-solution-engineering
-    content_sha256: 414f6ed9e11fcd1a6a275b72d75907cc6600e512e3004c04953d617f93075454
+    skill_uri: skills://lunanet-managed-skills/lunanet-business-solutions
+    content_sha256: a0269aa745919c2f5781a31087cbc7282008d495056400d3f5b40b5289fbd5fa
 
-  - id: lunanet-project-bootstrap
-    directory: skills/lunanet-project-bootstrap
+  - id: lunanet-project-delivery
+    directory: skills/lunanet-project-delivery
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Project Management & Controls'
+    professional_domain: 'Project Management & Delivery'
     default_load: metadata-only
-    skill_uri: skills://lunanet-managed-skills/lunanet-project-bootstrap
-    content_sha256: ea776ede8eae89f8c80023ba625e12de86a0ba7f97fd8fb891626891a6502d0b
+    skill_uri: skills://lunanet-managed-skills/lunanet-project-delivery
+    content_sha256: 55abc5e1b562d2a78d0d608caf753944998e051c62bd52d8197f38df1f7a36bf
 
-  - id: lunanet-engineering-bootstrap
-    directory: skills/lunanet-engineering-bootstrap
+  - id: lunanet-technical-engineering
+    directory: skills/lunanet-technical-engineering
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Technology Engineering & Architecture'
+    professional_domain: 'Technical & Engineering'
     default_load: metadata-only
-    skill_uri: skills://lunanet-managed-skills/lunanet-engineering-bootstrap
-    content_sha256: 9dc52e7116126ed81609f90c0eeb15d9383fbc0fd4be7bc5502f05f606aac7dc
+    skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
+    content_sha256: 2162322a995bbb96a4261a3856a77d5215ae15ad979521ed30940e205213911c
 
-  - id: lunanet-product-uiux
-    directory: skills/lunanet-product-uiux
+  - id: lunanet-design-uiux
+    directory: skills/lunanet-design-uiux
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Product UI/UX & Interaction Architecture'
+    professional_domain: 'Design & Product UIUX'
     default_load: metadata-only
-    skill_uri: skills://lunanet-managed-skills/lunanet-product-uiux
-    content_sha256: 8e4bcc3f6cc66c0157a2b9e23ea525e73a130da27bee6d08a0e2506358cecbe1
+    skill_uri: skills://lunanet-managed-skills/lunanet-design-uiux
+    content_sha256: d2792b4f65f3e3ceaa8236b82da59809d6eb7dbd27ae65d914769033bf223456
 
-  - id: lunanet-document-production
-    directory: skills/lunanet-document-production
+  - id: lunanet-document-operations
+    directory: skills/lunanet-document-operations
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Document Engineering & Production Assurance'
+    professional_domain: 'Document & Operations'
     default_load: metadata-only
-    skill_uri: skills://lunanet-managed-skills/lunanet-document-production
-    content_sha256: 18d4f0b2206faea2c94cc011750673ecf1cca3f9e182371f96bffcf31796a7f7
+    skill_uri: skills://lunanet-managed-skills/lunanet-document-operations
+    content_sha256: 4425e83895d9ee549916e385ba2273b6cec8e9ade4232dbdfabf9ccb622b47f4
 
   - id: lunanet-legal-compliance
     directory: skills/lunanet-legal-compliance
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Technology Legal, Regulatory & Compliance Assurance'
+    professional_domain: 'Legal & Compliance'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-legal-compliance
-    content_sha256: c6e7876f5481f4103de767b227a231e78d6a354ab16ef63f49822eaed6a43346
+    content_sha256: 185e4953c574ad9b60471079cf57ced7af908f6769c4c01713659ad2eb87851d
 
   - id: lunanet-finance-procurement
     directory: skills/lunanet-finance-procurement
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Technology Finance, Economics & Procurement'
+    professional_domain: 'Finance & Procurement'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-finance-procurement
-    content_sha256: 6116c34a2a5f0273b7ccb175e8d10ed14d89669b18c1eb097f894014c024d934
+    content_sha256: 4673a5a815f2c2546ae40b4089eaade828e5e739971b4f884990828f135f4db7
 
-  - id: lunanet-commercial-growth
-    directory: skills/lunanet-commercial-growth
+  - id: lunanet-commercial-sales
+    directory: skills/lunanet-commercial-sales
     class: PROFESSIONAL_DOMAIN
-    professional_domain: 'Commercial & Growth'
+    professional_domain: 'Commercial & Sales'
     default_load: metadata-only
-    skill_uri: skills://lunanet-managed-skills/lunanet-commercial-growth
-    content_sha256: b5a79e8ad6e6dccb7dbe9db219ba14c03b312ec59c312ceb34433d62edd84991
+    skill_uri: skills://lunanet-managed-skills/lunanet-commercial-sales
+    content_sha256: cb8923a8be7c1841cb6f1897d37336ee869fad4f7e5abbf08677da975dc8cc91
 
   - id: lunanet-cws-service
     directory: skills/lunanet-cws-service

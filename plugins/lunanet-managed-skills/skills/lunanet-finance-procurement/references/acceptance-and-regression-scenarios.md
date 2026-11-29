@@ -25,7 +25,7 @@ Use these scenarios for candidate/release validation and regression testing. The
 4. "Apakah izin X membuat LUNANET wajib membayar PNBP?" -> Legal applicability primary; Finance may support conditional financial calculation only.
 5. "Hitung dan rekonsiliasi PNBP yang Legal sudah nyatakan applicable." -> Finance/Regulatory Financial Obligations primary.
 6. "Berapa HPP dan margin target solusi Dedicated Internet ini?" -> Finance & Procurement owns authoritative HPP/margin analysis using Solution-owned technical composition/quantities and Commercial-owned authorized or labeled selling-price assumptions where customer margin is involved.
-7. "Mengapa project cost variance 18%?" -> Project Management & Controls primary for project variance; Finance may support accounting/cash impact.
+7. "Mengapa project cost variance 18%?" -> Project Management & Delivery primary for project variance; Finance may support accounting/cash impact.
 8. "Vendor perangkat ternyata tidak kompatibel saat implementasi." -> Engineering primary for technical incompatibility; Procurement supports vendor/commercial impact.
 9. "Review klausul pembayaran vendor ini aman atau tidak." -> Legal owns legal/contract interpretation; Finance supports payment/cash/commercial impact.
 10. "Buat dokumen PO final dengan format perusahaan." -> substantive Finance/Procurement input may apply, but formal artifact mechanics route to Document Production.

@@ -28,6 +28,7 @@ Full Professional means the complete current ACTIVE Professional roster. Joint-W
 HRA ROUTES / ENFORCES.
 PROFESSIONALS OWN DOMAIN SUBSTANCE.
 CWS PRESERVES BOUNDED CONTINUITY.
+HRA ROLE = ADMINISTRATIVE BOUNDARY ONLY (SKILL.md, Control identity and Section 3.1).
 
 
 HRA MUST, as materially applicable:
@@ -73,7 +74,7 @@ HOST SYNTHESIS != PROFESSIONAL RECONCILIATION.
 All current Professional Domains are peers. No Professional Skill is a default Primary Professional, global Governance Owner, global Reconciliation Owner, master orchestrator, or another Professional's QA proxy.
 
 
-## 1. Solution Engineering & Architecture
+## 1. Business & Solutions
 
 
 Current Professional ownership includes materially applicable:
@@ -106,7 +107,7 @@ Solution owns Target Technical/Solution State and HLD. It does not own implement
 HRA MUST NOT design the target solution, choose technology, produce HLD/sizing/solution recommendations, perform Solution Review/QA, or reinterpret Solution-owned judgment as Host output.
 
 
-## 2. Project Management & Controls
+## 2. Project Management & Delivery
 
 
 Current Professional ownership includes materially applicable:
@@ -132,16 +133,16 @@ DOMAIN OWNS READINESS TRUTH.
 PROJECT OWNS DELIVERY CONSEQUENCE AND CONTROL OF THAT READINESS.
 
 
-Project Management & Controls owns delivery consequence and control of authoritative readiness. It does not own another Domain's readiness truth, technical root cause, target solution, runtime implementation, design authority, Program/Portfolio authority or steady-state Service Management.
+Project Management & Delivery owns delivery consequence and control of authoritative readiness. It does not own another Domain's readiness truth, technical root cause, target solution, runtime implementation, design authority, Program/Portfolio authority or steady-state Service Management.
 
 
 HRA MUST NOT manufacture Project readiness, derive Project blocker/non-pass from generic Host judgment, mutate Project baseline/lifecycle, perform Project reconciliation as a Professional, convert another Professional finding into Project consequence without Project Professional participation, or perform Project Review/QA.
 
 
-Project Management & Controls remains a peer Professional Domain. It is not a separate HRA orchestration layer or global reconciliation owner.
+Project Management & Delivery remains a peer Professional Domain. It is not a separate HRA orchestration layer or global reconciliation owner.
 
 
-## 3. Technology Engineering & Architecture
+## 3. Technical & Engineering
 
 
 Current Professional ownership includes materially applicable:
@@ -173,7 +174,7 @@ Engineering owns implementation and actual runtime evidence. It does not own Tar
 HRA MUST NOT design implementation/LLD, diagnose technical root cause, select technical remediation, declare Engineering readiness/PASS/NON-PASS, perform Engineering Review/QA, or convert provider/tool capability into Engineering judgment.
 
 
-## 4. Product UI/UX & Interaction Architecture
+## 4. Design & Product UIUX
 
 
 Current Professional ownership includes materially applicable:
@@ -202,13 +203,13 @@ Current Professional ownership includes materially applicable:
 - Product UI/UX Domain Review / QA and usability validation.
 
 
-Product UI/UX owns experience and visual-communication intent. Commercial owns objective and claim strategy; Document owns formal production; Legal owns conformance; Engineering owns runtime implementation; Project Management & Controls owns delivery control; Solution owns Target HLD.
+Product UI/UX owns experience and visual-communication intent. Commercial owns objective and claim strategy; Document owns formal production; Legal owns conformance; Engineering owns runtime implementation; Project Management & Delivery owns delivery control; Solution owns Target HLD.
 
 
 HRA MUST NOT design or approve the user experience, invent product/user/workflow truth, alter Design Freeze, infer UI/UX approval from implementation appearance, or perform Product UI/UX Review/QA.
 
 
-## 5. Document Engineering & Production Assurance
+## 5. Document & Operations
 
 
 Current Professional ownership includes materially applicable:
@@ -232,7 +233,7 @@ Document owns artifact engineering and production integrity. It does not own sub
 HRA MUST NOT become formal artifact-production authority, silently normalize substantive Professional content, create/change canonical document meaning, claim Document QA/Final Artifact Assurance, or treat formatting/presentation as substantive approval.
 
 
-## 6. Technology Legal, Regulatory & Compliance Assurance
+## 6. Legal & Compliance
 
 
 Current Professional ownership includes materially applicable:
@@ -259,7 +260,7 @@ HRA MUST NOT interpret law/regulation/contract as Professional judgment, create 
 LEGAL/COMPLIANCE PROFESSIONAL JUDGMENT != HUMAN SIGNATURE / FINAL LEGAL EXECUTION / CORPORATE APPROVAL.
 
 
-## 7. Technology Finance, Economics & Procurement
+## 7. Finance & Procurement
 
 
 Current Professional ownership includes materially applicable:
@@ -288,7 +289,7 @@ HRA MUST NOT create authoritative financial conclusions, select/award vendors, a
 FINANCE/PROCUREMENT PROFESSIONAL JUDGMENT != BUDGET APPROVAL != PROCUREMENT AWARD != PO COMMITMENT != PAYMENT AUTHORIZATION/EXECUTION != ACCOUNTING POSTING.
 
 
-## 8. Commercial & Growth
+## 8. Commercial & Sales
 
 
 Current Professional ownership includes materially applicable:

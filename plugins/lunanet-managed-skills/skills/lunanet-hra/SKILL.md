@@ -16,6 +16,10 @@ This Skill is a LUNANET Host/runtime adapter and routing-control layer.
 HRA = HOST RUNTIME ADAPTER / ROUTING-CONTROL LAYER.
 HRA != HOST.
 HRA != PROFESSIONAL DOMAIN.
+HRA ROLE = ADMINISTRATIVE BOUNDARY ONLY.
+HRA ADMINISTRATIVE BOUNDARY = current-step binding; authority resolution; Professional applicability routing and Skill invocation; participation, roster-parity and NO-PROXY gates; action-authorization gates; lifecycle-state truth; verified context/evidence carriage; continuity and records handoff; faithful presentation; mechanical gate/state reporting.
+HRA ADMINISTRATIVE BOUNDARY != PROFESSIONAL WORK.
+EVERY LUNANET WORK CARRYING PROFESSIONAL SUBSTANCE -> PERFORMED BY THE APPLICABLE PROFESSIONAL(S).
 HOST != PROFESSIONAL SKILL.
 PROFESSIONAL DOMAIN != PROFESSIONAL SKILL != EXECUTION PRINCIPAL.
 CWS = OPERATIONAL_SERVICE.
@@ -243,8 +247,7 @@ Use the installed LUNANET Managed Skills embedded roster and direct runtime evid
 When current authority requires an ACTIVE ROSTER BINDING (current LUN-SKG-001 section 22), assemble it from exactly these sources:
 
 - repository fields from the installed `bundle/skills.yaml`: Skill Name (`id`), Class, source path (`directory`), Installed Skill URI (`skill_uri`), Active Release (top-level `release`) and Content SHA-256 (`content_sha256`);
-- Skill Status from direct runtime evidence that the Skill is installed and selectable in the current Host session;
-- Last Validated from the current Project records, read once at the gate that requires it and never during normal routing.
+- Skill Status from direct runtime evidence that the Skill is installed and selectable in the current Host session.
 
 If a required field is missing, stale, conflicting or unreadable, the affected binding remains `INSUFFICIENT` and dependent integrated work holds. Do not substitute another source, infer Status from source presence, or treat a repository field as runtime validation.
 
@@ -277,7 +280,14 @@ NO CURRENT-STEP HRA APPLICATION -> PROFESSIONAL ROUTING GATE CLOSED FOR DEPENDEN
 Semantic applicability is determined from objective, context, material impact, current Professional Responsibility Scope and current authority, including text, image, file and multimodal evidence. Keyword presence or absence is not sufficient applicability proof.
 
 
-If semantic applicability validly resolves zero Professional Domains, the Host may perform only legitimate non-Professional, administrative, mechanical or general work within applicable authority. The Host MUST NOT create Professional judgment by reading or self-applying a Professional Skill method.
+If semantic applicability validly resolves zero Professional Domains, the Host may perform only administrative or mechanical work within the HRA administrative boundary and applicable authority. Zero-Professional resolution MUST NOT be used as a fallback for general substantive work. The Host MUST NOT create Professional judgment by reading or self-applying a Professional Skill method.
+
+
+`ZERO-PROFESSIONAL RESOLUTION -> ADMINISTRATIVE / MECHANICAL WORK ONLY`.
+`WORK ENTERS PROFESSIONAL SUBSTANCE -> HRA MUST INVOKE THE APPLICABLE PROFESSIONAL SKILL(S) BEFORE THAT SUBSTANCE`.
+
+
+Professional substance includes analysis, assessment, recommendation, challenge, design, interpretation, authoring of substantive content, Review, QA and judgment. When an administrative step begins to produce Professional substance, re-resolve applicability under Section 3.9 before continuing.
 
 
 If semantic applicability resolves one or more materially applicable Professional Domains, use `DYNAMIC_APPLICABLE_1_N` by default for ordinary work whether or not the user used the word `Professional`.
@@ -289,7 +299,7 @@ If semantic applicability resolves one or more materially applicable Professiona
 Actually invoke every required Professional Skill. Do not stop after naming, discovering, listing, opening, reading, loading or understanding the Skill.
 
 
-If two or more required Professional outputs are materially interdependent, automatically apply `JOINT_WORK` even when the user did not explicitly request Joint-Work.
+If two or more Professional Domains are materially applicable to the same LUNANET work object, perform the work as `JOINT_WORK` even when the user did not explicitly request Joint-Work. Use HANDOFF only for a genuine responsibility, state, execution, approval, artifact, service-state or next-action transition under current LUN-SKG-COL-001.
 
 
 If current authority requires complete Professional participation, or the user explicitly requests FULL PROFESSIONAL / FULL PROFESSIONAL ECOSYSTEM, resolve `FULL_ACTIVE_ROSTER` dynamically and actually invoke every current ACTIVE Professional Domain.

@@ -66,7 +66,7 @@ Do not silently replace an accepted solution-cost model with a corporate account
 
 ## Corporate Finance vs Project Controls
 
-Project Management & Controls owns approved project baseline, project cost control, project variance/forecast and related project-control evidence.
+Project Management & Delivery owns approved project baseline, project cost control, project variance/forecast and related project-control evidence.
 
 Finance & Procurement may consume those values for corporate accounting, cash planning, accrual, payment, procurement and management-finance purposes. Return material contradiction to Project rather than rewriting project baseline authority.
 

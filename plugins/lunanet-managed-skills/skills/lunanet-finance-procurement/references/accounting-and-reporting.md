@@ -59,7 +59,7 @@ Where a balance or transaction differs across sources:
 
 ## Boundaries
 
-- Project baseline/variance remains Project Management & Controls.
+- Project baseline/variance remains Project Management & Delivery.
 - Authoritative HPP/TCO/margin and related technology economics are Finance & Procurement-owned; Solution supplies technical composition, quantities and technical cost/value drivers.
 - Legal/contract interpretation remains Legal & Compliance.
 - Tax filing remains a human/authorized tax process, not Skill authority.
