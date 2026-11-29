@@ -1,7 +1,7 @@
 # Skill-Facing Ecosystem Contract Application
 
 ## Purpose
-This file explains how Solution Engineering **consumes** the external current LUNANET Skill Contract. It is not governance and does not reproduce or replace current Master Context, LUN-SKG-001, or LUN-SKG-COL-001.
+This file explains how Business & Solutions **consumes** the external current LUNANET Skill Contract. It is not governance and does not reproduce or replace current Master Context, LUN-SKG-001, or LUN-SKG-COL-001.
 
 ## Dynamic contract application
 Before material governed work:

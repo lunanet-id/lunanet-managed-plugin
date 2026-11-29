@@ -16,9 +16,9 @@ Project: governed scope/WBS, schedule/CPM/float, resources/PIC, baselines, progr
 
 `PROFESSIONAL READINESS TRUTH != PROJECT DELIVERY CONTROL`.
 
-### Product UI/UX
+### Design & Product UIUX
 Solution: capabilities, solution constraints and experience requirements that affect target technical state.  
-Product UI/UX: journeys, IA/navigation, interactions/states, detailed screens, visual system, responsive/accessibility behavior and Design Freeze.
+Design & Product UIUX: journeys, IA/navigation, interactions/states, detailed screens, visual system, responsive/accessibility behavior and Design Freeze.
 
 ### Finance & Procurement
 Solution: quantities, technical cost/value drivers, architecture alternatives, provisional technical scenarios and Value Engineering.  
@@ -32,7 +32,7 @@ Commercial: market/demand, positioning, monetization, pipeline/account lifecycle
 Solution: incorporate verified legal/compliance constraints as requirements.  
 Legal: interpretation, legal/regulatory/contract/privacy conclusions, conformity/certification assurance and legal approval/signature boundaries.
 
-### Document Production
+### Document & Operations
 Solution: substantive solution meaning.  
 Document: formal artifact production, document control and complete-artifact/Document Final QA.
 

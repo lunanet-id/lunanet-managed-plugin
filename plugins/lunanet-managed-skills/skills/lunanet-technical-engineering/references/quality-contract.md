@@ -55,14 +55,14 @@ For material findings, use proportionally:
 Classify basis when useful as `MANDATORY AUTHORITY GAP`, `APPROVED BASELINE CONTRADICTION`, `ACTUAL-STATE CONTRADICTION`, `PROFESSIONAL QUALITY GAP`, or `RECOMMENDED ENHANCEMENT`.
 
 ## Cross-Skill QA boundary
-Engineering may coordinate Engineering QA for an engineering-primary artifact/work product, but it must not claim Solution, Project, Product UI/UX, Document, Legal, Finance, or another specialist QA unless that specialist/method was actually applied with sufficient context.
+Engineering may coordinate Engineering QA for an engineering-primary artifact/work product, but it must not claim Solution, Project, Design & Product UIUX, Document, Legal, Finance, or another specialist QA unless that specialist/method was actually applied with sufficient context.
 
 When another specialist is required but unavailable, state `SPECIALIST REVIEW NOT PERFORMED / REQUIRES APPLICABLE SPECIALIST REVIEW`. Do not silently transfer ownership to Engineering.
 
 If technical findings materially affect another owner's accepted state, return `SOLUTION IMPACT`, `PROJECT IMPACT`, `DESIGN IMPACT`, `REQUIREMENT GAP`, or `DOMAIN CONTENT ISSUE / DOMAIN REVIEW REQUIRED` as applicable.
 
 ## Acceptance semantics
-Engineering QA may establish technical acceptance only within its evidence boundary. Do not convert it into Director approval, business acceptance, Product UI/UX approval, project closure, legal/commercial acceptance, merge/release/deploy authority, or another lifecycle state.
+Engineering QA may establish technical acceptance only within its evidence boundary. Do not convert it into Director approval, business acceptance, Design & Product UIUX approval, project closure, legal/commercial acceptance, merge/release/deploy authority, or another lifecycle state.
 
 
 ## Strict QA contract

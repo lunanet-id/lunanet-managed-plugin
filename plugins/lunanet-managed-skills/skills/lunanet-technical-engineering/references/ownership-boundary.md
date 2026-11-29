@@ -4,10 +4,10 @@
 Actual technical implementation/runtime state; implementation, integration, technical change, deployment, migration, operation, troubleshooting, recovery, maintenance, evolution and decommissioning; Implementation/Runtime/Deployment Architecture; LLD; physical database/data-pipeline realization; actual topology; code/module/environment/CI-CD/observability/recovery/AV-media/AI-runtime/edge-device architecture; technical validation and Engineering Domain QA; actual-state/platform/version/runtime evidence.
 
 ## Excluded responsibility
-- Solution Engineering: need/opportunity, target Technical/Solution Architecture, HLD, target sizing/value and solution-option ownership.
+- Business & Solutions: need/opportunity, target Technical/Solution Architecture, HLD, target sizing/value and solution-option ownership.
 - Project: scope/WBS/schedule/milestone/resource/control, delivery acceptance, handover/closure.
-- Product UI/UX: journeys, IA, interaction/state design, canonical editable design, visual approval, Design Freeze.
-- Document Production: artifact formatting, document control, records/publication.
+- Design & Product UIUX: journeys, IA, interaction/state design, canonical editable design, visual approval, Design Freeze.
+- Document & Operations: artifact formatting, document control, records/publication.
 - Legal/Compliance: legal/regulatory/contractual/privacy/certification/conformity interpretation/ownership.
 - Finance/Procurement: accounting/tax/budget approvals, authoritative economics, sourcing/award/payment.
 - Commercial/Growth: market/GTM/positioning/pricing/offer/negotiation/sales/account/customer commitment/revenue.

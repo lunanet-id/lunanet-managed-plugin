@@ -1,10 +1,10 @@
-# Architecture-Class Contract for Solution Engineering
+# Architecture-Class Contract for Business & Solutions
 
 ## Four architecture classes
-1. **Solution Engineering — Target Technical / Solution Architecture / HLD**: target capabilities, boundaries, integrations, technology/service composition, sizing, NFR intent, resilience, security intent and technical acceptance intent.
+1. **Business & Solutions — Target Technical / Solution Architecture / HLD**: target capabilities, boundaries, integrations, technology/service composition, sizing, NFR intent, resilience, security intent and technical acceptance intent.
 2. **Engineering — Implementation / Runtime / Deployment / LLD**: deployable detailed technical architecture, code/configuration, schemas, low-level topology, actual runtime state and implementation validation.
 3. **Project — Delivery / Work / Dependency / Control Architecture**: WBS/work packages, schedule/CPM, resources, milestones, project baselines, RAID, change and delivery-control state.
-4. **Product UI/UX — Information / Navigation / Interaction / Experience Architecture**: journeys, IA, flows, states, interaction, visual systems, responsive/accessibility and approved experience design.
+4. **Design & Product UIUX — Information / Navigation / Interaction / Experience Architecture**: journeys, IA, flows, states, interaction, visual systems, responsive/accessibility and approved experience design.
 
 ## Cross-class discipline
 Architecture classes may constrain each other but do not absorb each other. When downstream evidence invalidates a target assumption, return a typed impact and reopen only affected Solution scope.

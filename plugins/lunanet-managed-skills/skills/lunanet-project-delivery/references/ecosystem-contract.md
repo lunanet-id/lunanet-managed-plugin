@@ -15,10 +15,10 @@ Treat schedule screenshots, WBS diagrams, dashboards, RAID tables, plans, regist
 
 Negative routing examples:
 - topology/config/log evidence → Solution/Engineering unless Project consequence is also requested;
-- wireframe/UI screenshot → Product UI/UX unless delivery/readiness/acceptance consequence is material;
+- wireframe/UI screenshot → Design & Product UIUX unless delivery/readiness/acceptance consequence is material;
 - invoice/vendor quotation → Finance/Commercial unless authoritative data creates Project cost/schedule dependency;
 - contract/legal memo → Legal/Commercial unless decision state creates Project dependency;
-- formatting/branding request → Document Production.
+- formatting/branding request → Document & Operations.
 
 ## Dynamic participation
 Resolve materially applicable Professional Skills dynamically as 1..N. Do not hardcode a fixed ordinary-work roster. Material FSI/governance assurance may separately require all current Professional Skills under current authority.

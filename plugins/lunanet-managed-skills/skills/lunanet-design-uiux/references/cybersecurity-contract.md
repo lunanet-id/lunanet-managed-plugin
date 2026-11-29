@@ -1,6 +1,6 @@
 # Cybersecurity Contract
 
-Product UI/UX owns the **human security/privacy experience**, not cybersecurity architecture or compliance truth.
+Design & Product UIUX owns the **human security/privacy experience**, not cybersecurity architecture or compliance truth.
 
 Material UI/UX concerns may include:
 - authentication and recovery experience;

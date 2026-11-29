@@ -22,9 +22,9 @@
 - Business & Solutions → Target Technical / Solution Architecture / HLD.
 - Technical & Engineering → Implementation / physical realization / runtime / deployment / LLD.
 - Project Management & Delivery → delivery / work / dependency / milestone / control structure.
-- Product UI/UX → Experience Architecture and human-system information/navigation/interaction/screen/spatial/conversational experience.
+- Design & Product UIUX → Experience Architecture and human-system information/navigation/interaction/screen/spatial/conversational experience.
 
-An implementation discovery may return an architecture-impact fact to Solution or Product UI/UX; it does not silently rewrite their controlled object.
+An implementation discovery may return an architecture-impact fact to Solution or Design & Product UIUX; it does not silently rewrite their controlled object.
 
 ## Architecture evidence
 State intended architecture, actual implementation, variance, material failure/degraded modes, dependencies, recovery behavior and evidence. Do not call diagrams or plans actual-state proof unless verified against the environment.

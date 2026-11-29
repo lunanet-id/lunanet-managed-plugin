@@ -40,11 +40,11 @@
 Surfaces and specialist families are related but not identical. One surface may activate multiple lenses. No specialist capability may be hidden behind a generic umbrella.
 
 ## Deterministic specialist-pack routing
-- Network & Connectivity → `specialist-network-connectivity-and-platforms.md`
-- Cloud/DC + Systems/Platform → `specialist-systems-cloud-datacenter-storage-and-platforms.md`
-- Data/Database/Web/Application/Toolchain/API/Mobile → `specialist-software-data-api-mobile-and-toolchain.md`
-- Communication/Visual/Real-Time3D/XR/Physical → `specialist-communication-visual-xr-and-physical-technology.md`
-- AI/IoT/Edge/OT/Cybersecurity → `specialist-ai-iot-edge-ot-security-and-automation.md`
+- Network & Connectivity → `specialist-network.md`
+- Cloud/DC + Systems/Platform → `specialist-systems-cloud-dc.md`
+- Data/Database/Web/Application/Toolchain/API/Mobile → `specialist-software-data-mobile.md`
+- Communication/Visual/Real-Time3D/XR/Physical → `specialist-comms-av-xr-physical.md`
+- AI/IoT/Edge/OT/Cybersecurity → `specialist-ai-iot-ot-security.md`
 
 Method references are loaded with packs where actual-state, application/integration, migration, execution safety, cloud/operations, security or UI/UX implementation methods are material.
 

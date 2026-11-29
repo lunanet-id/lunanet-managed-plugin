@@ -19,7 +19,7 @@ For required Solution QA:
 7. PASS only with zero unresolved material finding in required Solution scope.
 
 ## No-proxy
-Do not infer or fabricate Engineering, Project, Product UI/UX, Document, Legal, Finance, Commercial, CWS or Auditor PASS. Shared verified evidence may be reused; each required Professional judgment remains independently attributable.
+Do not infer or fabricate Engineering, Project, Design & Product UIUX, Document, Legal, Finance, Commercial, CWS or Auditor PASS. Shared verified evidence may be reused; each required Professional judgment remains independently attributable.
 
 ## Optimization assurance
 When required, apply the ordered control:

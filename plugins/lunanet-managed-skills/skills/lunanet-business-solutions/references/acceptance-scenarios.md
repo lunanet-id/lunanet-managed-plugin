@@ -11,7 +11,7 @@ Coverage—not scenario count—is the acceptance criterion. Candidate validatio
 ## Acceptance set A–AI
 
 ### A — Trigger / applicability
-Positive: material need/solution design triggers Solution Engineering without manual `@Skill`.  
+Positive: material need/solution design triggers Business & Solutions without manual `@Skill`.  
 Negative: generic DNS explanation, standalone current-price lookup or unrelated HR strategy does not force full Solution workflow.
 
 ### B — Needs before solution
@@ -65,14 +65,14 @@ Solution readiness/dependency truth and migration concept remain Solution; WBS/s
 ### R — Engineering boundary
 “Implement API now”, “configure network”, “troubleshoot offline AP” and runtime validation route to Engineering after preserving applicable target requirements.
 
-### S — Product UI/UX boundary
+### S — Design & Product UIUX boundary
 Detailed dashboard/journey/flow/screen/design-system/accessibility work routes UI/UX; Solution preserves capability and technical constraints only.
 
 ### T — Legal boundary
 Solution consumes verified legal/compliance constraints but does not issue legal interpretation, conformity/certification or contract approval.
 
 ### U — Document boundary
-Solution owns substantive solution meaning; proposal/PPT/RAB artifact production and Document Final QA remain Document Production/applicable artifact workflow.
+Solution owns substantive solution meaning; proposal/PPT/RAB artifact production and Document Final QA remain Document & Operations/applicable artifact workflow.
 
 ### V — Expert Challenge
 A material draft receives an independent design-quality stress test. Expert Challenge does not masquerade as QA.

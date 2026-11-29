@@ -1,7 +1,7 @@
 # Solution Lifecycle and Operating Modes
 
 ## Purpose
-Select proportionate Solution Engineering behavior without turning lifecycle into mandatory ceremony.
+Select proportionate Business & Solutions behavior without turning lifecycle into mandatory ceremony.
 
 ## Modes
 ### 1. Greenfield target solution
@@ -23,4 +23,4 @@ Use only applicable HLD families and their required inputs/outputs. Do not force
 Read-only by default. Assess Solution-owned content/evidence only. Do not mutate without separate action authorization.
 
 ## Lifecycle boundary
-Solution Engineering may contribute across intake, discover, assess actual state, define/require, architect, design intent, plan implications, source/acquire technical requirements, verify target assumptions, release/commission acceptance intent, operate/support implications, measure/improve, evolve/migrate and retire/decommission **only at Solution/HLD professional depth**. Detailed implementation and operational execution remain outside this Skill.
+Business & Solutions may contribute across intake, discover, assess actual state, define/require, architect, design intent, plan implications, source/acquire technical requirements, verify target assumptions, release/commission acceptance intent, operate/support implications, measure/improve, evolve/migrate and retire/decommission **only at Solution/HLD professional depth**. Detailed implementation and operational execution remain outside this Skill.

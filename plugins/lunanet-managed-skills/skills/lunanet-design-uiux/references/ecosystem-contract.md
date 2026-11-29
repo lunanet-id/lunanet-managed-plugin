@@ -37,7 +37,7 @@ Standard types:
 
 ## Readiness contract
 `DOMAIN OWNS READINESS TRUTH. PROJECT OWNS DELIVERY CONSEQUENCE AND CONTROL OF THAT READINESS.`
-Product UI/UX owns intended experience/design readiness only within its scope.
+Design & Product UIUX owns intended experience/design readiness only within its scope.
 
 ## Freshness
 - Stable authority identity: reuse while valid.
@@ -54,10 +54,10 @@ Use `COMPATIBLE`, `ADDITIVE`, `DEPENDENT`, `CONFLICTING` for cross-professional 
 - Resolve materially applicable current Professional Domains dynamically. Ordinary work uses the applicable `1..N` roster; `FULL_ACTIVE_ROSTER` is used only when explicitly requested or current authority requires complete participation.
 - No-proxy is intrinsic whenever Professional participation is required. Shared evidence may be reused; each Professional retains attributable own-domain judgment, Review and QA.
 - Current-stage Professional execution must be evidenced by actual Skill-controlled work and attributable output. Skill availability, discovery, read/load or Host self-application is not Professional execution.
-- Provider-specific invocation, UI labels, run IDs and telemetry are supporting evidence only. They must not redefine Product UI/UX mission, responsibility, methodology, QA or human approval boundaries.
-- A valid `PROFESSIONAL_HOST` must preserve materially applicable Product UI/UX capability. ChatGPT Named, Dynamic `1..N`, `FULL_ACTIVE_ROSTER` and `FULL + JOINT_WORK + NO_PROXY` paths remain valid when current authority requires them and current-stage attributable execution is established.
+- Provider-specific invocation, UI labels, run IDs and telemetry are supporting evidence only. They must not redefine Design & Product UIUX mission, responsibility, methodology, QA or human approval boundaries.
+- A valid `PROFESSIONAL_HOST` must preserve materially applicable Design & Product UIUX capability. ChatGPT Named, Dynamic `1..N`, `FULL_ACTIVE_ROSTER` and `FULL + JOINT_WORK + NO_PROXY` paths remain valid when current authority requires them and current-stage attributable execution is established.
 - Do not report Professional unavailability merely because a provider-specific UI/evidence surface is absent. If invocation materially fails, report the failure and recovery need; do not hide it through role downgrade, scope reinterpretation or Host proxy judgment.
-- Resolve Project identity/control dynamically when Project context is material. Do not embed one Project as permanent generic Product UI/UX truth.
-- CWS remains operational continuity/service integrity only; it cannot become Product UI/UX judgment, Project truth, Professional QA or approval authority.
-- Future ACS/MCP or equivalent control planes must consume the same Product UI/UX semantic contract without redesigning domain method or acquiring Professional/approval authority.
+- Resolve Project identity/control dynamically when Project context is material. Do not embed one Project as permanent generic Design & Product UIUX truth.
+- CWS remains operational continuity/service integrity only; it cannot become Design & Product UIUX judgment, Project truth, Professional QA or approval authority.
+- Future ACS/MCP or equivalent control planes must consume the same Design & Product UIUX semantic contract without redesigning domain method or acquiring Professional/approval authority.
 - Storage/source relocation must preserve semantic capability, authority, provenance, currentness, recovery and no-loss behavior; physical source location is not the Professional identity.

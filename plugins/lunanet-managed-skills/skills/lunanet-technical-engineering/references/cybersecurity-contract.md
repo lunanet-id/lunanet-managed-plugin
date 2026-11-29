@@ -12,11 +12,11 @@ Applicability and interpretation of law, regulation, contract, privacy, certific
 - Solution: target security architecture/HLD and solution requirement consequence.
 - Engineering: technical implementation/runtime security truth and technical evidence.
 - Project: delivery consequence/control of readiness.
-- Product UI/UX: human-facing security/privacy/consent interaction design where applicable.
+- Design & Product UIUX: human-facing security/privacy/consent interaction design where applicable.
 - Legal & Compliance: applicability, interpretation, conformity/legal conclusion.
 - Finance/Procurement: financial/resource/vendor-commercial controls.
 - Commercial: external claims/commitments.
-- Document Production: controlled security artifacts/records.
+- Document & Operations: controlled security artifacts/records.
 
 ## Dynamic authority
 Resolve current Security/IAM/Privacy/Incident/AI/technical governance through current Master Context; do not duplicate those documents here.

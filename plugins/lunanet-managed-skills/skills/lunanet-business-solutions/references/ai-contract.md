@@ -28,4 +28,4 @@ For a material AI need, compare deterministic processing, an LLM, retrieval-grou
 
 ## Retrieval grounding architecture
 
-For retrieval-dependent solutions, define source authority, access scope, freshness basis, lineage from source to answer, retrieval interfaces and insufficient-evidence behavior. Distinguish retrieved material from authoritative evidence. Specify handling of stale, conflicting, missing and unauthorized sources; define when an answer must be withheld or qualified. Hand the retrieval and grounding acceptance intent to Engineering and the provenance/fallback experience to Product UI/UX; consume Legal data-use constraints.
+For retrieval-dependent solutions, define source authority, access scope, freshness basis, lineage from source to answer, retrieval interfaces and insufficient-evidence behavior. Distinguish retrieved material from authoritative evidence. Specify handling of stale, conflicting, missing and unauthorized sources; define when an answer must be withheld or qualified. Hand the retrieval and grounding acceptance intent to Engineering and the provenance/fallback experience to Design & Product UIUX; consume Legal data-use constraints.

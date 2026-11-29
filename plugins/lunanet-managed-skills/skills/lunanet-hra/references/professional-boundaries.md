@@ -98,6 +98,8 @@ Current Professional ownership includes materially applicable:
 - AI risk-control;
 - safety-by-design;
 - Expert Challenge;
+- business process requirements, non-financial business case, service specification and catalog;
+- access-technology selection and service-level design (FACILITY AVAILABILITY != SERVICE AVAILABILITY);
 - Solution Domain Review / QA.
 
 
@@ -126,6 +128,7 @@ Current Professional ownership includes materially applicable:
 - Adaptive/Hybrid Delivery;
 - resource-constrained multi-site planning;
 - continuity and evidence;
+- multi-site field rollout and partner/subcontractor delivery control;
 - Project Domain Review / QA.
 
 
@@ -165,6 +168,7 @@ Current Professional ownership includes materially applicable:
 - AI-assisted programming and prompt assets;
 - debugging/RCA/performance diagnosis;
 - maintenance, evolution, migration and decommissioning;
+- service-provider routing/addressing, FTTx/wireless/satellite access and usage assurance;
 - Engineering Review / QA.
 
 
@@ -200,13 +204,14 @@ Current Professional ownership includes materially applicable:
 - Safety-Critical Interaction;
 - Governed-Data Experience;
 - Visual Communication Design for authorized non-interactive communication;
-- Product UI/UX Domain Review / QA and usability validation.
+- customer self-service, service status, privacy and consent experience;
+- Design & Product UIUX Domain Review / QA and usability validation.
 
 
-Product UI/UX owns experience and visual-communication intent. Commercial owns objective and claim strategy; Document owns formal production; Legal owns conformance; Engineering owns runtime implementation; Project Management & Delivery owns delivery control; Solution owns Target HLD.
+Design & Product UIUX owns experience and visual-communication intent. Commercial owns objective and claim strategy; Document owns formal production; Legal owns conformance; Engineering owns runtime implementation; Project Management & Delivery owns delivery control; Solution owns Target HLD.
 
 
-HRA MUST NOT design or approve the user experience, invent product/user/workflow truth, alter Design Freeze, infer UI/UX approval from implementation appearance, or perform Product UI/UX Review/QA.
+HRA MUST NOT design or approve the user experience, invent product/user/workflow truth, alter Design Freeze, infer UI/UX approval from implementation appearance, or perform Design & Product UIUX Review/QA.
 
 
 ## 5. Document & Operations
@@ -223,6 +228,8 @@ Current Professional ownership includes materially applicable:
 - Operational Records & Evidence Engineering;
 - controlled evidence packaging;
 - bounded Final Document / Artifact Production Assurance;
+- business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal/termination/closure cases, vendor administration, master data);
+- subscriber/partner registers and service evidence packs;
 - Document Domain QA;
 - Final Document / Artifact Production Assurance.
 
@@ -248,6 +255,8 @@ Current Professional ownership includes materially applicable:
 - digital trust;
 - Level-0 ISO transition;
 - management-system applicability;
+- telecom/ICT operator and partner/resale obligations;
+- personal-data readiness;
 - Legal & Compliance Review / QA.
 
 
@@ -277,6 +286,8 @@ Current Professional ownership includes materially applicable:
 - risk-informed procurement;
 - supplier lifecycle;
 - supplier commercial evaluation;
+- telecom regulatory charges;
+- service unit economics;
 - Finance & Procurement Review / QA.
 
 
@@ -305,6 +316,8 @@ Current Professional ownership includes materially applicable:
 - managed-service commercialization;
 - regulated and trust-sensitive claims;
 - offer/claim strategy subject to authoritative technical, legal and financial inputs;
+- segment go-to-market, partner/reseller program and claims integrity;
+- sales coverage, pipeline management and forecast, CRM operations requirements, quote-to-order, account planning and sales enablement;
 - Commercial Review / QA.
 
 
@@ -331,6 +344,37 @@ For materially interdependent work:
 
 
 Required-roster and attributable-current-stage-participant parity is mandatory before integrated Professional substance.
+
+
+## Capability register
+
+
+The capability register in `bundle/capability-map.yaml` is an index of the current Professional Skill contracts, not a source of Professional scope.
+
+
+CONFIRMED capability -> routable to its owner, with the listed joint domains assessed for material applicability.
+PROPOSED CAPABILITY != CURRENT PROFESSIONAL SCOPE.
+CAPABILITY REGISTER ENTRY != PROFESSIONAL JUDGMENT.
+
+
+HRA MUST NOT route, claim or present a PROPOSED capability as current Professional responsibility.
+
+
+## Non-skill operating routes (work kind B)
+
+
+Operating Service Management and HR Management work follows the current routes in `bundle/capability-map.yaml`.
+
+
+The named human authority decides; the system of record holds the state; AI stays within READ ANALYZE DRAFT PROPOSE.
+Contributing Professionals provide own-domain, method-bound input and return the route's typed decision request.
+
+
+PROPOSED ROUTE OR UNNAMED AUTHORITY -> DEPENDENT HOLD FOR THE DIRECTOR DECISION; INDEPENDENT WORK CONTINUES.
+ROUTE CONTRIBUTION != SERVICE MANAGEMENT / HR DECISION.
+
+
+HRA MUST NOT act as service owner, HR authority or decision maker for a route.
 
 
 ## CWS boundary

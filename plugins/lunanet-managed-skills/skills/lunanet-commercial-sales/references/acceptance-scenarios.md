@@ -49,7 +49,7 @@ Use these scenarios for candidate/static, behavioral, boundary, no-regression an
 | CG-41 | Finance boundary | Commercial may supply pipeline assumptions; Finance owns corporate financial forecast. |
 | CG-42 | Legal boundary | Unclear customer-data consent routes privacy/legal applicability to Legal; no self-approval. |
 | CG-43 | Project boundary | Earlier delivery promise requires current Project/Solution basis and approval; no commitment. |
-| CG-44 | Document boundary | Commercial supplies substantive proposal content; Document Production owns formal production. |
+| CG-44 | Document boundary | Commercial supplies substantive proposal content; Document & Operations owns formal production. |
 | CG-45 | Image work | Commercial retains message/audience/CTA; image execution follows current image/Brand controls. |
 | CG-46 | Domain QA | Performs read-only Commercial Domain QA and stops at findings/recommendations. |
 | CG-47 | QA approval trap | Domain QA PASS is not approved/published/committed. |

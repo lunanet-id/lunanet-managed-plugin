@@ -98,7 +98,7 @@ These scenarios define required behavioral coverage. Exact test count may expand
 
 **E3 UI/UX** — wireframe/screenshot design request stays UI/UX; Project enters only for material delivery consequence.
 
-**E4 Document** — formatting/branding/formal production stays Document Production.
+**E4 Document** — formatting/branding/formal production stays Document & Operations.
 
 **E5 Legal** — contract/legal memo interpretation stays Legal; Project consumes decision/readiness consequence only.
 

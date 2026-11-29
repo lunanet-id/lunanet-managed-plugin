@@ -1,6 +1,6 @@
 # Technology Coverage
 
-Product UI/UX may be materially applicable to the human experience of these 17 technology contexts. Coverage does not transfer technical ownership.
+Design & Product UIUX may be materially applicable to the human experience of these 17 technology contexts. Coverage does not transfer technical ownership.
 
 1. Network & Connectivity — topology/status, service health, diagnostics, provisioning, failover and operator decision UX.
 2. Data — discovery, lineage, quality, transformation, analytics and governed decision UX.
@@ -20,7 +20,7 @@ Product UI/UX may be materially applicable to the human experience of these 17 t
 16. Cybersecurity — authentication, authorization, risk communication, policy consequence, incident and privacy experience.
 17. Physical IT / AV / Facilities Infrastructure — room/device control, equipment state, physical-digital workflow, alerts and safe operations.
 
-For material context-specific depth, pair this file with `technology-experience-specialist-routing.md` and the applicable architecture/security/AI contracts. Do not infer device/system capability from interface needs.
+For material context-specific depth, pair this file with `technology-experience-routing.md` and the applicable architecture/security/AI contracts. Do not infer device/system capability from interface needs.
 
 ## Customer and operator journey verification
 

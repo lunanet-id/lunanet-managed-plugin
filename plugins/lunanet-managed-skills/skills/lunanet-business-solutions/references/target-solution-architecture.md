@@ -35,10 +35,10 @@ Translate verified requirements into a coherent target technical state. Architec
 RAG Architect and Agentic System Architect are adaptive specialist lenses under AI Architecture; they do not change the 19-family inventory.
 
 ## 3. Specialist-pack routing
-- `architecture-infrastructure-and-connectivity.md` → families 1, 4, 5, 18
-- `architecture-data-platform-and-integration.md` → families 2, 3, 6, 7, 8, 9, 10
-- `architecture-communications-visual-and-spatial.md` → families 11, 12, 13, 14
-- `architecture-intelligent-edge-and-security.md` → families 15, 16, 17
+- `architecture-infra-connectivity.md` → families 1, 4, 5, 18
+- `architecture-data-integration.md` → families 2, 3, 6, 7, 8, 9, 10
+- `architecture-comms-visual.md` → families 11, 12, 13, 14
+- `architecture-edge-security.md` → families 15, 16, 17
 - `architecture-service.md` → family 19
 
 Load only packs required by the current solution.

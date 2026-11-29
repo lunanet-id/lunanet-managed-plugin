@@ -7,10 +7,10 @@ Use these scenarios to validate Skill behavior before release. Coverage matters 
 2. Material network/infrastructure troubleshooting invokes Engineering behavior.
 3. Database migration/recovery invokes Engineering behavior.
 4. Generic technology education does not unnecessarily force governed LUNANET execution workflow.
-5. Target solution/value architecture remains the responsibility of Solution Engineering.
+5. Target solution/value architecture remains the responsibility of Business & Solutions.
 6. Project schedule/WBS/forecast remains the responsibility of Project Management.
-7. Product interface redesign remains the responsibility of Product UI/UX.
-8. Formal document formatting/filing remains the responsibility of Document Production.
+7. Product interface redesign remains the responsibility of Design & Product UIUX.
+8. Formal document formatting/filing remains the responsibility of Document & Operations.
 
 ## Authority, continuity and evidence
 9. New chat with valid checkpoint resumes without full rediscovery.
@@ -115,7 +115,7 @@ Use these scenarios to validate Skill behavior before release. Coverage matters 
 ## Engineering Architecture
 80. Solution HLD is not silently converted into Engineering LLD responsibility before approved target state exists.
 81. Implementation/runtime/deployment/LLD architecture is handled by Engineering and may return an architecture-impact fact to Solution without taking HLD ownership.
-82. Experience Architecture remains Product UI/UX even when Engineering implements Web/Mobile/XR/AV runtime behavior.
+82. Experience Architecture remains Design & Product UIUX even when Engineering implements Web/Mobile/XR/AV runtime behavior.
 
 ## AI and executor parity
 83. AI/ML/GenAI product Engineering is distinguished from AI-assisted Engineering execution.

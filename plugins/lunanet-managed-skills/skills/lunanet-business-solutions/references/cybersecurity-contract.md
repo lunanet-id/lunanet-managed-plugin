@@ -1,7 +1,7 @@
 # Cybersecurity Architecture — Solution Partition
 
 ## Purpose
-Define the Solution Engineering security contribution without replacing Engineering implementation or Legal/Compliance assurance.
+Define the Business & Solutions security contribution without replacing Engineering implementation or Legal/Compliance assurance.
 
 ## Solution-owned security HLD
 When materially applicable, define at target-state depth:

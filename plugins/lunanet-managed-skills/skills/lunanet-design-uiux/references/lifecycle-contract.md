@@ -8,12 +8,12 @@ Keep lifecycle objects and assurance stages distinct.
 A source/candidate PASS proves only the assessed source/candidate. A package PASS proves only package integrity. Installation confirmation proves only that an installation action was reported. Runtime PASS requires actual installed-runtime evidence. Registry/COL synchronization is downstream current-state reconciliation and never substitutes final acceptance.
 
 ## Design lifecycle
-For material Product UI/UX, preserve distinct states:
+For material Design & Product UIUX, preserve distinct states:
 - Product UI Profile/Foundation approval
 - Structural Visual Pre-Approval
 - Editable Design Artifact Approval
 - Design Freeze
-- Product UI/UX QA PASS
+- Design & Product UIUX QA PASS
 - Technical Acceptance
 - Final User/Business Acceptance
 

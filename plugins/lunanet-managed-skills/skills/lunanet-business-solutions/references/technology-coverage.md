@@ -23,6 +23,6 @@ Maintain deterministic discoverability of the complete technology surface withou
 17. **Physical IT / AV / Facilities Infrastructure**
 
 ## Application rule
-For each materially applicable surface, Solution Engineering may define need, requirements, HLD target state, sizing, component/service class, integration, NFR intent, technical cost/value drivers, risks and acceptance intent. Detailed implementation/LLD/runtime validation remains Engineering.
+For each materially applicable surface, Business & Solutions may define need, requirements, HLD target state, sizing, component/service class, integration, NFR intent, technical cost/value drivers, risks and acceptance intent. Detailed implementation/LLD/runtime validation remains Engineering.
 
 The technology-surface inventory is not a corporate service-line taxonomy and does not allocate ownership. Multi-surface solutions must be reconciled end-to-end rather than optimized as isolated layers.

@@ -20,4 +20,4 @@ Legal specialist applicability must remain explicit across these technology cont
 16. Cybersecurity
 17. Physical IT / AV / Facilities
 
-Technology presence alone does not activate Legal. Route only material legal/compliance consequences to the specialist method in `technology-legal-specialist-routing.md`.
+Technology presence alone does not activate Legal. Route only material legal/compliance consequences to the specialist method in `technology-legal-routing.md`.

@@ -6,7 +6,7 @@ Peer boundaries:
 - Solution: requirements, Sales Engineering, solution/service truth, HLD, sizing, fit and solution economics.
 - Project: scope, schedule, baseline, milestones, readiness, change, recovery, acceptance, handover and closure.
 - Engineering: implementation, runtime, tracking/automation implementation, technical SEO/performance.
-- Product UI/UX: journeys, IA, interaction, screens/states, accessibility/responsive and detailed experience authority.
+- Design & Product UIUX: journeys, IA, interaction, screens/states, accessibility/responsive and detailed experience authority.
 - Document: formal artifact mechanics, control, records and Document QA.
 - Legal: legal/regulatory/privacy/consent/advertising/competition/contract/certification interpretation/conformance.
 - Finance & Procurement: accounting/tax/FP&A/cash, authoritative economics, procurement/vendor controls and financial approval.

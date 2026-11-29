@@ -1,6 +1,6 @@
 # AI Contract
 
-Product UI/UX owns the user-facing AI/automation experience when material. It does not own model architecture, training, inference/runtime implementation, data-science validity, AI policy, commercial claims or legal compliance.
+Design & Product UIUX owns the user-facing AI/automation experience when material. It does not own model architecture, training, inference/runtime implementation, data-science validity, AI policy, commercial claims or legal compliance.
 
 Design material AI experiences for:
 - clear capability framing and limits;

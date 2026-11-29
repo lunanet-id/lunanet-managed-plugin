@@ -11,7 +11,7 @@ Engineering capability includes LLM/GenAI, RAG, vector retrieval, agents, prompt
 Implement model/service integration, inference/runtime architecture, retrieval/vector stores, data/runtime interfaces, tool execution controls, observability, evaluation harnesses, performance/cost/latency evidence, failure/degraded behavior, security controls, recovery and deployment/runtime verification within approved architecture and authority.
 
 ## Professional partition
-Do not turn technical model/runtime evidence into market claims, legal/compliance conclusions, Project acceptance, Solution HLD/value decisions, Product UI/UX design approval or human/business acceptance.
+Do not turn technical model/runtime evidence into market claims, legal/compliance conclusions, Project acceptance, Solution HLD/value decisions, Design & Product UIUX design approval or human/business acceptance.
 
 ## Evidence
 Keep provider/model/version, evaluation dataset/scope, prompt/orchestration/runtime configuration and actual result distinct. Do not generalize benchmark or test outcomes beyond what they prove.

@@ -56,9 +56,9 @@ For each material scenario, identify:
 - trigger for switching course;
 - key risk or dependency.
 
-## Corporate Finance vs Solution Engineering
+## Corporate Finance vs Business & Solutions
 
-Solution Engineering owns technical composition, quantities, requirements, feasibility and technical cost/value drivers. Finance & Procurement owns authoritative HPP/CAPEX/OPEX/TCO/lifecycle/unit/margin/payback/profitability/affordability treatment; Commercial owns customer price-setting/offer/commitment.
+Business & Solutions owns technical composition, quantities, requirements, feasibility and technical cost/value drivers. Finance & Procurement owns authoritative HPP/CAPEX/OPEX/TCO/lifecycle/unit/margin/payback/profitability/affordability treatment; Commercial owns customer price-setting/offer/commitment.
 
 Finance & Procurement owns corporate financial treatment and control, including budget availability, cash timing, liquidity, accounting/tax consequence, procurement/vendor implications and enterprise resource impact.
 
@@ -80,7 +80,7 @@ Adapt structure to the task; do not force it mechanically.
 
 
 ## Technology-economics split
-Keep corporate Finance/FP&A, cash, liquidity, working-capital, budget, forecast, scenario and variance discipline here. Route authoritative HPP/CAPEX/OPEX/TCO/lifecycle/unit/margin/payback/profitability/affordability modeling to `technology-economics-and-financial-modeling.md` while preserving integrated reconciliation.
+Keep corporate Finance/FP&A, cash, liquidity, working-capital, budget, forecast, scenario and variance discipline here. Route authoritative HPP/CAPEX/OPEX/TCO/lifecycle/unit/margin/payback/profitability/affordability modeling to `technology-economics-modeling.md` while preserving integrated reconciliation.
 
 ## Optimization strengthening
 Prioritize decision materiality and cash sustainability. Use the minimum-sufficient planning/model depth that preserves period, scenario, liquidity, obligation, variance and traceability requirements; do not add forecast/model granularity without material decision value.

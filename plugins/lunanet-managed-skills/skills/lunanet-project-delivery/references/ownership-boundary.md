@@ -5,7 +5,7 @@
 
 Project records readiness only from authoritative evidence/owner input. Schedule pressure never authorizes Project to manufacture another profession's PASS.
 
-## Solution Engineering interface
+## Business & Solutions interface
 Input: accepted target technical state, requirements/constraints, sizing/feasibility, architecture dependencies, technical acceptance intent.
 Project output: work-package/schedule/dependency/resource/gate/transition consequence; `SOLUTION IMPACT` when Project evidence challenges an assumed timing/readiness dependency.
 Boundary: Project never redesigns target solution/HLD to preserve schedule.
@@ -15,12 +15,12 @@ Input: implementation readiness, actual-state evidence, root-cause/blocker owner
 Project output: delivery consequence, issue/dependency escalation, forecast/recovery/change impact.
 Boundary: no configuration/deployment/root-cause/runtime PASS proxy.
 
-## Product UI/UX interface
+## Design & Product UIUX interface
 Input: design requirements/readiness, approved design/Design Freeze state, prototype/testing dependencies.
 Project output: milestone/dependency/resource/acceptance consequence.
 Boundary: Project coordinates design milestones but does not design the experience.
 
-## Document Production interface
+## Document & Operations interface
 Input: substantive deliverable readiness and document-production/status evidence.
 Project output: deliverable schedule, review/approval dependency, acceptance/handover consequence.
 Boundary: Project may require/timeline artifacts but does not own production mechanics or Document Final QA.
