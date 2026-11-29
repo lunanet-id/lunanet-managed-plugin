@@ -1,7 +1,7 @@
 {
   "name": "lunanet-managed-skills",
   "displayName": "LUNANET Managed Skills",
-  "version": "0.3.0+2026.11.29-r2.l3",
+  "version": "0.3.0+2026.11.29-r2.l4",
   "description": "Provider-neutral LUNANET Host Runtime Adapter, Professional skills, and CWS operational service.",
   "suggestedPrompts": [
     "Apply LUNANET HRA and help with this work."
@@ -15,8 +15,10 @@
     "cws"
   ],
   "author": {
-    "name": "LUNANET"
+    "name": "LUNANET",
+    "url": "https://github.com/lunanet-id"
   },
   "homepage": "https://lunanet.id",
-  "repository": "https://msp.luna.net.id/git/lunanet-managed-skills.git"
+  "repository": "https://msp.luna.net.id/git/lunanet-managed-skills.git",
+  "logo": "assets/lunanet-symbol-mark.png"
 }
