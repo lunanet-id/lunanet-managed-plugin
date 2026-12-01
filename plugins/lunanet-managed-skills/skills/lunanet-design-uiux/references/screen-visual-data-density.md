@@ -3,6 +3,12 @@
 ## Screen architecture
 A screen/view should express user goal, context, information hierarchy, available actions, system state and next-step logic. Avoid composing screens as arbitrary widget collections.
 
+## Page anatomy
+A common starting composition: active context or breadcrumb -> page title with primary action -> supporting description and secondary actions -> key information, metric or visual -> primary workspace -> detail (data, form, timeline, table) -> contextual help or detail. It is a starting pattern, not a mandatory template; product and task truth decide the composition.
+
+## Attention and action hierarchy
+Every screen establishes a clear information and action hierarchy and avoids equal high emphasis on unrelated elements. An attention budget and a complexity budget should be used so that competing primary buttons, strong alerts, animated visuals, oversized metrics, strong badges and highlights do not all demand attention at once.
+
 ## Visual hierarchy
 Use hierarchy to distinguish:
 - page/view identity;
@@ -14,6 +20,12 @@ Use hierarchy to distinguish:
 - help/explanation.
 
 Premium/modern quality comes from clarity, proportion, rhythm, typography, spacing, coherent motion and restraint—not decoration density.
+
+## Productive density
+Use available space where it improves productivity, and constrain width where excessive width hurts comprehension. Dense operational products may be compact while hierarchy and accessibility stay strong. Sparse "clean" layouts that hide required information or force extra navigation do not conform. Whitespace and minimalism are not quality outcomes in themselves: they must not starve the user of information, hide useful task, state, context or action information, force avoidable navigation, or leave operational workspace unused where more visible information would help without clutter. Comfortable is not sparse.
+
+## Density modes
+Operational tools may require compact/high-density modes; consumer/occasional tasks may require more guided spacing. Density is contextual, not a universal visual preference.
 
 ## Data experience
 For tables/charts/telemetry/dashboards resolve:
@@ -29,14 +41,38 @@ For tables/charts/telemetry/dashboards resolve:
 
 Do not invent metric semantics. Route definition gaps to the data/product owner.
 
-## Density modes
-Operational tools may require compact/high-density modes; consumer/occasional tasks may require more guided spacing. Density is contextual, not a universal visual preference.
+## Search layers
+Distinguish global search across modules and entities, local search within the current view or dataset, lookup or autocomplete for selecting an entity, and optional command or search layers for power users. A command layer is never the only route to essential capability.
 
-## Charts
-Choose visual encoding based on the analytical task. Provide labels/tooltips/table alternatives where material. Avoid decorative charts that obscure exact operational decisions.
+## Search results and zero results
+Results should give enough context to choose correctly (entity type, identifier, secondary label, status, location). A zero-result state names the condition and offers recovery: another term, removing filters, another identifier, or a create action when allowed.
 
-## Responsive information behavior
-Prioritize/recompose information; do not simply shrink. Define overflow, column priority, detail views, sticky context and touch/keyboard effects as applicable.
+## Filters
+- Layer filters as quick, standard and advanced by complexity.
+- Active filters stay visible (chips, tags, a summary or equivalent); clear-by-category and clear-all should be available when useful.
+- Heavy or expensive queries may need an explicit Apply/Search; lightweight filters may update directly.
+- Filter and navigation state should be preserved while the working context stays the same.
+- On narrow contexts a desktop filter sidebar should become a sheet, pane or full-screen filter experience rather than shrinking.
+
+## Choosing a visualization
+Choose the representation from the user's question and decision: metric, trend, comparison, distribution, capacity, location, relationship, process, alert or exception, or inspectable raw detail. Charts never exist to fill space, and repeating one fact across several visual types without decision value does not conform. Choose visual encoding based on the analytical task. Provide labels/tooltips/table alternatives where material. Avoid decorative charts that obscure exact operational decisions.
+
+## Interactive visualization
+- Visuals may offer focus details, selection, filtering, drill-down, timeframe, comparison, zoom/pan, series toggles and cross-highlighting when these improve understanding.
+- Forecast or predicted values are visually distinct from historical or actual values.
+- Real-time data shows its freshness (Live, Delayed, Stale, Disconnected).
+- Essential insight that is only visually perceivable gets an equivalent accessible non-visual representation when needed (`accessibility-human-factors.md`).
+
+## Data grid contract
+Material data grids may include sorting and multi-sort, filtering and search, column resize, visibility, reorder and pinning, pagination or controlled loading, bulk selection and actions, sticky headers, row detail or expansion, export, and loading, empty and error states, according to need. Do not apply interactive grid semantics (ARIA grid) to a plain table unless the interaction model genuinely needs them.
+
+## Pagination and large datasets
+- Starting rows-per-page options: 10 / 20 / 50 / 100, adjusted to measured dataset, rendering and API context; "All" only for safe datasets.
+- Large datasets should use server-side pagination, filtering, sorting and search when client-only processing would make results semantically incomplete or operationally unsafe.
+- Selection of the current page and of all matching records are clearly distinguished.
+
+## Responsive data presentation
+On narrow contexts tables may become priority-column views, list or record cards, detail screens, or controlled horizontal scroll when two-dimensional structure is essential. Never force large desktop grids into unreadable mobile layouts. Prioritize/recompose information; do not simply shrink. Define overflow, column priority, detail views, sticky context and touch/keyboard effects as applicable.
 
 ## Non-interactive visual communication method
 

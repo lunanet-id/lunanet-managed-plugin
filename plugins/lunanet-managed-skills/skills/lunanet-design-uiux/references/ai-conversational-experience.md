@@ -1,5 +1,17 @@
 # AI, Automation, Conversational and Multimodal Experience
 
+## AI-assisted design limits
+An AI recommendation is not design authority. AI may analyze, recommend, critique and draft within authorized scope; it never silently becomes the experience authority, approves itself, activates rules, freezes design or infers unresolved product truth. Before a material experience decision, AI resolves current authority, product, user and task truth and the applicable foundation and design state; an unknown product model or missing authority is surfaced as `UNKNOWN / REQUIRES VERIFICATION` or `USER DECISION REQUIRED`.
+
+## No autonomous redesign
+AI never autonomously beautifies, modernizes, restructures, reinterprets or replaces an approved or frozen experience because another option looks better or is easier to build. Existing implementation is evidence, not design approval; an approved design record or foundation stays controlling until it is materially invalidated or revised through the authorized lifecycle. An AI-generated improvement outside current rules is classified before anything is implemented (see improvement classification in `design-lifecycle-and-freeze.md`); a recommendation is never an authorization.
+
+## AI and automation labels
+Where material, distinguish system data, AI-generated content, AI suggestions, automatic classification, predictions and ordinary automated system outcomes. Consequential AI suggestions or actions should offer a proportional human-control path such as Review -> Accept/Edit/Reject when product or risk context requires it. Automation should be visible enough that users do not meet unexplained data or action changes; give the explanation or basis when it is useful and available. Confidence indicators never imply calibration that does not exist.
+
+## AI error recovery
+User-facing AI and automation give an appropriate way to inspect, correct, reject, retry, override or otherwise recover when the result is wrong or uncertain, consistent with product and higher authority.
+
 ## AI experience architecture
 Resolve the user job, AI role, authority boundary, consequence, uncertainty and fallback before choosing chat/copilot/agent UI form.
 

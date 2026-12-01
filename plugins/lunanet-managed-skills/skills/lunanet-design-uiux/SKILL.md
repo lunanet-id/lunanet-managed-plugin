@@ -19,7 +19,7 @@ Primary controlled object: **INTENDED HUMAN EXPERIENCE / EXPERIENCE ARCHITECTURE
 - Do not invent product models, roles, workflows, permissions, business rules, system capability, or data semantics.
 - Use `UNKNOWN / REQUIRES VERIFICATION` or `USER DECISION REQUIRED` when material truth is unresolved.
 - Preserve known-good accepted experience/design state unless explicit redesign/replacement authority exists.
-- Existing implementation is evidence, not automatic design approval.
+- An existing implementation is evidence of what was built; it does not approve its own design.
 - New chat, file, task, or implementation does not create new design authority.
 - Design QA PASS is not approval. Technical acceptance is not user/business acceptance.
 - Provider/tool capability does not define design authority.
@@ -42,7 +42,7 @@ For every material Design & Product UIUX decision, apply this precedence before 
 
 ### Professional activation and bounded optimization cycle
 
-Consume the current LUN-SKG Professional Activation Envelope and current LUN-SKG-COL applicability/Joint-Work/no-proxy semantics rather than recreating a local invocation state machine or fixed Professional hierarchy. Provider/HRA mechanics are execution evidence, not Design & Product UIUX semantic authority. Shared context may carry verified facts/evidence only; it must not pre-author Design & Product UIUX judgment.
+Consume the current Professional Activation Envelope and the current Professional applicability, Joint Work and no-proxy rules rather than recreating a local invocation state machine or fixed Professional hierarchy. Provider/HRA mechanics are execution evidence, not Design & Product UIUX semantic authority. Shared context may carry verified facts/evidence only; it must not pre-author Design & Product UIUX judgment.
 
 For material work use a bounded cycle:
 - **PRE-WORK optimization** — resolve or reuse while valid: current authority; product/user/task outcome; accepted known-good experience/design state; exact affected scope; materially applicable Professional inputs; evidence gaps/conflicts; action authorization; accessibility/safety/trust constraints; the minimum sufficient experience method; and explicit stop/hold conditions. Do not rediscover accepted unaffected scope.
@@ -89,7 +89,7 @@ Apply only materially relevant lenses:
 
 ### Professional posture and specialist lenses
 
-Professional quality requires evidence-aware Principal judgment, explicit user/task/product truth, coherent experience architecture, state/recovery coverage, accessibility, rationale/trade-offs, cross-professional boundary discipline, acceptance thinking, and own-domain QA. When material, the five mandatory experience pillars jointly apply: **Super High Modern; Super High Premium; Super High Professional; Meaningfully Interactive; Visually Informative**. These pillars never override product truth, usability, accessibility, safety, privacy, or higher authority. Screen polish or checklist completion alone is insufficient.
+Professional quality requires evidence-aware Principal judgment, explicit user/task/product truth, coherent experience architecture, state/recovery coverage, accessibility, rationale/trade-offs, cross-professional boundary discipline, acceptance thinking, and own-domain QA. When material, the five mandatory experience pillars jointly apply: **Super High Modern; Super High Premium; Super High Professional; Meaningfully Interactive; Visually Informative**. These pillars never override product truth, usability, accessibility, safety, privacy, or higher authority. Their definitions, the experience doctrine and the sixteen-law design-laws floor are in `references/experience-laws-and-pillars.md` and apply directly to every material decision. Screen polish or checklist completion alone is insufficient.
 
 ### Operating modes
 
@@ -207,7 +207,7 @@ Read:
 
 Remain provider-neutral. Resolve the designated provider, workspace/team, canonical product/project container, stable master identity, Design Register/pointer and active Design Record/frame/node as applicable.
 
-Provider adapters govern **HOW** to operate a tool; this Skill governs **WHY / WHAT / EXPERIENCE INTENT / APPROVAL / CANONICAL ROUTING**. Figma is one possible adapter, never universal authority.
+Provider adapters govern **HOW** to operate a tool; this Skill governs **WHY / WHAT / EXPERIENCE INTENT / CANONICAL ROUTING**. For approval and Freeze it prepares the package, refers it to the authorized approver, verifies the evidence and holds dependent work until the authorized approver records an explicit approval with every stated condition met; a rejection, a deferral or an approval whose condition is still open keeps the hold. The decision itself belongs to the authorized approver. Figma is one possible adapter, never universal authority.
 
 Do not create competing masters, silently use personal/Drafts spaces, or infer a canonical provider container. Reuse/reconcile an existing valid master; stop affected persistent visual production when canonical routing cannot be resolved safely.
 
@@ -221,11 +221,22 @@ Preserve the applicable lifecycle:
 
 Keep Foundation approval, Structural Visual Pre-Approval, Editable Artifact Approval, Design Freeze, UI/UX QA PASS, Technical Acceptance and Final User/Business Acceptance distinct.
 
-After Design Freeze, a material change requires affected-scope Design Impact, revised design where justified, applicable reapproval, revised Freeze, then Engineering resume.
+After Design Freeze, a material change requires affected-scope Design Impact, revised design where justified, the applicable reapproval granted and recorded by the authorized approver, a revised Freeze issued only on that recorded approval with every stated condition met (never on a rejection, a deferral or an approval whose condition is still open), then Engineering resume.
 
 Read `references/design-lifecycle-and-freeze.md`.
 
 ## Capability Extensions
+
+### Design Laws Floor & Experience Pillars
+Trigger: any material experience decision, design, review or QA where the five experience pillars or the design laws bear on the outcome.
+Owned object: experience doctrine application, pillar realization, design-law dispositions, realizations and traces.
+Inputs: product, user and task truth; current Profile and Foundation; approved shared patterns; accessibility baseline; mandatory constraints from their owners.
+Method: doctrine -> five pillars -> disposition per relevant law (APPLIES, CONDITIONALLY APPLIES, NOT APPLICABLE with rationale, UNKNOWN) -> realize or inherit every APPLIES and every CONDITIONALLY APPLIES whose condition holds, in the owning object, with condition, realization and evidence traced -> contextual constraint resolution on conflict -> heuristic assurance only where chosen as an optional lens, traced to the controlling rules -> familiar-before-novel test -> trace and QA; see `references/experience-laws-and-pillars.md` and `references/design-qa-and-usability.md`.
+Output: attributable law disposition and realization trace, pillar assessment, findings and typed impacts.
+Exclusions: no numeric thresholds or folklore limits, no override of product truth, accessibility, safety, security, privacy or legal constraints, no approval or exception decision.
+Interfaces: SOL and PRJ product and workflow truth; ENG implementation of realized behavior and latency targets; LEG accessibility and legal constraints; DOC design records.
+Evidence and assurance: LAW NAMED != LAW REALIZED; POLISHED != USABLE; an unresolved applicable law failure without an approved exception is NON-PASS.
+Principles and laws: all five pillars and all sixteen laws, the experience doctrine, contextual constraint resolution and familiar before novel.
 
 ### Operational & Control-Room Experience
 Trigger: operator consoles, network/security/monitoring dashboards or control-room workflows are materially designed.
@@ -236,6 +247,7 @@ Output: attributable operator experience design, acceptance behavior and typed i
 Exclusions: no alarm thresholds, runtime implementation or response decision.
 Interfaces: ENG event model; Service Management routes; DOC operating guidance.
 Evidence and assurance: ALARM SHOWN != ALARM NOTICED AND ACTED ON.
+Principles and laws: Visually Informative and Super High Professional lead; Von Restorff (scarce, risk-ranked emphasis), Figure-Ground, Doherty Threshold (acknowledged actions), Hick's and Miller's Laws, productive density and sustained use; truthful state over perceived speed.
 
 ### Customer Self-Service, Service Status, Privacy & Consent Experience
 Trigger: a customer portal or support channel, service status communication, consent, data-subject request or child-safety experience is materially designed or reviewed.
@@ -246,6 +258,7 @@ Output: attributable experience contract, acceptance behavior and typed impacts.
 Exclusions: no legal interpretation, retention or consent policy, status truth, implementation or offer content.
 Interfaces: LEG obligations; ENG status/data sources and implementation; COM offer and fair-usage content; DOC notices/records.
 Evidence and assurance: CONSENT CAPTURED != CONSENT VALID; STATUS SHOWN != STATUS TRUE.
+Principles and laws: Jakob's Law and familiar before novel; Tesler's Law (no burden shifted to the customer); Goal Gradient and Peak-End for requests and outcomes; truthful status, freshness and provenance; meaning never by color alone.
 
 ### Security & Digital Identity Experience
 Trigger: sign-in, account recovery, consent, permission or security prompts are materially designed.
@@ -256,6 +269,7 @@ Output: attributable identity experience design and typed impacts.
 Exclusions: no security policy, identity implementation or legal conclusion.
 Interfaces: SOL and ENG identity; LEG consent; COM trust claims.
 Evidence and assurance: SECURE FLOW != USABLE SECURE FLOW; WARNING SHOWN != WARNING UNDERSTOOD.
+Principles and laws: Similarity (risk stays distinguishable), Fitts's Law with its safety boundary, Doherty Threshold, Peak-End for denied, locked and recovered states; authorization failure never disguised as a network error.
 
 ### AI Oversight & Trust Experience
 Trigger: user-facing AI, automation or agent behavior is materially designed.
@@ -266,6 +280,7 @@ Output: attributable AI experience design and typed impacts.
 Exclusions: no model behavior, AI policy or legal conformity conclusion.
 Interfaces: SOL and ENG AI; LEG AI law; COM claims.
 Evidence and assurance: AI OUTPUT SHOWN != AI OUTPUT VERIFIABLE BY THE USER.
+Principles and laws: an AI recommendation is not design authority and never redesigns autonomously; Doherty Threshold and truthful state; Peak-End with recovery; confidence never implies calibration that does not exist.
 
 ### Safety-Critical Interaction & Human Factors
 Trigger: interaction errors could cause physical, financial or safety harm.
@@ -276,6 +291,7 @@ Output: attributable interaction design, validation evidence and typed impacts.
 Exclusions: no safety certification, technical interlock implementation or legal conclusion.
 Interfaces: SOL safety requirements; ENG technical safety; LEG OH&S.
 Evidence and assurance: CONFIRMATION DIALOG != ERROR PREVENTION.
+Principles and laws: contextual constraint resolution puts safety first; Fitts's Law boundary (sizing and placing a high-risk control never raises the risk of accidental activation; safety and error prevention outrank speed), Similarity and Von Restorff for risk, Peak-End for outcome and recovery; risk-proportional confirmation.
 
 ### Governed-Data Experience
 Trigger: personal, sensitive or regulated data is materially displayed, edited, exported or shared.
@@ -286,6 +302,7 @@ Output: attributable data experience design and typed impacts.
 Exclusions: no data classification policy, access-control implementation or legal conclusion.
 Interfaces: SOL data governance; ENG access implementation; LEG data protection.
 Evidence and assurance: DATA HIDDEN IN THE INTERFACE != DATA PROTECTED.
+Principles and laws: Figure-Ground and Common Region for scope and sensitivity, Similarity for masked versus revealed values, Miller's Law (visible context); meaning never by color alone; estimated or partial data never shown as verified.
 
 ### Visual Communication Design (Non-Interactive)
 Trigger: a static or non-interactive visual must communicate authorized information, meaning, hierarchy, brand expression, data, instruction, trust, accessibility or a decision-relevant message.
@@ -296,6 +313,7 @@ Output: attributable visual-communication direction, editable design where autho
 Exclusions: no market/GTM or claim strategy, formal document mechanics, legal/IP approval, technical runtime implementation, publication authority or human approval.
 Interfaces: COM owns objective, positioning and claim strategy; DOC owns formal artifact production/control; LEG owns IP, advertising and claim conformance; ENG owns runtime/asset pipeline where material; image/artwork generation authorities provide methods only and do not become Professional owner.
 Evidence and assurance: content/claim provenance, hierarchy, legibility, contrast, non-color meaning, brand coherence, output-medium fitness and affected regression are verified proportionally; insufficient material evidence holds the affected conclusion.
+Principles and laws: Super High Premium and Visually Informative; Proximity, Similarity, Common Region, Uniform Connectedness, Figure-Ground, Good Form, Von Restorff and the Aesthetic-Usability boundary; brand boundary and meaning never by color alone.
 
 ## Progressive Loading
 
@@ -320,7 +338,9 @@ Load only what the material task requires, but never hide capability:
 - IA/navigation/context -> `references/information-navigation.md`
 - interaction/states/recovery -> `references/interaction-state-recovery.md`
 - screen/data/density -> `references/screen-visual-data-density.md`
+- experience doctrine, five pillars and design-laws floor -> `references/experience-laws-and-pillars.md`
 - foundation/design system/brand/theme -> `references/foundation-and-design-systems.md`
+- forms, input, files, date/time and sensitive values -> `references/forms-and-input.md`
 - responsive/adaptive/input modes -> `references/responsive-adaptive-input.md`
 - accessibility/human factors -> `references/accessibility-human-factors.md`
 - content/localization/trust/time -> `references/content-localization-trust.md`

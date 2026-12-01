@@ -27,6 +27,8 @@ Engineering may return:
 Design & Product UIUX evaluates experience consequence; it does not silently change technical truth.
 
 ## Design Impact
+Engineering implements the approved, frozen intended experience. When technical reality materially contradicts the approved design, Engineering returns a Design Impact instead of silently redesigning the UI; Design & Product UIUX reopens only the affected design scope, refers the revised design for the required approval and issues a revised Freeze only once the authorized approver has recorded an explicit approval of it with every stated condition met; a rejection, a deferral or an approval whose condition is still open issues no revised Freeze and keeps dependent visible implementation on hold. Non-visible engineering that does not depend on the affected decision may continue when its own prerequisites, dependencies and authorization hold.
+
 A material implementation constraint/change that affects intended experience triggers affected-scope Design & Product UIUX review. Classify whether:
 - design can remain unchanged;
 - approved flexibility covers the variation;

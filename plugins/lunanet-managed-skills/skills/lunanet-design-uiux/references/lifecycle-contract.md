@@ -19,7 +19,7 @@ For material Design & Product UIUX, preserve distinct states:
 
 ## Affected-scope change
 A material change after Freeze:
-`STOP affected implementation -> DESIGN IMPACT -> affected UI/UX review -> revise if justified -> applicable approval -> revised Freeze -> Engineering resumes`.
+`STOP affected implementation -> DESIGN IMPACT -> affected UI/UX review -> revise if justified -> explicit approval, with every stated condition met, granted and recorded by the authorized approver (a rejection, a deferral or an approval whose condition is still open keeps the hold; a rejection returns to revision) -> revised Freeze issued on that recorded approval -> Engineering resumes`.
 Do not reopen unrelated accepted scope without proven dependency.
 
 ## Evidence inheritance
