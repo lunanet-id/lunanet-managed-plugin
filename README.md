@@ -4,7 +4,7 @@
 
 # LUNANET Managed Skills
 
-**Version:** `0.4.0+2026.12.02-r1.l4` · **Binding:** `2026.12.02-r1` · **Tag:** `binding/2026.12.02-r1.l4` · **Website:** https://lunanet.id
+**Version:** `0.5.0+2026.12.04-r1.l4` · **Binding:** `2026.12.04-r1` · **Tag:** `binding/2026.12.04-r1.l4` · **Website:** https://lunanet.id
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
@@ -74,7 +74,7 @@ Lalu **Customizations → LUNANET Managed Skills → Accounts**: `lunanet-msp-go
 
 ### Verifikasi
 
-Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `2026.12.02-r1`. Halaman plugin menampilkan versi `0.4.0+2026.12.02-r1.l4` dan 10 skill.
+Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `2026.12.04-r1`. Halaman plugin menampilkan versi `0.5.0+2026.12.04-r1.l4` dan 10 skill.
 
 ### Pembaruan
 
@@ -153,7 +153,7 @@ Then **Customizations → LUNANET Managed Skills → Accounts**: `lunanet-msp-go
 
 ### Verification
 
-In a new session ask: *"Call `governance_get_binding`."* Expected: `state` = `VALID` and `pinnedTag` = `2026.12.02-r1`. The plugin page shows version `0.4.0+2026.12.02-r1.l4` and 10 skills.
+In a new session ask: *"Call `governance_get_binding`."* Expected: `state` = `VALID` and `pinnedTag` = `2026.12.04-r1`. The plugin page shows version `0.5.0+2026.12.04-r1.l4` and 10 skills.
 
 ### Updating
 
