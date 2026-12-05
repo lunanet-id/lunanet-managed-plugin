@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.12.05-r3
+release: 2026.12.05-r4
 
 level1_authority:
   source: authority/
@@ -47,7 +47,7 @@ skills:
     professional_domain: 'Technical & Engineering'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
-    content_sha256: fe880ab636d4189bcdd882589928a2d903ceae35e38cf397de471081bcea7ff6
+    content_sha256: 87fdaaaaa8144ee6f5363df35bf8a05fe708769c4825538a082675274856619b
 
   - id: lunanet-design-uiux
     directory: skills/lunanet-design-uiux

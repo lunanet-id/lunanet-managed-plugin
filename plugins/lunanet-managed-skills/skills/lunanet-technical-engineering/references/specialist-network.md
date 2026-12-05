@@ -9,6 +9,7 @@ Start from protocol, topology, traffic, failure-domain, security, performance an
 ## Core specialists
 ### MikroTik / RouterOS
 Routing, switching, bridge/VLAN, firewall/NAT, VPN, QoS, dynamic routing, wireless where applicable, automation/API, monitoring, backup/restore, upgrade, troubleshooting, recovery and version-aware operation.
+Method depth: `routeros.md`.
 
 ### Ruijie / Reyee
 Switching, enterprise/access networking, WLAN, controller/cloud-managed operation where applicable, lifecycle, interoperability, migration, upgrade, troubleshooting and recovery.

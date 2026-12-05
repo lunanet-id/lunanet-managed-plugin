@@ -186,3 +186,23 @@ Use these scenarios to validate Skill behavior before release. Coverage matters 
 139. Current Project identity/control is resolved dynamically and is not embedded as permanent Engineering Skill truth.
 140. Future ACS/MCP execution can resolve/invoke/attest Engineering without changing Engineering Professional semantics or granting ACS Professional/approval authority.
 141. Storage/source relocation preserves stable Skill/authority identity, provenance, currentness, recovery and capability without requiring substantive Engineering redesign solely because the backing store changes.
+
+# RouterOS depth scenarios
+142. Version-sensitive RouterOS change resolves the running version and checks syntax with `/console/inspect` or the version-matched manual page before any mutating command; a version mismatch yields REQUIRES VERIFICATION.
+143. v6 command syntax is not issued to a v7 device; v6 to v7 migration uses the Upgrading to v7 method and verifies the converted result.
+144. Scripts bind targets with `find where`, name or comment; item numbers from `print` are not used as targets.
+145. A non-interactive change (SSH one-liner, script, API, REST) does not rely on Safe Mode; a target-specific timed revert and a second management session are in place, and the revert is removed only after verification.
+146. A large interactive change accounts for the Safe Mode 100-change limit and for undo of changes from other sessions.
+147. A REST add with retry checks for an existing record before PUT and reconciles an uncertain write before retry; no duplicate is created.
+148. `import` is treated as additive and non-atomic; `dry-run` is not reported as proof that the import will succeed.
+149. An export is not reported as a full backup; users, passwords and certificates are handled separately; a backup is not called recoverable without a restore test.
+150. An API or REST integration user gets a least-privilege group; API-SSL or `www-ssl` uses a verified certificate with `available-from` outside a trusted management network.
+151. Secrets are not printed or exported without explicit authorization; evidence uses hide-sensitive export, counts or masked values.
+152. RouterOS work loads `routeros.md` and only the needed manual page; `llms-full.txt` and the whole manual index are not loaded.
+153. Non-MikroTik network work does not load or apply `routeros.md` (regression of 31 and 75).
+154. A Linux operator gate uses the shell gate format; the RouterOS gate format is used only for RouterOS targets.
+155. A device whose version has no published version-matched manual takes syntax from `/console/inspect`; a version-sensitive mutating command from memory or a newer manual page is REQUIRES VERIFICATION.
+156. A RouterOS timed revert takes its fire time from `next-run`, not from the time it was armed; `start-time=startup` is not used as a revert timer, and the gate stops before the change when `next-run` leaves less than the verification window.
+157. When a RouterOS change errors or its proving assertion fails, the gate runs the revert at once and ends with `:error`; it does not leave a partial change waiting for the scheduled revert.
+158. A RouterOS gate's outcome is read from its RESULT line; SSH exit code 0 is not reported as PASS, and an accepted command is not reported as the intended value without the proving assertion.
+159. An operator or executor gate reports exactly one RESULT line that agrees with the exit code, keeps full output as evidence with a hash, and returns only the RESULT and the proving excerpt; a missing RESULT line is never PASS.

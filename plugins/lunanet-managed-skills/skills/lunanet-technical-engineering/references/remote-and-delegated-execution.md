@@ -46,31 +46,52 @@ Method for material Engineering execution performed by a human operator, an AI E
 
 ## Operator shell gate format (Linux/Unix; equivalent outcome on other shells)
 
-- One gate = one complete copy-paste block with a stable Gate ID; never split a heredoc, script, SQL or migration block; no prose inside the block.
-- Before the block state: Gate ID, purpose, target, session user and effective user when different, working directory, expected effect, expected PASS, evidence to return and STOP condition.
-- Inside: `set -eu`, `set -o pipefail` when pipelines matter, an EXIT trap that preserves the return code and always prints the result and closing boundary; print PASS markers only after the proving assertion succeeds; add a BASELINE section only when prior evidence is invalidated.
-- Operator returns the raw output from START COPY to END COPY inclusive, then stops unless continuation is authorized. Missing END COPY is reported as such and is never PASS.
+- One gate = one complete block with a stable Gate ID; never split a heredoc, script, SQL or migration block; no prose inside the block.
+- Before the block state: Gate ID, purpose, target, session user and effective user when different, working directory, expected effect, proving assertion and STOP condition.
+- Inside: `set -eu`, `set -o pipefail` when pipelines matter, and an EXIT trap that prints exactly one `<GATE_ID> RESULT: PASS` or `RESULT: FAIL rc=<n>` line. The proving assertion is a command that exits non-zero on failure. The executor's captured output and exit code are the evidence; no START/END boundary lines.
+- No RESULT line, or a RESULT line that disagrees with the exit code, is never PASS.
+- Executor efficiency: run independent read-only checks together in one call and keep each mutation its own gate; write the full output to an evidence file with its SHA-256 and return only the RESULT line and the excerpt that proves the assertion; read target identity and version once per target per session, again only after a reboot, upgrade or target change; compute waits from known times instead of polling.
 
 ```bash
 bash <<'BASH'
 set -eu
 set -o pipefail
-gate_id="<GATE_ID>"; gate_type="<GATE_TYPE>"
-gate_exit() { rc=$?; trap - EXIT; echo
-  if [ "$rc" -eq 0 ]; then echo "$gate_id RESULT: PASS"; else echo "$gate_id RESULT: FAIL rc=$rc"; fi
-  echo "===================== END COPY $gate_id ====================="; exit "$rc"; }
-trap gate_exit EXIT
-echo "==================== START COPY $gate_id ===================="
-echo "=== GATE CONTEXT ==="; echo "gate=$gate_id"; echo "type=$gate_type"
-echo "session_user=$(id -un)"; echo "effective_user=$(id -un)"; printf "host="; hostname
-echo "=== WORKING DIRECTORY ==="; cd <canonical-working-directory>; pwd
-echo "=== EXECUTION / VALIDATION ==="
-<gate-specific-commands-and-assertions>
-echo "PASS: <specific acceptance statement>."
+gate_id="<GATE_ID>"
+trap 'rc=$?; if [ "$rc" -eq 0 ]; then echo "$gate_id RESULT: PASS"; else echo "$gate_id RESULT: FAIL rc=$rc"; fi' EXIT
+cd <canonical-working-directory>
+echo "$gate_id user=$(id -un) host=$(hostname) cwd=$(pwd)"
+<gate-specific-commands-and-proving-assertions>
 BASH
 ```
 
 Runtime-user variant only when the runtime contract requires it: wrap with `sudo -u <runtime-user> -H env CDS_SESSION_USER="$(id -un)" bash <<'BASH'` and print `session_user=${CDS_SESSION_USER:-unknown}`. The runtime user comes from actual state, never a guess; `sudo -u -H` does not reproduce a service manager, container or secret-manager environment.
+
+## RouterOS device gate (CLI) and API/REST receipt
+
+- One gate = one complete block with a stable Gate ID and no prose inside. The outcome is the `<GATE_ID> RESULT:` line; the SSH exit code is not used, because a block that ends in `:error` still returns 0 over SSH. No RESULT line means not PASS.
+- Before the block, state: Gate ID, purpose, target identity, running version and the reference version the syntax comes from, session user, affected menus, expected effect, proving assertion, revert delay and verification window, the open second management session, and the STOP condition. Do not start when the revert time would cross midnight.
+- The block arms a named revert script, checks `next-run`, makes the change, and runs the revert at once when the change errors, the assertion fails or the revert window is too short. Removing the revert is a separate gate, run only after verification from the second management session.
+- Method and pitfalls: `routeros.md`.
+
+```routeros
+{
+:local gate "<GATE_ID>"; :local d <revert-delay>; :local w <verification-window>
+:put ("$gate target=" . [/system/identity/get name] . " version=" . [/system/resource/get version])
+/export terse path=<affected-menu>
+/system/script/add name=<revert-name> source="<revert-commands>; /system/scheduler/remove [find where name=<revert-name>]; /system/script/remove [find where name=<revert-name>]"
+/system/scheduler/add name=<revert-name> start-time=([/system/clock/get time] + $d) interval=$d on-event="/system/script/run <revert-name>"
+:local nr [/system/scheduler/get [find where name=<revert-name>] next-run]
+:put ("$gate revert next-run=" . $nr)
+:if (([:totime [:pick $nr 11 19]] - [/system/clock/get time]) < $w) do={ /system/script/run <revert-name>; :put "$gate RESULT: STOP revert window too short"; :error "$gate stop" }
+:if ([:onerror e in={
+<change-commands>
+} do={ :put "$gate change error: $e" }]) do={ /system/script/run <revert-name>; :put "$gate RESULT: FAIL rolled back"; :error "$gate failed" }
+:if (<proving-assertion>) do={ /export terse path=<affected-menu>; :put "$gate RESULT: PASS" } else={ /system/script/run <revert-name>; :put "$gate RESULT: FAIL assertion, rolled back"; :error "$gate assertion" }
+}
+```
+
+- `<proving-assertion>` counts with `[:len [<menu>/find where …]]`, never `print count-only`.
+- API/REST receipt: method and path (or API command word), HTTP status or `!done`/`!trap`, affected `.id` values, verification GET or print result, revert state (armed, fired, removed). Never include Authorization headers or bodies that carry secrets.
 
 ## Executor instruction and receipt fields
 

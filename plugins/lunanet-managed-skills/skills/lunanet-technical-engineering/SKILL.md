@@ -322,6 +322,7 @@ Load only what the task needs. Do not blanket-load all references on ordinary wo
 - video management/VSaaS: camera sizing, storage, analytics, alarm receiving, footage evidence → `references/video-surveillance-vsaas.md`
 - multi-tenant SaaS and e-commerce: tenancy isolation, metering, checkout and payments, peak load → `references/saas-and-ecommerce-platform.md`
 - wholesale transit to downstream providers, exchange/peering, edge caching → `references/wholesale-transit-edge.md`
+- MikroTik/RouterOS device, CLI, scripting, binary API or REST API work → `references/routeros.md` + `references/specialist-network.md`
 - cloud/system/platform/DevOps/reliability/operations/performance → `references/cloud-devops-reliability.md`
 - visible UI implementation / Design-vs-Actual → `references/uiux-implementation.md`
 - AI-assisted/agentic Engineering execution → `references/ai-assisted-agentic-engineering.md`

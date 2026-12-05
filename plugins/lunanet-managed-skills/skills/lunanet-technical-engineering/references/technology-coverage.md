@@ -53,6 +53,8 @@ MikroTik/RouterOS; Ruijie/Reyee; Ubiquiti/UniFi/UISP/airOS; Proxmox VE; Synology
 
 Provider expertise is implementation depth, not selection/procurement/commercial authority. Other providers remain addressable through the neutral capability kernel plus current authoritative deepening.
 
+MikroTik/RouterOS method depth (version gate, CLI and scripting, safe change, REST and binary API, evidence) → `routeros.md`.
+
 ## Linux parent breadth
 Linux/Unix-like Engineering is cross-distribution. Ubuntu is a core platform specialist, not exclusive Linux support. Include Debian, AlmaLinux, Rocky Linux, Red Hat Enterprise Linux and other applicable distributions when material.
 

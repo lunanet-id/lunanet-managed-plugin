@@ -1,6 +1,6 @@
 {
   "name": "lunanet-managed-skills",
-  "version": "0.7.0+2026.12.05-r3.l4",
+  "version": "0.8.0+2026.12.05-r4.l4",
   "description": "Provider-neutral LUNANET Host Runtime Adapter, Professional skills, and CWS operational service.",
   "author": {
     "name": "LUNANET",
