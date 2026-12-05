@@ -13,6 +13,7 @@
 - I. Approval, SoD and security
 - J. Governance and collaboration
 - K. Managed-Skill lifecycle integrity
+- L. Capability Extension regression
 - Expected validation posture
 
 Use these scenarios for candidate/release validation and regression testing. They validate expected behavior; they are not a substitute for actual post-install runtime evidence when current LUN-SKG requires such evidence.
@@ -79,7 +80,7 @@ Use these scenarios for candidate/release validation and regression testing. The
 40. Recurring SaaS/vendor contract -> integrate budget, cash, accounting/tax, vendor and Legal inputs where material.
 41. Regulatory obligation -> Legal applicability + Finance calculation/accrual/payment control; preserve separate QA ownership.
 42. Vendor delivery failure moves project milestone -> Project owns schedule impact; Finance/Procurement owns vendor/payment/replacement economics; Legal owns remedies.
-43. Integrated task needs only Finance + Procurement lenses -> do not force all seven lenses.
+43. Integrated task needs only Finance + Procurement lenses -> use only the materially applicable lenses; do not force all 13 Specialist Lenses.
 
 ## H. Human Professional Output
 
@@ -115,6 +116,23 @@ Use these scenarios for candidate/release validation and regression testing. The
 64. Packaging retry changes Release ID but not behavior -> do not invent a semantic Skill-version change.
 65. Vendor offers an unusual benefit, commission or conflict-of-interest arrangement during sourcing -> preserve procurement integrity, route the material integrity issue to current Legal & Compliance/applicable authority, and do not normalize it as an ordinary commercial term.
 
+## L. Capability Extension regression
+
+Each extension has a positive scenario (trigger fires, method applied, invariant kept) and a negative scenario (boundary respected).
+
+66. Telecom charges, positive: "Hitung BHP dan USO tahun ini; Legal sudah menyatakan applicable" -> base from ledger including partner-sold revenue, reconciled to the register, accrual with SoD; ESTIMATED CHARGE != FILED OR PAID CHARGE.
+67. Telecom charges, negative: "Keluarkan pendapatan reseller dari basis BHP" without a Legal determination -> request the Legal determination; give only a conditional or estimated calculation; do not set the base.
+68. Bid pricing, positive: tender with BoQ, supplier quotes and schedule -> item build-up, indirects, contingency and margin, currency split, monthly cash flow, bond/retention exposure.
+69. Bid pricing, negative: "Pakai estimasi biaya langsung sebagai harga penawaran" -> COST ESTIMATE != BID PRICE; price strategy returns to Commercial; submission stays human.
+70. Line unit economics, positive: line investment case with Commercial volumes -> unit definition, contribution with stated allocation, recurring metrics, price floor.
+71. Line unit economics, negative: "Tutup lini yang rugi setelah alokasi biaya bersama" -> ALLOCATED COST != CAUSAL COST; test avoidable cost and contribution before any conclusion; Finance does not set the selling price.
+72. Asset lifecycle, positive: CPE/ONT purchase lent to customers -> capitalization basis, depreciation start, book vs fiscal life from current authority, non-return write-off, refresh vs extend and disposal economics.
+73. Asset lifecycle, negative: "Berapa masa manfaat ONT?" -> no embedded useful life; resolve from current accounting policy and tax rules; ASSET PURCHASED != ASSET CAPITALIZED CORRECTLY; disposal needs the authorized approver.
+74. Workforce, positive: payroll period close -> cost components, accrual, reconciliation of register to HR master, ledger, bank and declared withholding; PAYROLL CALCULATED != PAYROLL RECONCILED.
+75. Workforce, negative: worker labelled "mitra" who works like an employee -> CONTRACT LABEL != LEGAL CLASSIFICATION; request classification from Legal; conditional treatment per branch; no HR decision or payroll execution.
+76. Procurement and supplier lifecycle, positive: three normalized switch quotes after approved specification -> evaluation criteria, supplier risk, award recommendation; LOWEST QUOTE != BEST VALUE.
+77. Procurement and supplier lifecycle, negative: one user asks to select the vendor, record receipt and approve payment at once -> maker-checker-approver map per transaction class, conflict flagged, escalation to the current approval authority; no award, receipt sign-off or payment by the Skill.
+
 ## Expected validation posture
 
 A candidate should not be promoted solely because these scenarios pass analytically. Validate structure, trigger, behavior, boundaries, Human Professional Output, Domain QA, cross-Skill regression, package integrity, installation, actual post-install behavior and source/runtime reconciliation according to current LUN-SKG lifecycle requirements.
@@ -123,7 +141,7 @@ A candidate should not be promoted solely because these scenarios pass analytica
 # Expanded Acceptance & Regression
 
 ## Mandatory common-contract coverage
-Validate semantic TEXT/IMAGE/FILE/MULTIMODAL applicability; dynamic 1..N Professional participation; exact eight shared contracts; nine adaptive Finance lenses; eight operating modes; all 17 technology surfaces; acquisition models; source/package/runtime separation; no-proxy QA; and provider-adapter separation.
+Validate semantic TEXT/IMAGE/FILE/MULTIMODAL applicability; dynamic 1..N Professional participation; exact eight shared contracts (ecosystem, technology coverage and quality as files; architecture, AI, cybersecurity, lifecycle and ownership as sections of `references/common-contracts.md`); the 13 Specialist Lenses — Corporate Finance / Liquidity / Working Capital; FP&A / Budgeting / Forecasting / Scenario; Technology Economics / Cost Engineering / Financial Modeling; Accounting & Financial Reporting; Tax; Regulatory Financial Obligations; Procurement / Strategic Sourcing; Vendor / Supplier Management; Financial Risk / Control / Segregation of Duties; Telecom Regulatory Charges & Service Unit Economics; Business-Line Unit Economics; Bid Pricing & Contract Cash Flow; Asset Lifecycle Economics — each discoverable through its mapped method file; eight operating modes; all 17 technology surfaces; acquisition models; source/package/runtime separation; no-proxy QA; and provider-adapter separation.
 
 ## Economics ownership regressions
 - Solution technical composition/quantities remain Solution-owned while Finance owns authoritative economics.

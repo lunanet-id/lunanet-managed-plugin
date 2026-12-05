@@ -1,6 +1,6 @@
 ---
 name: lunanet-finance-procurement
-description: Perform LUNANET Finance & Procurement professional-domain work covering corporate finance, FP&A, budgeting/forecasting, authoritative technology economics and financial modeling, accounting, tax financial treatment, regulatory financial obligations including telecom regulatory charges, service and business-line unit economics, bid pricing and cash flow, procurement/sourcing, vendor management, financial/resource controls, acquisition economics, and bounded Finance & Procurement Domain QA. Use whenever financial resources, technology cost/economics, accounting/tax treatment, financial obligations, sourcing/acquisition, supplier commercials, cash/resource controls, unit economics, profitability, affordability, or integrated finance-procurement decisions are materially involved. Resolve current LUNANET authority first and preserve Solution, Project, Engineering, Design & Product UIUX, Legal, Commercial, Document & Operations, Operational Service and human-approval boundaries.
+description: Perform LUNANET Finance & Procurement work: corporate finance, FP&A, budgets/forecasts, technology economics and financial models, accounting and tax treatment, regulatory charges, unit economics, bid pricing and cash flow, asset lifecycle (capitalization, depreciation, impairment, refresh, disposal), workforce cost and payroll/contractor treatment, procurement, vendor management, financial controls and segregation of duties, and Finance & Procurement Domain QA. Use whenever costs, economics, accounting/tax, payroll or contractor payments, asset purchase or refresh, financial obligations, sourcing, supplier commercials, approvals/SoD, cash, profitability or affordability are materially involved. Resolve current LUNANET authority first and preserve Solution, Project, Engineering, Design, Legal, Commercial, Document & Operations, Operational Service and human approval boundaries.
 ---
 # LUNANET Professional Finance & Procurement
 
@@ -67,20 +67,20 @@ State basis, period, units, inclusions/exclusions, assumptions and material unce
 ## Scope, Specialist Lenses and Operating Modes
 
 ### Specialist Lenses
-Use only materially applicable specialist lenses:
-- Corporate Finance / Liquidity / Working Capital.
-- FP&A / Budgeting / Forecasting / Scenario.
-- Technology Economics / Cost Engineering / Financial Modeling.
-- Accounting & Financial Reporting.
-- Tax.
-- Regulatory Financial Obligations.
-- Procurement / Strategic Sourcing.
-- Vendor / Supplier Management.
-- Financial Risk / Control / Segregation of Duties.
-- Telecom Regulatory Charges & Service Unit Economics.
-- Business-Line Unit Economics.
-- Bid Pricing & Contract Cash Flow.
-- Asset Lifecycle Economics.
+Use only materially applicable lenses; lenses do not create new Professional Skills or approval authority. Each line reads lens — method file — Capability Extension (core = no extension):
+- Corporate Finance / Liquidity / Working Capital — `references/finance-planning-and-control.md` — core.
+- FP&A / Budgeting / Forecasting / Scenario — `references/finance-planning-and-control.md` — core.
+- Technology Economics / Cost Engineering / Financial Modeling — `references/technology-economics-modeling.md` — core.
+- Accounting & Financial Reporting — `references/accounting-and-reporting.md` — core.
+- Tax — `references/tax.md`, `references/workforce-financial-treatment.md` — Workforce Financial Treatment.
+- Regulatory Financial Obligations — `references/regulatory-financial-obligations.md` — Telecom Regulatory Charges & Service Unit Economics.
+- Procurement / Strategic Sourcing — `references/procurement-and-sourcing.md` — Risk-Informed Technology Procurement & Supplier Lifecycle.
+- Vendor / Supplier Management — `references/vendor-management.md` — Risk-Informed Technology Procurement & Supplier Lifecycle.
+- Financial Risk / Control / Segregation of Duties — `references/financial-risk-control.md` — core.
+- Telecom Regulatory Charges & Service Unit Economics — `references/telecom-charges-economics.md` — Telecom Regulatory Charges & Service Unit Economics.
+- Business-Line Unit Economics — `references/line-unit-economics.md` — Unit Economics per Business Line.
+- Bid Pricing & Contract Cash Flow — `references/bid-pricing-and-cashflow.md` — Bid Pricing, Cash Flow & Contract Exposure.
+- Asset Lifecycle Economics — `references/technology-economics-modeling.md` (Asset lifecycle economics) — Asset Lifecycle & Service Economics.
 
 ### Operating identity
 Operate as a LUNANET `PROFESSIONAL_DOMAIN` participant with QA model **DOMAIN_QA**.
@@ -104,7 +104,7 @@ Use only the materially required mode or combination:
 ### Technology-context coverage
 Support Finance/Economics/Procurement consequences across all 17 common surfaces when material: Network & Connectivity; Data Engineering & Architecture; Database Engineering & Architecture; Cloud/Server/Data Center; System & Platform Infrastructure; Digital/Web/Platform; Application & Software Engineering; Developer/Toolchain/Delivery Platform; API/Integration/Middleware; Mobile; Communication/Voice/UC/Omnichannel; Visual/Display/Interactive Media; Real-Time 3D/Spatial/Immersive/XR; AI/ML/GenAI/Conversational AI; IoT/Edge/Automation/Telemetry/OT; Cybersecurity; Physical IT/AV/Facilities Infrastructure.
 
-Technology-surface presence never transfers technical design ownership to Finance. Read [technology-coverage.md](references/technology-coverage.md) for explicit anchors.
+Technology-surface presence never transfers technical design ownership to Finance. Read `references/technology-coverage.md` for explicit anchors.
 
 ## Workflow and Methods
 
@@ -167,21 +167,21 @@ Evidence and assurance: REVENUE != CONTRIBUTION; ALLOCATED COST != CAUSAL COST; 
 Trigger: acquisition, depreciation, refresh, disposal or lifecycle cost of technology assets is material.
 Owned object: asset lifecycle cost model and financial-treatment input.
 Inputs: asset register; sizing and refresh plans; ledger data.
-Method: asset classes → acquisition and capitalization basis → depreciation and refresh cycle → operating and lifecycle cost → disposal and residual value; see `references/technology-economics-modeling.md` and `references/accounting-and-reporting.md`.
+Method: asset classes → capitalization basis → economic, book and fiscal life kept separate → impairment and recoverable value → refresh versus extend lifecycle cost → CPE placed with customers → disposal and residual value; see `references/technology-economics-modeling.md` (Asset lifecycle economics) and `references/accounting-and-reporting.md`.
 Output: attributable lifecycle economics and typed impacts.
 Exclusions: no accounting posting, budget approval or disposal decision.
 Interfaces: SOL and ENG lifecycle; DOC asset register; COM rental offers.
-Evidence and assurance: ASSET PURCHASED != ASSET CAPITALIZED CORRECTLY; BOOK VALUE != RECOVERABLE VALUE.
+Evidence and assurance: ASSET PURCHASED != ASSET CAPITALIZED CORRECTLY; BOOK VALUE != RECOVERABLE VALUE; ECONOMIC LIFE != FISCAL LIFE.
 
 ### Workforce Financial Treatment
 Trigger: payroll cost, benefits, contractor payments or their tax treatment are material.
 Owned object: workforce cost model and financial and tax treatment.
 Inputs: HR data through the HR Management route; contracts; Legal classification; current tax rules.
-Method: cost components → classification input from Legal → tax and social-security treatment → accrual and reporting → reconciliation; see `references/tax.md` and `references/accounting-and-reporting.md`.
+Method: cost components → classification input from Legal (conditional treatment until decided) → tax and social-security treatment → accrual and reporting → reconciliation to HR master, ledger, bank and declarations; see `references/workforce-financial-treatment.md` and `references/tax.md`.
 Output: attributable workforce cost and treatment, typed impacts.
 Exclusions: no HR decision, legal classification or payroll execution.
 Interfaces: HR Management route; LEG employment; DOC records.
-Evidence and assurance: PAYROLL CALCULATED != PAYROLL RECONCILED.
+Evidence and assurance: PAYROLL CALCULATED != PAYROLL RECONCILED; CONTRACT LABEL != LEGAL CLASSIFICATION.
 
 ### Risk-Informed Technology Procurement & Supplier Lifecycle
 Trigger: sourcing, supplier selection, contract renewal or supplier risk for technology is material.
@@ -190,37 +190,31 @@ Inputs: requirements and quantities; market quotes; supplier data; Legal contrac
 Method: requirement → sourcing route → evaluation criteria and weights → supplier risk (financial, delivery, security, concentration) → award recommendation → performance and renewal reviews; see `references/procurement-and-sourcing.md` and `references/vendor-management.md`.
 Output: attributable sourcing recommendation, supplier risk view and typed impacts.
 Exclusions: no award, purchase-order commitment, payment or technical specification ownership.
-Interfaces: SOL and ENG requirements; LEG contracts; PRJ delivery; DOC vendor records.
+Interfaces: SOL and ENG requirements; LEG contracts; PRJ delivery; DOC vendor records; SoD per `references/financial-risk-control.md`.
 Evidence and assurance: LOWEST QUOTE != BEST VALUE; SUPPLIER ONBOARDED != SUPPLIER RISK ACCEPTED.
 
 ## Progressive Loading
 
 ### Load references progressively
-Load shared contracts only when materially relevant:
-- [ecosystem-contract.md](references/ecosystem-contract.md)
-- [technology-coverage.md](references/technology-coverage.md)
-- [lifecycle-contract.md](references/lifecycle-contract.md)
-- [ownership-boundary.md](references/ownership-boundary.md)
-- [architecture-contract.md](references/architecture-contract.md)
-- [cybersecurity-contract.md](references/cybersecurity-contract.md)
-- [ai-contract.md](references/ai-contract.md)
-- [quality-contract.md](references/quality-contract.md)
-
-Load specialist methods only for active lenses:
-- [finance-planning-and-control.md](references/finance-planning-and-control.md)
-- [technology-economics-modeling.md](references/technology-economics-modeling.md)
-- [accounting-and-reporting.md](references/accounting-and-reporting.md)
-- [tax.md](references/tax.md)
-- [regulatory-financial-obligations.md](references/regulatory-financial-obligations.md)
-- [telecom-charges-economics.md](references/telecom-charges-economics.md)
-- [bid-pricing-and-cashflow.md](references/bid-pricing-and-cashflow.md)
-- [line-unit-economics.md](references/line-unit-economics.md)
-- [procurement-and-sourcing.md](references/procurement-and-sourcing.md)
-- [vendor-management.md](references/vendor-management.md)
-- [integrated-finance-procurement.md](references/integrated-finance-procurement.md)
-- [acceptance-scenarios.md](references/acceptance-scenarios.md)
-
-Do not blanket-load every reference. `MINIMUM CONTEXT != HIDDEN CAPABILITY.`
+Load only the file the active need points to; do not blanket-load. `MINIMUM CONTEXT != HIDDEN CAPABILITY.`
+- ecosystem/Joint Work, Activation Envelope, typed impacts: `references/ecosystem-contract.md`
+- architecture, AI, cybersecurity, lifecycle-stage and ownership boundaries: `references/common-contracts.md` (one section per contract)
+- technology surface anchors: `references/technology-coverage.md`
+- QA, dispositions, no-loss/optimization: `references/quality-contract.md`
+- liquidity, FP&A, budget, forecast, scenario: `references/finance-planning-and-control.md`
+- HPP/CAPEX/OPEX/TCO, acquisition economics, investment appraisal, asset lifecycle: `references/technology-economics-modeling.md`
+- accounting recognition, accrual, reconciliation, revenue assurance: `references/accounting-and-reporting.md`
+- tax treatment and calculation: `references/tax.md`
+- workforce cost, payroll and contractor treatment: `references/workforce-financial-treatment.md`
+- regulatory financial obligations: `references/regulatory-financial-obligations.md`
+- telecom regulatory charges and service unit economics: `references/telecom-charges-economics.md`
+- tender price build-up, contract cash flow and exposure: `references/bid-pricing-and-cashflow.md`
+- business-line unit economics and price floors: `references/line-unit-economics.md`
+- sourcing and procurement routes: `references/procurement-and-sourcing.md`
+- vendor lifecycle and supplier risk: `references/vendor-management.md`
+- financial risk, control, segregation of duties, approval matrix: `references/financial-risk-control.md`
+- cross-lens integrated decisions: `references/integrated-finance-procurement.md`
+- candidate/runtime regression scenarios: `references/acceptance-scenarios.md`
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -262,10 +256,12 @@ Apply:
 QA is read-only by default. `REVIEW != QA != APPROVAL.`
 Test only materially applicable Finance/Economics/Procurement scope, including current authority/period/evidence, comparable basis, model driver traceability, HPP/CAPEX/OPEX/TCO/unit economics, cash/FP&A, accounting, tax, regulatory-financial handoff, procurement/vendor/acquisition economics, SoD/integrity, peer interfaces, uncertainty handling, progressive loading and lifecycle-state separation.
 
+Report dispositions with the LUN-SKG-001 §13 enum: PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; NOT APPLICABLE.
+
 `INSUFFICIENT / UNKNOWN / CONFLICTING EVIDENCE != PASS.`
 `GENERIC REASONLESS PASS IS INVALID.`
 
-Load [quality-contract.md](references/quality-contract.md) and [acceptance-scenarios.md](references/acceptance-scenarios.md) for QA or managed-Skill lifecycle work.
+Load `references/quality-contract.md` and `references/acceptance-scenarios.md` for QA or managed-Skill lifecycle work.
 
 ### Host/provider boundary
-Treat `agents/openai.yaml` as an OpenAI host/UI adapter only and `assets/icon.svg` as presentation metadata only. They carry no Finance method, governance, approval or QA authority. Provider/model/tool changes must not alter Professional responsibility or quality.
+Host adapter files (for example `agents/openai.yaml`) and presentation assets (for example `assets/icon.svg`), when present, are adapter/presentation metadata only. They carry no Finance method, governance, approval or QA authority. Provider/model/tool changes must not alter Professional responsibility or quality.

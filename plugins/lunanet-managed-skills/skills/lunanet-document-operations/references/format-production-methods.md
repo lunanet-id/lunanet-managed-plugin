@@ -17,6 +17,20 @@ Verify labels, relationships, flow direction, boundaries, legends, source, perio
 
 Always perform post-write/readback or render verification appropriate to the actual format.
 
+## Document accessibility
+
+Apply to every formal artifact; apply in full when the audience, contract or applicable authority requires accessible documents. Legal & Compliance determines which accessibility obligation or standard applies (for example a WCAG or PDF/UA level); Design & Product UIUX owns product/UI accessibility. Document owns accessible artifact production.
+
+- Structure: build in the editable master with native heading styles in logical order (no skipped levels), real lists, a document title and, where length warrants, a generated TOC/bookmarks. Do not fake headings with bold or font size.
+- Text alternatives: every informative image, chart and diagram gets alt text that states its content or conclusion; decorative items are marked decorative; complex charts/diagrams also get the data or a text summary near the figure.
+- Reading order: the logical reading order follows the visual order; no content in floating text boxes, headers/footers or layout tables that a screen reader would skip or read out of sequence.
+- Tables: data tables only, with a marked header row (repeated on page breaks), no merged or split cells where a simpler structure works, and a caption or preceding description; never use tables for layout.
+- Links and references: descriptive link text; cross-references that still resolve in the derivative.
+- Language: set the document language (and the language of any passage in another language) in the master and in PDF metadata.
+- Colour and contrast: text and essential graphics meet the required contrast; meaning never depends on colour alone.
+- PDF derivative: export as a tagged PDF from the accessible master (do not print to PDF), with title in metadata displayed in the window, embedded fonts and bookmarks from headings; repair tags only in the derivative when the master cannot carry them, and record that the derivative was hand-repaired.
+- Verification: run the native accessibility checker on the master and a PDF accessibility checker on the derivative, then spot-check reading order and alt text with a screen reader or the tag tree. Record checker, version, result and open issues. A clean automated check alone does not prove accessibility; unresolved issues are Document findings, and an unresolved obligation question returns to Legal & Compliance.
+
 ## AI-assisted transformation fidelity
 
 For AI/OCR-assisted production or conversion, trace material source content to output and inspect numeric values, units, labels, tables, formulas, citations, cross-references and meaning. Use native readback/recalculation and rendering where applicable; preserve editability required by the artifact intent. Identify extraction, transformation and rendering errors separately. Return substantive ambiguity or correction to the source owner. A visually plausible derivative does not prove source fidelity, and a successful export does not prove a usable native master.

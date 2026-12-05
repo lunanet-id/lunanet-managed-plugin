@@ -8,4 +8,4 @@ Substantive uncertainty -> `SUBSTANTIVE CONTENT ISSUE / SPECIALIST REVIEW REQUIR
 
 Finding format: Finding ID -> Control Area -> Severity -> Blocking -> Basis/Evidence -> Finding -> Impact -> Recommendation -> Responsible Owner/Handoff -> Status.
 
-Domain dispositions: PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED - INSUFFICIENT EVIDENCE; NOT APPLICABLE.
+Domain dispositions (LUN-SKG-001 §13): PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; NOT APPLICABLE. Map legacy labels before reporting: NON-PASS -> REQUIRES REVISION (BLOCKED — INSUFFICIENT EVIDENCE when no conclusion is possible); BLOCKED punctuation/suffix variants -> BLOCKED — INSUFFICIENT EVIDENCE. A remediable defect or gap in assessed scope is REQUIRES REVISION, not PASS WITH FINDINGS.

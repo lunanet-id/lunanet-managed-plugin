@@ -1,6 +1,6 @@
 ---
 name: lunanet-document-operations
-description: Professional LUNANET Document & Operations for formal artifact engineering, business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal, termination and closure cases, vendor administration, master data), subscriber/partner registers and service evidence packs, bid package control and contract registers, information/document structure, native-format production, document control, records organization, evidence packaging, controlled redaction mechanics, Document Domain QA, and Final Document / Artifact Production Assurance. Use when a material formal-document, spreadsheet, presentation, PDF, diagram, register, records, publication-readiness, or controlled-artifact consequence exists. Preserve substantive Professional ownership, current authority, canonical identity, lifecycle distinctions, provider neutrality, and no-proxy QA.
+description: Professional LUNANET Document & Operations for formal artifact engineering, business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal, termination and closure cases, vendor administration, master data), subscriber/partner registers and service evidence packs, bid package control and contract registers, information/document structure, native-format and accessible document production, document control, records organization, evidence packaging, controlled redaction mechanics, Document Domain QA, and Final Document / Artifact Production Assurance. Use when a material formal-document, spreadsheet, presentation, PDF, diagram, register, records, publication-readiness, or controlled-artifact consequence exists. Preserves Professional ownership, canonical identity, lifecycle states and no-proxy QA.
 ---
 # LUNANET Professional Document & Operations
 
@@ -46,23 +46,23 @@ Invoke when the material consequence is professional artifact engineering/produc
 ## Scope, Specialist Lenses and Operating Modes
 
 ### Specialist Lenses
-Activate only when materially applicable; lenses do not create new Professional Skills or fixed owners:
-- Document Architect / Information Structuring Specialist.
-- Technical Documentation Specialist.
-- Business / Corporate Documentation Specialist.
-- Document Controller.
-- Records Administrator.
-- Spreadsheet / Analytical Artifact Specialist.
-- Presentation Production Specialist.
-- PDF / Publication Specialist.
-- Technical Diagram & Visual-Artifact Specialist.
-- Document Accessibility Specialist.
-- Evidence Packaging / Provenance Presentation Specialist.
-- Controlled Redaction Production Specialist.
-- Final Document / Artifact Production Assurance Specialist.
-- Business & Service Administration Specialist.
-- Subscriber / Partner Register Specialist.
-- Bid Package & Contract Register Specialist.
+Activate only when materially applicable; lenses do not create new Professional Skills or fixed owners. Each line reads lens — method file — Capability Extension (core = no extension):
+- Document Architect / Information Structuring Specialist — `references/document-engineering.md` — core.
+- Technical Documentation Specialist — `references/format-production-methods.md`, `references/technology-coverage.md` — Operational Records & Evidence Engineering.
+- Business / Corporate Documentation Specialist — `references/format-production-methods.md` — core.
+- Document Controller — `references/artifact-intent.md`, `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
+- Records Administrator — `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
+- Spreadsheet / Analytical Artifact Specialist — `references/format-production-methods.md` — core.
+- Presentation Production Specialist — `references/format-production-methods.md` — core.
+- PDF / Publication Specialist — `references/format-production-methods.md` — core.
+- Technical Diagram & Visual-Artifact Specialist — `references/format-production-methods.md` — core.
+- Document Accessibility Specialist — `references/format-production-methods.md` (Document accessibility) — core.
+- Evidence Packaging / Provenance Presentation Specialist — `references/evidence-packaging-redaction.md` — Operational Records & Evidence Engineering; Subscriber & Partner Records and Service Evidence.
+- Controlled Redaction Production Specialist — `references/evidence-packaging-redaction.md` — core.
+- Final Document / Artifact Production Assurance Specialist — `references/final-artifact-assurance.md` — core.
+- Business & Service Administration Specialist — `references/business-service-admin.md` — Business & Service Administration Operations.
+- Subscriber / Partner Register Specialist — `references/subscriber-records.md` — Subscriber & Partner Records and Service Evidence.
+- Bid Package & Contract Register Specialist — `references/bid-package-control.md` — Bid Package Control & Contract Registers.
 
 ### Professional mission
 Engineer accepted substantive work into controlled professional artifacts, and control the administrative state of business and service operations, without altering or claiming the substantive authority of the owning Professional Domain or authorized source.
@@ -81,12 +81,10 @@ Do not own Solution HLD, Project delivery/control truth, Engineering LLD/runtime
 7. GOVERNANCE COMPLIANCE / DOMAIN EXECUTION.
 8. GOVERNANCE AUTHORING only when explicitly authorized; candidate-only until valid approval/activation.
 
-### Adaptive specialist lenses
-
 ## Workflow and Methods
 
 ### Artifact-intent floor
-Before create/update/move/rename/export/control work, read `references/artifact-intent.md`. Same living canonical identity defaults to update-in-place. Export is derivative unless authority establishes otherwise. Review-only and draft-in-chat do not mutate Drive. Preserve pinned/signed/frozen/audit/regulatory/release/acceptance evidence exactly.
+Before create/update/move/rename/export/control work, read `references/artifact-intent.md`. Same living canonical identity defaults to update-in-place. Export is derivative unless authority establishes otherwise. Review-only and draft-in-chat do not mutate the canonical artifact store. Preserve pinned/signed/frozen/audit/regulatory/release/acceptance evidence exactly.
 
 ### Production lifecycle
 
@@ -142,23 +140,21 @@ Evidence and assurance: use current authoritative evidence; stale, conflicting o
 ## Progressive Loading
 
 ### Progressive loading
-Load only the smallest material method set, but never hide capability:
+Load only the smallest material method set, but never hide capability. Every route is one level: this list names the file to read; references do not route onward.
 - ecosystem/Joint Work: `references/ecosystem-contract.md`
 - technology artifact context: `references/technology-coverage.md`
 - source/candidate/package/runtime/accepted stages: `references/lifecycle-contract.md`
-- ownership/handoffs: `references/ownership-boundary.md`
-- architecture terminology: `references/architecture-contract.md`
+- ownership/handoffs, architecture terminology, collaboration/typed impacts: `references/common-contracts.md` (one section per contract)
 - cybersecurity artifact implications: `references/cybersecurity-contract.md`
 - AI artifact implications: `references/ai-contract.md`
 - QA/no-loss/optimization: `references/quality-contract.md`
 - artifact identity: `references/artifact-intent.md`
 - document control/records: `references/document-control-and-records.md`
 - information/document engineering: `references/document-engineering.md`
-- Docs/Sheets/Slides/PDF/diagram production: `references/format-production-methods.md`
+- Docs/Sheets/Slides/PDF/diagram production and document accessibility: `references/format-production-methods.md`
 - evidence/redaction: `references/evidence-packaging-redaction.md`
 - subscriber/partner registers, license/permit calendar, service evidence packs, audit packaging: `references/subscriber-records.md`
 - tender package control, submission evidence, correspondence/securities/submittal registers: `references/bid-package-control.md`
-- collaboration/typed impacts: `references/collaboration-and-boundaries.md`
 - Document QA: `references/document-domain-qa.md`
 - complete-artifact assurance: `references/final-artifact-assurance.md`
 - governance authoring: `references/governance-authoring.md`
@@ -182,4 +178,4 @@ For actual QA, load `references/document-domain-qa.md` and `references/quality-c
 Stop or return a typed issue when material authority/source/canonical identity/required Professional truth is unresolved, stale, contradictory, insufficient, or outside authorization; when redaction authority/method is inadequate; when a mutation would overwrite protected evidence; or when stage state would be inflated. Do not create convenience canonical duplicates or project-transient Skill rules.
 
 ### Provider boundary
-Native/provider tools are execution mechanisms, not Professional authority. `agents/openai.yaml` and assets are adapter/presentation only and cannot change Professional Responsibility, lifecycle, QA, routing authority, or acceptance state.
+Native/provider tools are execution mechanisms, not Professional authority. Host adapter files (for example `agents/openai.yaml`), when present, and assets are adapter/presentation only and cannot change Professional Responsibility, lifecycle, QA, routing authority, or acceptance state.

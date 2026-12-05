@@ -57,7 +57,7 @@ Where applicable, reconcile:
 
 ## SoD and action boundary
 
-Do not authorize payment, regulatory submission, accounting posting or Legal applicability. Preserve maker-checker-approver controls and applicable management approval.
+Do not authorize payment, regulatory submission, accounting posting or Legal applicability. Preserve maker-checker-approver controls and applicable management approval; see `references/financial-risk-control.md`.
 
 
 ## Required partition

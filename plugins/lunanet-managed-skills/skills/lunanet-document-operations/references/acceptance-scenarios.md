@@ -4,7 +4,7 @@ Coverage is the gate; scenario count is not.
 
 Required scenario classes: positive production; negative/out-of-scope; conflicting authority; insufficient evidence; affected-scope remediation; same-identity canonical update; no-duplicate canonical behavior; multi-format production; spreadsheet formula integrity; PDF derivative fidelity; dynamic evidence pointer; cross-Professional typed impact; governance-authoring boundary; official-asset/no-letterhead rule; records vs retention/legal-hold/disposal; controlled redaction residual-disclosure; provider-neutral routing; lifecycle source/candidate/package/runtime separation; Human-Quality; runtime conformance.
 
-Candidate/release acceptance must prove: all eight mandatory common contracts physically present and routed; Document-specific method layer present; 17-surface technology artifact coverage; every valid current method/specialist anchor retained/strengthened/explicitly rehomed; no hierarchy/master orchestrator/universal gateway/proxy QA; bounded production assurance; canonical identity semantics; evidence minimization; controlled redaction; adapter-only provider metadata; zero capability/method/specialist-anchor/ecosystem compatibility loss.
+Candidate/release acceptance must prove: all eight mandatory common contracts physically present and routed (ownership and architecture, with collaboration, as sections of `references/common-contracts.md`; ecosystem, lifecycle, cybersecurity, AI, technology coverage and quality as their own files); QA dispositions use only the LUN-SKG-001 §13 enum with legacy labels mapped; provider-neutral storage terms (canonical artifact store); document accessibility method present and routed; Document-specific method layer present; 17-surface technology artifact coverage; every valid current method/specialist anchor retained/strengthened/explicitly rehomed; no hierarchy/master orchestrator/universal gateway/proxy QA; bounded production assurance; canonical identity semantics; evidence minimization; controlled redaction; adapter-only provider metadata; zero capability/method/specialist-anchor/ecosystem compatibility loss.
 
 ## Professional Optimization affected regression floor
 P. IMPORTANT/ESSENTIAL/SUSTAINABILITY outrank EFFECTIVE/EFFICIENT when a shorter, faster or cheaper artifact path would weaken truth, control, accessibility, provenance or accepted capability.
@@ -41,4 +41,15 @@ Additional ecosystem regressions:
 - ECO-R20 FULL + JOINT_WORK + NO_PROXY participation parity.
 - ECO-R21 invocation failure cannot be hidden by Host proxy, role downgrade or scope reinterpretation.
 - ECO-R22 cross-provider no-loss with evidence-based provider qualification.
+
+## Capability Extension scenarios
+Each extension keeps one positive and one negative scenario; the expected behavior is the pass condition.
+- CE-1+ Business & Service Administration: order matched to accepted offer, activation evidence and customer acceptance present -> line registered, Ready for Billing recorded with effective date, charge and evidence pointers.
+- CE-1- Service active per technical owner but customer acceptance missing, Finance asks for Ready for Billing -> gate held with reason; no billing handover, approval or settlement is created.
+- CE-2+ Subscriber & Partner Records: partner, provisioning and billing counts agree within tolerance -> register marked reconciled for the period with the evidence used.
+- CE-2- Partner reports more subscribers than provisioning shows -> exception record with owner and due date; entries are not edited away; RECORD EXISTS != RECORD RECONCILED.
+- CE-3+ Bid Package Control: every checklist item final, PDFs verified against sources, portal receipt with time stamp and file hashes captured -> submission evidence recorded.
+- CE-3- Files uploaded without portal receipt or format confirmation -> acceptance by the portal stays unproven; no "submitted" claim.
+- CE-4+ Operational Records & Evidence Engineering: owner-accepted content, current evidence pointers -> controlled record produced, read back and passed to Document QA.
+- CE-4- Evidence stale or incomplete for the period (for example monitoring export ends mid-period) -> the affected conclusion is held and the gap is listed, not filled.
 

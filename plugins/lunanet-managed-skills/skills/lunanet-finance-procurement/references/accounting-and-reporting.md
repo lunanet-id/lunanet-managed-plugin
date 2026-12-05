@@ -16,7 +16,8 @@ Use when materially applicable:
 - accrual/prepayment treatment;
 - receivable/payable recognition;
 - revenue/cost matching considerations;
-- fixed-asset and disposal accounting implications;
+- fixed-asset and disposal accounting implications (asset lifecycle method: `references/technology-economics-modeling.md`, Asset lifecycle economics);
+- workforce cost accrual and payroll reconciliation (`references/workforce-financial-treatment.md`);
 - inter-period cut-off;
 - reconciliation;
 - month-end/year-end close readiness;
