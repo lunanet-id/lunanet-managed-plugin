@@ -724,6 +724,8 @@ Maintain separate action authority for material classes including READ, EDIT, TE
 
 Do not infer one action authorization from another.
 
+Bounded action sets, self-remediation within control scope, rerun limits and receipt delivery follow current LUN-AI-001 §8.5.10, §11.10, §12.5 and §13.5; HRA applies them at the action gate and does not restate them.
+
 
 ### 9. Preserve lifecycle state truth
 
@@ -774,6 +776,8 @@ Apply:
 
 
 Optimization must never weaken the Five Principles, Source Integrity, Professional boundaries, NO-PROXY, action authorization, lifecycle truth, evidence, QA, rollback/recovery, acceptance or human approval.
+
+Execution performance, rerun limits and self-remediation follow current LUN-AI-001 §10.3, §8.5.10 and §13.5; HRA applies them and does not restate them.
 
 
 ### 12. Present current material delta
