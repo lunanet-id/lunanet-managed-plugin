@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.12.05-r2
+release: 2026.12.05-r3
 
 level1_authority:
   source: authority/
@@ -47,7 +47,7 @@ skills:
     professional_domain: 'Technical & Engineering'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
-    content_sha256: d27cd45426b2f1eba4fd935a0874a3ec2abd0d380b8088bb1cd6a8afc549a168
+    content_sha256: fe880ab636d4189bcdd882589928a2d903ceae35e38cf397de471081bcea7ff6
 
   - id: lunanet-design-uiux
     directory: skills/lunanet-design-uiux
@@ -63,7 +63,7 @@ skills:
     professional_domain: 'Document & Operations'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-document-operations
-    content_sha256: db62c06db5e2e581e8821ab704f1c991f271e718040c9114996658f292b15961
+    content_sha256: 742609836a01a3486ff371af40eb9f960cf8d8a9e3c74b6cb44b3a6e6a582885
 
   - id: lunanet-legal-compliance
     directory: skills/lunanet-legal-compliance
@@ -79,7 +79,7 @@ skills:
     professional_domain: 'Finance & Procurement'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-finance-procurement
-    content_sha256: 29628df2951045af1d24ffd7073eaaed737dfeeadd130769a2bfc7bc7d69b850
+    content_sha256: 04a28bc24db88cee31104ce472e24b5f6cb8465ebffd943956cb645017714f41
 
   - id: lunanet-commercial-sales
     directory: skills/lunanet-commercial-sales

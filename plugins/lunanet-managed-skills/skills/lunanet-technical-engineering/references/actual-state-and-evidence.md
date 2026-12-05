@@ -12,7 +12,8 @@ Use this order where applicable:
 Stop when sufficient evidence exists. Do not collect duplicate proof.
 
 ## Source ownership
-- Drive: governance, requirements, architecture, project control, handover.
+- Git authority repository (authority files pinned at the current Director release tag and recorded in the Current Authority Index, resolved through current Master Context): governance authority. A legacy pointer that the index or a pin records resolves to the Git file recorded for that identity; a pointer that neither the index nor a pin records is unresolved and follows the bounded resolution path of current Master Context, and the dependent scope holds while it stays unresolved. Another copy is never a fallback.
+- Applicable Project Master Context and Project placement routing, or the workspace-placement routing of current Master Context for non-Project work: requirements, architecture, project control and handover.
 - GitHub/designated SCM: remote repository, branch, commit, PR, CI, release, and collaboration state.
 - Git/local repository: local implementation and worktree state when accessible.
 - Canonical design provider: editable design authority/state only when designated and material; do not infer design approval from implementation.
