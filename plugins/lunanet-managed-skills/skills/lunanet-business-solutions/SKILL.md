@@ -329,6 +329,10 @@ Keep this `SKILL.md` as the behavioral control plane. Load only the one-level re
 - Solution QA and evidence semantics → `references/quality-contract.md`
 - sizing, capacity and technology/component evaluation → `references/sizing-and-technology-evaluation.md`
 - technology contexts and specialist routing → `references/technology-coverage.md`
+- network, cloud, system/infrastructure or physical-infrastructure HLD (families 1, 4, 5, 18) → `references/architecture-infra-connectivity.md`
+- communication, visual/display, AV or real-time 3D/spatial/XR HLD (families 11–14) → `references/architecture-comms-visual.md`
+- solution options, build/buy/partner/integrate and productization → `references/solution-options-productization.md`
+- technical business analysis and technical pre-sales → `references/business-analysis-presales.md`
 
 Reuse valid current evidence/context while it remains current. Revalidate only materially changed, conflicting, uncertain or newly applicable layers.
 

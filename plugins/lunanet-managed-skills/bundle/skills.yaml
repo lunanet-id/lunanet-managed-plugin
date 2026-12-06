@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.12.06-r1
+release: 2026.12.07-r1
 
 level1_authority:
   source: authority/
@@ -23,7 +23,7 @@ skills:
     role: Host Runtime Adapter
     default_load: required-for-lunanet-work
     skill_uri: skills://lunanet-managed-skills/lunanet-hra
-    content_sha256: a9b967bee741c4afa9d77d21b6c286dd61a65f9cd4328be88399678511e4d0d6
+    content_sha256: 299b764d8b86ecc68c82da5a32509d56af9909976a8580fc33845c7832a9a899
 
   - id: lunanet-business-solutions
     directory: skills/lunanet-business-solutions
@@ -31,7 +31,7 @@ skills:
     professional_domain: 'Business & Solutions'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-business-solutions
-    content_sha256: 7883a15dd76e83957ea586112a973708cc9bf766ffde7c02587066135b824a4e
+    content_sha256: f9435d8ee994a211f25168f722c0ed1658be713886d24bb3ca9be149af9edf46
 
   - id: lunanet-project-delivery
     directory: skills/lunanet-project-delivery
@@ -47,7 +47,7 @@ skills:
     professional_domain: 'Technical & Engineering'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
-    content_sha256: 0f8e5e152ad9e818e1b215ee22778e2c9c5e24cb604495bdb1db60a041232cab
+    content_sha256: c9796a65fd7aceb791c3ceb97502aa7767de33195f82491853ef2b3b7a8e1975
 
   - id: lunanet-design-uiux
     directory: skills/lunanet-design-uiux
@@ -79,7 +79,7 @@ skills:
     professional_domain: 'Finance & Procurement'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-finance-procurement
-    content_sha256: 04a28bc24db88cee31104ce472e24b5f6cb8465ebffd943956cb645017714f41
+    content_sha256: 613345393f885da86ca65ec7d4d2310111102f5cb057cd4bfc430de6894bab0c
 
   - id: lunanet-commercial-sales
     directory: skills/lunanet-commercial-sales

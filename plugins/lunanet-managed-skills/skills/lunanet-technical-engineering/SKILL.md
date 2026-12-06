@@ -324,6 +324,8 @@ Load only what the task needs. Do not blanket-load all references on ordinary wo
 - wholesale transit to downstream providers, exchange/peering, edge caching → `references/wholesale-transit-edge.md`
 - MikroTik/RouterOS device, CLI, scripting, binary API or REST API work → `references/routeros.md` + `references/specialist-network.md`
 - cloud/system/platform/DevOps/reliability/operations/performance → `references/cloud-devops-reliability.md`
+- cloud, data center or systems/platform specialist depth → `references/specialist-systems-cloud-dc.md`
+- communications, AV/media, real-time 3D/XR or physical technology specialist depth → `references/specialist-comms-av-xr-physical.md`
 - visible UI implementation / Design-vs-Actual → `references/uiux-implementation.md`
 - AI-assisted/agentic Engineering execution → `references/ai-assisted-agentic-engineering.md`
 
