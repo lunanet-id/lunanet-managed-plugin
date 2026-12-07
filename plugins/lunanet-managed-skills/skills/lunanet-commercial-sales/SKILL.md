@@ -234,7 +234,7 @@ Commercial methods:
 - Legal & Compliance owns legal/regulatory/privacy/consent/advertising/competition/contract/certification interpretation and conformance.
 - Finance & Procurement owns accounting, tax, FP&A, cash, authoritative corporate financial treatment, sourcing/procurement/vendor control, award/payment and financial approval.
 - Operational Services own only their bounded service mechanics/state.
-- Human/Director authority retains approvals, publication, signature and binding customer commitment where applicable.
+- The applicable authorized approver (determined by the governing authority; the Director where so reserved) retains approvals, publication, signature and binding customer commitment where applicable.
 
 Hard distinctions include:
 `SALES STRATEGY != SALES ENGINEERING`

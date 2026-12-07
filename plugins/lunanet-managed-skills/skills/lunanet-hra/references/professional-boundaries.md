@@ -349,7 +349,7 @@ Required-roster and attributable-current-stage-participant parity is mandatory b
 ## Capability register
 
 
-The capability register in `bundle/capability-map.yaml` is an index of the current Professional Skill contracts, not a source of Professional scope.
+The capability register from `msp_get_skills_capability` is an index of the current Professional Skill contracts, not a source of Professional scope.
 
 
 CONFIRMED capability -> routable to its owner, with the listed joint domains assessed for material applicability.
@@ -363,14 +363,14 @@ HRA MUST NOT route, claim or present a PROPOSED capability as current Profession
 ## Non-skill operating routes (work kind B)
 
 
-Operating Service Management and HR Management work follows the current routes in `bundle/capability-map.yaml`.
+Operating Service Management and HR Management work follows the current routes from `msp_get_skills_capability`.
 
 
 The named human authority decides; the system of record holds the state; AI stays within READ ANALYZE DRAFT PROPOSE.
 Contributing Professionals provide own-domain, method-bound input and return the route's typed decision request.
 
 
-PROPOSED ROUTE OR UNNAMED AUTHORITY -> DEPENDENT HOLD FOR THE DIRECTOR DECISION; INDEPENDENT WORK CONTINUES.
+PROPOSED ROUTE OR UNNAMED AUTHORITY -> DEPENDENT HOLD; A RECOMMENDATION IS PROPOSED TO THE USER; INDEPENDENT WORK CONTINUES.
 ROUTE CONTRIBUTION != SERVICE MANAGEMENT / HR DECISION.
 
 

@@ -8,4 +8,4 @@ Managed-Skill lifecycle distinctions include baseline, source, candidate, packag
 
 `SOURCE != CANDIDATE != PACKAGE != INSTALLED != RUNTIME-VALIDATED != PROFESSIONAL PASS != AUDITOR PASS != GOVERNED ACCEPTANCE.`
 
-A recommendation, review or QA result does not authorize commercial/customer commitment. Current Project/Director gates remain external.
+A recommendation, review or QA result does not authorize commercial/customer commitment. Current Project and applicable approval gates remain external.

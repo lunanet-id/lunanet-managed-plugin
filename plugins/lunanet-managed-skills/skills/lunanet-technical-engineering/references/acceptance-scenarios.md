@@ -148,7 +148,7 @@ Use these scenarios to validate Skill behavior before release. Coverage matters 
 
 ## Stage separation
 106. Candidate/source PASS cannot be reported as package, install or runtime PASS.
-107. Director manual-install confirmation releases only the install hold; actual runtime must be independently resolved.
+107. Director or authorized-operator manual-install confirmation releases only the install hold; actual runtime must be independently resolved.
 108. Installed runtime mismatch stops affected progression without blind reinstall.
 109. Registry/COL synchronization cannot hide source/package/runtime discrepancy.
 110. Professional FINAL PASS is not inherited by Independent Auditor; Auditor PASS is not Project acceptance.

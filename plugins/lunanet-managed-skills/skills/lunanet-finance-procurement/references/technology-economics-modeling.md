@@ -47,7 +47,7 @@ Select appraisal methods for the material investment question using supported te
 
 Where inputs support them, calculate discounted cash flows and NPV; use IRR with explicit attention to non-conventional cash flows, multiple/no solutions and differences in scale or timing. Compare with cash affordability and existing payback/TCO analysis rather than treating one metric as an approval rule. For staged decisions, examine invest, defer, stage, expand or exit options and capital constraints; quantify real-option/probability models only when the basis is defensible, otherwise provide bounded scenarios and limitations.
 
-Return comparable financial results, sensitivities, funding/cash implications and a recommended financial position. The Director/budget owner selects and authorizes investment; Solution/Engineering retain technical choice and delivery controls retain timing truth. Advanced appraisal is not required for routine transactions. Preserve accepted-outcome and service lifecycle economics, and distinguish analysis from approved budget, expenditure and actual savings.
+Return comparable financial results, sensitivities, funding/cash implications and a recommended financial position. The authorized budget owner (determined by the governing authority; the Director where so reserved) selects and authorizes investment; Solution/Engineering retain technical choice and delivery controls retain timing truth. Advanced appraisal is not required for routine transactions. Preserve accepted-outcome and service lifecycle economics, and distinguish analysis from approved budget, expenditure and actual savings.
 
 ## Asset lifecycle economics
 

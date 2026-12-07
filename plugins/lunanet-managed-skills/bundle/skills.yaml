@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.12.07-r1
+release: 2026.12.07-r2
 
 level1_authority:
   source: authority/
@@ -23,7 +23,7 @@ skills:
     role: Host Runtime Adapter
     default_load: required-for-lunanet-work
     skill_uri: skills://lunanet-managed-skills/lunanet-hra
-    content_sha256: 299b764d8b86ecc68c82da5a32509d56af9909976a8580fc33845c7832a9a899
+    content_sha256: 48ce3ee1c3fbb116ed74e0904d1bc2a59214199324c8e648272e439c8298b272
 
   - id: lunanet-business-solutions
     directory: skills/lunanet-business-solutions
@@ -47,7 +47,7 @@ skills:
     professional_domain: 'Technical & Engineering'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
-    content_sha256: c9796a65fd7aceb791c3ceb97502aa7767de33195f82491853ef2b3b7a8e1975
+    content_sha256: 0563253c662734b34a888f4452cbaf4e469814b033c125348778283a19139608
 
   - id: lunanet-design-uiux
     directory: skills/lunanet-design-uiux
@@ -79,7 +79,7 @@ skills:
     professional_domain: 'Finance & Procurement'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-finance-procurement
-    content_sha256: 613345393f885da86ca65ec7d4d2310111102f5cb057cd4bfc430de6894bab0c
+    content_sha256: e81a1b13689bede0ac7f2471583a853448b95e26c7b3a2bbac1d5f90cadee054
 
   - id: lunanet-commercial-sales
     directory: skills/lunanet-commercial-sales
@@ -87,7 +87,7 @@ skills:
     professional_domain: 'Commercial & Sales'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-commercial-sales
-    content_sha256: d47f38f2e28156ff9e11d9bc472c48bdea050da0a8b935f53c520e68775149c3
+    content_sha256: be93d050944bd1ff2c6aa56e7b0d484d6b3349b62b82ae5b92e43f4b8bb0db78
 
   - id: lunanet-cws-service
     directory: skills/lunanet-cws-service

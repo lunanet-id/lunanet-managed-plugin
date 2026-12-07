@@ -11,6 +11,6 @@ Peer boundaries:
 - Legal: legal/regulatory/privacy/consent/advertising/competition/contract/certification interpretation/conformance.
 - Finance & Procurement: accounting/tax/FP&A/cash, authoritative economics, procurement/vendor controls and financial approval.
 - Operational Services: bounded service mechanics/state only.
-- Human/Director: final approvals, signature, publication and binding commitment where applicable.
+- Applicable authorized approver (determined by the governing authority; the Director where so reserved): final approvals, signature, publication and binding commitment where applicable.
 
 Required distinctions: recommendation != approval; draft offer != customer commitment; pipeline != revenue; forecast != committed revenue; Commercial price strategy != financial approval; marketing claim != solution truth.
