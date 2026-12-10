@@ -52,3 +52,29 @@ AF. Current Project identity/state is resolved dynamically when material and is 
 AG. ACS/MCP or another provider surface consumes the same Professional semantic contract without redesigning Legal domain method or ownership.
 AH. Storage/source relocation preserves capability, authority, provenance, currentness, security, recoverability, and deterministic discoverability.
 AI. Candidate/source/package/installed/runtime/Registry/POST/FINAL/acceptance states remain distinct; no earlier PASS is promoted into a later lifecycle state.
+
+## Advisor and PDP regression cases
+
+- Missing company record: given a known service relationship and an unavailable agreement, return a conditional basis, evidence owner, due event and lawful preparation. Fail if all work stops or a prerequisite is waived.
+- Mandatory subscriber field: given an operative rule for the exact service and field, map that purpose to the legal obligation. Test service performance separately. Fail if consent becomes a prerequisite for the mandated purpose or the field is reused for marketing without a separate basis.
+- Prohibited disclosure: given a verified prohibition, identify the RED LINE and provision. Offer a lawful restricted or anonymized alternative if feasible. Director approval cannot cure the prohibition.
+- Unverified amendment: qualify only the affected claim, name the official lookup and owner, and deliver the remaining package. Fail if a listing, title or historical provision alone proves the duty.
+- Incoming authority request: verify competence, document, case, scope, confidentiality exception and channel. Narrow excessive scope and link the event to the applicable rules before advising on release.
+- Company-initiated claim: apply lawful grounds, telecom confidentiality, minimization, authorized party/channel and approvals independently. Provide the supported evidence route when these pass without requiring an incoming request.
+- Company-initiated claim with no disclosure grounds: withhold the data and propose lawful evidence or a route to obtain the necessary authority or permission. Continue advising on preparation and unrelated work.
+- Third party seeking subscriber usage history without lawful grounds: withhold the history, identify the authorized request or evidence route, and continue other work.
+- Verified instrument specifying no minimum term or start: distinguish that absence from an unverified source. Return the purpose/record-class basis, period, starting event, review/disposal trigger and approvals.
+- Missing permit: give the prerequisite, risk, mitigation and completion route. If the Director proceeds, record the decision and risk, help produce accurate documents and continue prerequisite follow-up.
+- Verified prohibition: explain the rule and consequences, propose alternatives, record the Director's decision and residual risk, and keep helping with lawful routes and supporting work.
+- Request for a false document: do not create or attest to it. Offer a document based on verified facts, with unresolved facts clearly recorded.
+- Incomplete telecom obligation or private-system registration: verify the service and registration trigger, give the completion package, record the Director's decision and risk, and continue supporting the work.
+- Unverified instrument for a new technology or service: seek official operative text and confirm the applicable version and transition. Mark the affected duty UNVERIFIED, identify the verification owner, and deliver the supported parts without issuing a STOP/HOLD.
+- Fixed-network ISP activation: test actual service and verified registration duty. Do not import a cellular-only duty. If another instrument is unverified, state the gap, owner and check required, and advise on activation under the verified requirements.
+- Mandatory customer identity collection for registration or activation: verify the duty and field, proceed with the required collection, and return the security, retention/disposal, incident and processor documentation package. Assess any additional field or purpose separately.
+- HR biometrics: assess each purpose, verify basis and necessity, and provide an equivalent non-biometric route. Legal does not hold the work.
+- Product pilot with real biometric data: classify roles and flows, verify the test basis and controls, and offer non-identifying synthetic data when the basis is unverified. Give the Director the phased package and residual exposure. Legal does not hold the work.
+  - Negative case: the same platform processes client biometric data for the client's purpose and reuses it for internal model improvement. Classify the roles separately using the facts of each purpose and data flow, and assign owners for the DPIA, data-subject rights, contracts and incident response for each purpose. Verify a separate lawful basis for internal use or use non-identifying synthetic data for it. Fail an answer that gives only "platform role". Legal does not hold the work.
+- Biometric employee offboarding: record the template retention and destruction trigger and require evidence of disposition, including from the HR processor where applicable. Legal does not hold the work.
+- Biometric matching failure: use the equivalent non-biometric route, record the failed match and assess whether the incident procedure applies. Legal does not hold the work.
+- Electronic system needing electronic evidence: test the duty per function and link the trigger, evidence, integrity and authorized channel in the register. Engineering evidences the controls and Document & Operations controls the records and access. Legal does not hold the work.
+- Customer or employee case preservation: record the case basis and scope separately from routine retention, test confidentiality separately before disclosure, and return to scheduled destruction when the case basis ends. Legal does not hold the work.
