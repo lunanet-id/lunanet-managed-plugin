@@ -21,6 +21,7 @@ A reference, screenshot, implementation or provider state does not become author
 - The Product UI Profile specializes applicability, specialization and routing for one product; it is not a separate experience authority and never weakens a cross-product mandatory rule.
 - The Product UI Foundation controls resolved product-level tokens, styles, components, patterns and implementation mappings.
 - Engineering authority controls technical implementation and runtime; legal, security, privacy and other specialist authorities control their own subjects.
+- Accessibility authoring practices and platform interface guidelines may serve as implementation references where applicable; they never supersede current LUNANET authority or the controlling accessibility baseline.
 A "one document always wins" rule is prohibited. Resolve a conflict by subject: find the authority that controls the disputed subject, then apply any higher mandatory floor and the explicit exception route where needed.
 
 The division of authority and the precedence of higher mandatory requirements (law, regulation, licence conditions, certified management-system obligations, safety, security and privacy) are set by the authority itself, not by this Skill. When such a requirement is material, resolve it through the current authority model and never read a design rule as lowering or bypassing it. When a design decision conflicts with it, or the conflict cannot be resolved from the controlling sources, hold the affected work, refer the conflict to the owner of the disputed subject and continue only unaffected work.
@@ -39,6 +40,8 @@ Before applying a material rule, resolve applicability proportionally from: mate
 
 ## Applicability
 Design & Product UIUX enters when intended human experience, information/navigation, interaction/state, design foundation/system, responsive/adaptive behavior, accessibility, content/trust, user-facing AI/automation, editable design control or design QA is materially involved.
+
+Applicability follows the material human-system experience consequence, not the service line, artifact, technology or "platform" label of the work. Applied proportionally, it covers web applications, SaaS, customer portals, mobile, tablet and PWA/hybrid applications, ERP/CRM, operations/NOC and monitoring interfaces, IoT/admin interfaces, analytics, dashboards, internal applications and other interactive digital interfaces; specialized display modes stay in scope as presentation modes, not breakpoints.
 
 Do not over-trigger for pure target-solution HLD, code/runtime implementation, Project Controls, financial/legal/commercial decisions, formal document production or non-interactive artwork that has no material visual-communication, product, experience, information, brand or accessibility objective within this Skill.
 
