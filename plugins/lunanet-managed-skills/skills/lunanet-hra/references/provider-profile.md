@@ -4,7 +4,7 @@
 ## Binding
 - Host surface: managed Skill surface with host-controlled discovery, selection and use mechanics.
 - HRA role: Host/runtime adapter and routing-control layer.
-- Filesystem installation path: exposed only where the provider gives the Host read access to the installed plugin files; otherwise NOT EXPOSED. When not exposed, the repository fields of an active roster binding (SKILL.md section 3) remain INSUFFICIENT and dependent integrated work holds; provider release metadata does not replace the installed manifest.
+- Filesystem installation path: exposed only where the provider gives the Host read access to the installed plugin files; otherwise NOT EXPOSED. When not exposed, the repository fields of an active roster binding come from the LUNANET MSP governance server at the same VALID governance binding, under the conditions of SKILL.md section 3; if those conditions are not met, they remain INSUFFICIENT and dependent integrated work holds. Provider release metadata does not replace either source.
 - Provider capability does not grant LUNANET Professional, approval or action authority.
 
 

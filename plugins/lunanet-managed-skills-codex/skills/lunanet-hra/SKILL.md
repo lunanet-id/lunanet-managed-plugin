@@ -244,12 +244,13 @@ For ordinary LUNANET work, resolve all and only materially applicable current AC
 Use the installed LUNANET Managed Skills embedded roster and direct runtime evidence. Resolve current availability/runtime status when material. Normal routing MUST NOT perform an external roster lookup.
 
 
-When current authority requires an ACTIVE ROSTER BINDING (current LUN-SKG-001 section 22), assemble it from exactly these sources:
+When current authority requires an ACTIVE ROSTER BINDING (current LUN-SKG-001 section 22), its required fields are the section 22 fields: Skill Name, Class, Skill Status, Installed Skill URI, Active Release and Content SHA-256. Assemble the binding from exactly these sources:
 
-- repository fields from the installed `bundle/skills.yaml`: Skill Name (`id`), Class, source path (`directory`), Installed Skill URI (`skill_uri`), Active Release (top-level `release`) and Content SHA-256 (`content_sha256`);
-- Skill Status from direct runtime evidence that the Skill is installed and selectable in the current Host session.
+- repository fields, when the Host can read the installed plugin files, from the installed `bundle/skills.yaml`: Skill Name (`id`), Class (`class`), Installed Skill URI (`skill_uri`), Active Release (top-level `release`) and Content SHA-256 (`content_sha256`);
+- repository fields, when the Host cannot read those files, from the LUNANET MSP governance server through its sha256-verified `msp_get_skills_release` (`id`, `class`, `skillUri`, `release`, `contentSha256`), at the same VALID governance binding that resolves current authority and only when the binding tag equals `release`. This is the same `bundle/skills.yaml` at its release tag, not a substitute source or an external roster lookup;
+- Skill Status from direct runtime evidence in the current Host session that the Skill is installed and selectable; when the Host cannot read the installed plugin files, Skill Status comes only from `msp_get_skill` returning the Skill at that same binding, and the Skill content used for the work is the content served there, not an installed copy.
 
-If a required field is missing, stale, conflicting or unreadable, the affected binding remains `INSUFFICIENT` and dependent integrated work holds. Do not substitute another source, infer Status from source presence, or treat a repository field as runtime validation.
+If both repository sources are available and a required repository field differs, the binding tag differs from `release`, `GOVERNANCE_NOT_VALID` or `SKILLS_UNAVAILABLE` is returned, or a required field is missing, stale, conflicting or unreadable, the affected binding remains `INSUFFICIENT` and dependent integrated work holds. Do not substitute any other source, infer Status from source presence or a roster listing, or treat a repository field as runtime validation.
 
 
 #### 3.1 Resolve semantic applicability before Professional substance
