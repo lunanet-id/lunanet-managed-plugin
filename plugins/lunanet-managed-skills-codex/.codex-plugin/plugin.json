@@ -1,0 +1,38 @@
+{
+  "name": "lunanet-managed-skills",
+  "version": "0.13.0+2026.12.11-r1.l5",
+  "description": "Official LUNANET plugin for AI assistants: the Host Runtime Adapter (lunanet-hra), the LUNANET Professional skills, the CWS operational service, and a connection to LUNANET MSP Governance (MCP server lunanet-msp-governance, OAuth).",
+  "author": {
+    "name": "LUNANET",
+    "url": "https://github.com/lunanet-id"
+  },
+  "homepage": "https://lunanet.id",
+  "repository": "https://msp.luna.net.id/git/lunanet-managed-skills.git",
+  "keywords": [
+    "lunanet",
+    "hra",
+    "professional-skills",
+    "no-proxy",
+    "cws"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "LUNANET Managed Skills",
+    "shortDescription": "Governed LUNANET skills",
+    "longDescription": "Apply LUNANET HRA, embedded Professional routing, NO-PROXY controls, targeted authority resolution, and CWS continuity from one managed skills bundle.",
+    "developerName": "LUNANET",
+    "websiteURL": "https://lunanet.id",
+    "composerIcon": "./assets/lunanet-symbol-mark.png",
+    "logo": "./assets/lunanet-symbol-mark.png",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Apply LUNANET HRA and help with this work."
+    ]
+  }
+}

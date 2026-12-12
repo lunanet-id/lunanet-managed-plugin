@@ -8,7 +8,7 @@
       "name": "lunanet-managed-skills",
       "source": {
         "source": "local",
-        "path": "./plugins/lunanet-managed-skills"
+        "path": "./plugins/lunanet-managed-skills-codex"
       },
       "policy": {
         "installation": "AVAILABLE",
