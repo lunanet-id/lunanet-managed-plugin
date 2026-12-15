@@ -146,6 +146,7 @@ Efficiency does not justify a near-duplicate local component, premature abstract
 Recommended starting points, not universal hard-coded values unless another rule makes them mandatory:
 - Theme: contextual; no universal Light and Dark requirement, but once both are supported both are mandatory scope with parity.
 - Typography ramp: 12 / 13 / 14 / 16 / 18 / 20 / 24 / 28 px; body commonly 14–16 px; table and metadata commonly 12–14 px.
+- Long-reading line length: about 45–80 characters per line for Latin-script text, set in characters and not as a container width in px; adjust for typeface, script and language.
 - Spacing scale: 4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 / 48 / 64.
 - Density: Comfortable and/or Compact by product context; density changes spacing and height more than typography.
 - Viewport classes, touch targets and table rows: see `responsive-adaptive-input.md`, `accessibility-human-factors.md` and `screen-visual-data-density.md`.
@@ -155,4 +156,4 @@ Recommended starting points, not universal hard-coded values unless another rule
 - Specialized presentation modes (kiosk, wallboard, network operations display, command center, large-distance, embedded) are explicitly supported modes, not width breakpoints.
 
 ## Visual communication method
-For non-interactive visual communication, apply the same foundation: brief and owner-qualified content first, then information hierarchy, composition, typography, color, imagery, iconography and diagram treatment, followed by accessibility and brand review and a production specification (see `screen-visual-data-density.md`).
+For non-interactive visual communication, apply the same foundation: brief and owner-qualified content first, then information hierarchy, composition, typography, color, imagery, iconography and diagram treatment, followed by accessibility and brand review and a production specification (see `screen-visual-data-density.md`). For screen output the production specification states asset resolution or density and the crop or art direction for each supported viewport class; responsive image delivery and the asset pipeline are an `ENGINEERING IMPACT`.

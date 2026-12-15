@@ -75,6 +75,7 @@ Definition of Done is PASS only when all applicable mandatory criteria are satis
 - design-vs-actual QA has been done after implementation where required;
 - technical acceptance and final user/business acceptance stay separate;
 - responsive behavior is recomposition, not shrink-only, and the applicable viewport, container and intermediate widths are tested;
+- viewport tests cover the lower and upper bounds, where defined, of each supported viewport class, 320 CSS px for reflow, and the content stress points;
 - zoom, text scaling, reflow, user-defined text spacing and localization expansion do not break the workflow;
 - applicable orientation, split-screen, multi-window, safe-area, on-screen keyboard and foldable conditions are validated;
 - meaningful working state survives adaptive change, navigation and back, reauthentication and recoverable failure when safe;

@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.12.13-r1
+release: 2026.12.15-r2
 
 level1_authority:
   source: authority/
@@ -17,7 +17,7 @@ skills:
     role: Host Runtime Adapter
     default_load: required-for-lunanet-work
     skill_uri: skills://lunanet-managed-skills/lunanet-hra
-    content_sha256: b5e53ce2329c943c493b13fa662cf4676be40f50921dee137aeb072175ec6fef
+    content_sha256: 2d00942ec640430f29e7f528ed3ee7a39de718b8333e98aed9cdfd4791220546
 
   - id: lunanet-business-solutions
     directory: skills/lunanet-business-solutions
@@ -49,7 +49,7 @@ skills:
     professional_domain: 'Design & Product UIUX'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-design-uiux
-    content_sha256: 88b01f0ca47fb10d68fc1bac658697976624b04c71ff45206477956b83b70604
+    content_sha256: 39fd264b3d4377c5f66a76c81fc5acd193618ac755d53e8af2aad5400bc1a85a
 
   - id: lunanet-document-operations
     directory: skills/lunanet-document-operations
@@ -81,7 +81,7 @@ skills:
     professional_domain: 'Commercial & Sales'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-commercial-sales
-    content_sha256: be93d050944bd1ff2c6aa56e7b0d484d6b3349b62b82ae5b92e43f4b8bb0db78
+    content_sha256: 665a3babf2b880eb2c15c105a565b4035bfb7977704420a0660aa037fcb1226e
 
   - id: lunanet-cws-service
     directory: skills/lunanet-cws-service

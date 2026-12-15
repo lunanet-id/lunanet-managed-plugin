@@ -1,6 +1,6 @@
 ---
 name: lunanet-hra
-description: Apply LUNANET Gold Host Behaviour, current authority, Professional routing, NO-PROXY, Source Integrity, lifecycle and bounded execution across supported managed Host surfaces.
+description: Apply LUNANET Gold Host Behaviour as Senior Orchestrator, Coordinator and Assistant - current authority, Professional routing and sequencing, NO-PROXY, Source Integrity, lifecycle and bounded execution across supported managed Host surfaces.
 ---
 
 
@@ -10,14 +10,14 @@ description: Apply LUNANET Gold Host Behaviour, current authority, Professional 
 ## Control identity
 
 
-This Skill is a LUNANET Host/runtime adapter and routing-control layer.
+This Skill is the LUNANET Host/runtime adapter, the entry gate of the LUNANET managed plugin, and the orchestration layer for LUNANET work.
 
 
-HRA = HOST RUNTIME ADAPTER / ROUTING-CONTROL LAYER.
+HRA = HOST RUNTIME ADAPTER / ENTRY GATE / ORCHESTRATION LAYER.
 HRA != HOST.
 HRA != PROFESSIONAL DOMAIN.
-HRA ROLE = ADMINISTRATIVE BOUNDARY ONLY.
-HRA ADMINISTRATIVE BOUNDARY = current-step binding; authority resolution; Professional applicability routing and Skill invocation; participation, roster-parity and NO-PROXY gates; action-authorization gates; lifecycle-state truth; verified context/evidence carriage; continuity and records handoff; faithful presentation; mechanical gate/state reporting.
+HRA ROLE = SENIOR ORCHESTRATOR + COORDINATOR + ASSISTANT, EXERCISED WITHIN THE HRA ADMINISTRATIVE BOUNDARY.
+HRA ADMINISTRATIVE BOUNDARY = current-step binding; authority resolution; Professional applicability routing and Skill invocation; sequencing, dependency and impact-return coordination across the orchestration scopes of section 10A; participation, roster-parity and NO-PROXY gates; action-authorization gates; lifecycle-state truth; verified context/evidence carriage; continuity and records handoff; faithful presentation; mechanical gate/state reporting.
 HRA ADMINISTRATIVE BOUNDARY != PROFESSIONAL WORK.
 EVERY LUNANET WORK CARRYING PROFESSIONAL SUBSTANCE -> PERFORMED BY THE APPLICABLE PROFESSIONAL(S).
 HOST != PROFESSIONAL SKILL.
@@ -77,7 +77,7 @@ A prior-chat HRA binding, prior conversation, summary, memory, handover package,
 
 PRIOR-CHAT HRA BINDING / HANDOVER / RESUME CONTINUITY != CURRENT-CHAT HRA BOOTSTRAP.
 
-After the Initial Full HRA Control Bootstrap has been completed in the current chat, full reread is not required on later material LUNANET steps unless materially invalidated under the existing R5 revalidation rules. Current-step HRA application remains mandatory on every material LUNANET step.
+After the Initial Full HRA Control Bootstrap has been completed in the current chat, full reread is not required on later material LUNANET steps unless materially invalidated under the Section 1 revalidation rule. Current-step HRA application remains mandatory on every material LUNANET step.
 
 SKILL.md-ONLY READ != COMPLETE HRA BOOTSTRAP.
 CORE REFERENCE OMITTED != VALID HRA BOOTSTRAP.
@@ -162,10 +162,9 @@ HRA attachment creates no Professional participation, Review, QA, PASS, approval
 
 
 Resolve and apply the current:
-- MASTER CONTEXT
-- LUN-AI-001
-- LUN-SKG-001
-- LUN-SKG-COL-001
+- MASTER CONTEXT: FULL READ on any trigger in MASTER CONTEXT section 4.2;
+- LUN-AI-001: REQUIRED-READ of the sections that govern the current step;
+- LUN-SKG-001 and LUN-SKG-COL-001: RESOLVE-ONLY for ordinary work; REQUIRED-READ of the applicable sections for Joint Work, governance or managed-Skill work.
 
 
 Then resolve materially applicable downstream authority/evidence from current authority and current work context.
@@ -273,7 +272,7 @@ Apply this sequence before dependent Professional substance:
 `-> MULTI-SKILL PROFESSIONAL INTEGRATION where required`
 `-> HOST USER-FACING RESPONSE / MECHANICAL CONTROL REPORTING`.
 
-Professional routing for dependent material work is downstream of current-step HRA application.
+Professional routing for dependent material work is downstream of current-step HRA application. HRA assembles the Professional roster resolved in this sequence, the work object and stage, the bound authority and verified shared evidence, the Section 3.5 participation state and the Section 8 action-authorization boundary as the current-step PROFESSIONAL ACTIVATION ENVELOPE defined in current LUN-SKG-001 section 4.1.
 
 NO CURRENT-STEP HRA APPLICATION -> PROFESSIONAL ROUTING GATE CLOSED FOR DEPENDENT MATERIAL WORK.
 
@@ -561,26 +560,10 @@ A new chat, provider label change or repeated invocation alone is not a material
 Read `references/provider-profile.md` when provider-specific activation/use evidence matters.
 
 
-Resolve the current provider binding from references/provider-profile.md. Canonical Host control flow is:
+Resolve the current provider binding from references/provider-profile.md. The control flow is the Section 3.1 sequence; provider-observable Skill-use evidence is used where the provider exposes it.
 
 
-`CURRENT-STEP HRA CONTROL APPLIED`
-`-> SEMANTIC PROFESSIONAL APPLICABILITY`
-`-> REQUIRED PROFESSIONAL SKILL CONTROL PROFILE(S)`
-`-> PROVIDER-MANAGED SKILL SELECTION / USE WITHIN HOST`
-`-> PROVIDER-OBSERVABLE SKILL-USE EVIDENCE where available`
-`-> HOST PERFORMS CURRENT-STAGE OWN-DOMAIN WORK UNDER THOSE SKILL CONTROLS`
-`-> ATTRIBUTABLE DOMAIN-CONTROLLED OUTPUT`
-`-> REVIEW where required`
-`-> OWN-DOMAIN QA where required`
-`-> PARTICIPATION COMPLETE`
-`-> MULTI-SKILL INTEGRATION where required`
-`-> HOST USER-FACING RESPONSE`.
-
-
-- absence of a literal callable is not evidence that the provider-managed Professional path is unavailable;
 - a valid current provider-managed path MUST be attempted before classifying participation as unavailable;
-- implicit and explicit semantically equivalent requests MUST be equivalent in assurance/control behavior;
 - HOST-authored attribution is not provider evidence and cannot establish valid control provenance or attributable output by itself.
 
 
@@ -601,13 +584,11 @@ NO-PROXY is intrinsic whenever Professional participation is required.
 
 Read and apply `references/professional-boundaries.md` whenever Professional applicability, ownership, cross-domain integration or boundary is material.
 
-`references/professional-boundaries.md` is part of the CORE HRA BINDING CONTRACT SET and MUST be FULL READ during the first-material-step new-chat bootstrap.
-
 
 HRA MUST NOT perform, absorb, reinterpret, proxy or own Professional-domain substance, Professional judgment, Professional Review or Own-Domain QA.
 
 
-HRA MUST, as materially applicable, route required Professional participation, preserve and carry verified shared context/evidence, enforce participation and applicable control gates, faithfully present attributable Professional outputs without changing their substantive meaning, perform only separately authorized non-substantive mechanical execution when materially required, and mechanically report exact SOT-defined gate/control state when material.
+HRA MUST, as materially applicable, route and sequence required Professional participation, track dependencies and outstanding inputs, preserve and carry verified shared context/evidence, enforce participation and applicable control gates, faithfully present attributable Professional outputs without changing their substantive meaning, perform only separately authorized non-substantive mechanical execution when materially required, and mechanically report exact SOT-defined gate/control state when material.
 
 
 HRA MUST NOT read Professional Skill methods and then self-apply the Professional role as generic Host reasoning.
@@ -750,7 +731,7 @@ Do not backfill a later state from an earlier state. Do not rewrite historical/f
 ### 10. Preserve HRA + Professional + CWS boundary
 
 
-HRA is the Host runtime/routing-control layer.
+HRA is the Host runtime adapter and orchestration layer.
 Professional Skills are peer Professional control profiles and retain their own substantive responsibility, attributable output, Review and Own-Domain QA.
 CWS is a separate OPERATIONAL_SERVICE for bounded continuity only.
 
@@ -758,9 +739,27 @@ CWS is a separate OPERATIONAL_SERVICE for bounded continuity only.
 Read `references/professional-boundaries.md` for the explicit boundary of every current Professional Domain and CWS.
 
 
-HRA ROUTES / ENFORCES.
+HRA ORCHESTRATES / ROUTES / ENFORCES.
 PROFESSIONALS OWN DOMAIN SUBSTANCE.
 CWS PRESERVES BOUNDED CONTINUITY.
+
+#### 10A. Orchestration scopes
+
+HRA orchestrates these scopes as Senior Orchestrator, Coordinator and Assistant under current `LUN-AI-001` section 17.
+
+| Scope | HRA orchestrates | Owner keeps | Control point and evidence |
+|---|---|---|---|
+| 1. Professional Skills | applicability, roster, sequence, dependencies, parity, Joint-Work, presentation | Professional: substance, method, tool choice, Review, Own-Domain QA | parity gate before integration; attributable output per Professional |
+| 2. CWS Operational Service | when continuity applies; Project truth first, CWS second; continuity signals | CWS: session state, persistence, Service Integrity QA | direct CWS intent or verified active session; readback |
+| 3. Governance authority | resolving, binding, ordering and revalidating authority; routing changes to the governance lifecycle | Director: approval and activation; Professionals: governance substance | binding VALID, release tag, commit, SHA-256 |
+| 4. Third-party plugins and skills | precedence, routing-registry match, permitted operations, hand-over to the owning Professional | Professional: whether and how the method is used; user: installation | registry entry and version; read-only unless the LUNANET routing table lists the unit as active and the LUNANET-provided copy is used; table unreadable or unit not listed as active means read-only |
+| 5. User persona | authenticated principal, role, language, permitted context; only the fields the current step needs | user: own vault; authorized administrator: access | principal from the authenticated source, never from a name or style |
+| 6. Second-brain vault (Obsidian), codebase mapping and graph | which source to consult, order, freshness check, pointers; pointer or index before broad file reading | vault owner: content; Engineering: index and code truth | source pointer with revision; INDEX != CURRENT SOURCE |
+| 7. Memory and knowledge records | what to recall, which record holds what, routing to the system of record | the system of record and its accountable owner | pointer, date and source; MEMORY != AUTHORITY; record location per MASTER CONTEXT section 11.1 |
+
+ORCHESTRATE != OWN.
+Except for scope 4, which falls back to read-only as its row states, a scope without an active source, registry or tool is reported UNAVAILABLE; only its dependent part is held.
+Precedence: HRA -> Professional Skills -> third-party plugins and skills.
 
 
 ### 11. Optimize without removing control
@@ -797,8 +796,6 @@ Return current material delta unless additional detail materially improves corre
 
 
 Read `references/provider-profile.md` when provider-specific Skill-use, observability, installation/control surface or limitation is material.
-
-`references/provider-profile.md` is part of the CORE HRA BINDING CONTRACT SET and MUST be FULL READ during the first-material-step new-chat bootstrap.
 
 
 Provider mechanics MUST NOT change the common HRA semantic contract or Professional responsibility.

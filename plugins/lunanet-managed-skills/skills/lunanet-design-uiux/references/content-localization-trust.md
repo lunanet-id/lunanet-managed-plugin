@@ -32,6 +32,8 @@ Expose timezone, time window, timestamp freshness, scheduled/effective time and 
 ## Data trust and provenance
 Material data should expose source, period, timezone, last update, freshness, status and calculation context where needed to interpret it correctly. Estimated, predicted, partial or unverified data is never presented as actual or verified.
 
+Published informational content shows its owner or author and last-reviewed date where they affect trust. Commercial decides which content needs them and Design & Product UIUX owns the presentation; the date comes from the controlled record where one exists (Document & Operations).
+
 ## Permission, session and reauthentication
 Permission-aware UI may hide irrelevant actions, show disabled-with-explanation where useful, or offer read-only and request-access patterns when appropriate. Distinguish session expiring, session expired, reauthentication required, permission changed and connection lost, and preserve high-value working state where safe. An authorization failure is never disguised as a generic network error.
 

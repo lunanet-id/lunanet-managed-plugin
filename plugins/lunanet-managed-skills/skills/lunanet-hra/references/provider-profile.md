@@ -3,7 +3,7 @@
 
 ## Binding
 - Host surface: managed Skill surface with host-controlled discovery, selection and use mechanics.
-- HRA role: Host/runtime adapter and routing-control layer.
+- HRA role: Host/runtime adapter, entry gate and orchestration layer.
 - Filesystem installation path: exposed only where the provider gives the Host read access to the installed plugin files; otherwise NOT EXPOSED. When not exposed, the repository fields of an active roster binding come from the LUNANET MSP governance server at the same VALID governance binding, under the conditions of SKILL.md section 3; if those conditions are not met, they remain INSUFFICIENT and dependent integrated work holds. Provider release metadata does not replace either source.
 - Provider capability does not grant LUNANET Professional, approval or action authority.
 
@@ -12,7 +12,7 @@
 
 This section maps the common HOST/HRA attachment contract defined in `SKILL.md` to a managed Host surface. It MUST NOT create, override or imply a separate host-specific HRA control contract.
 
-For an ordinary managed-host interaction, once the Host governance layer has selected or routed the interaction into this HRA, the current applicable HRA is the controlling Host/runtime routing-control Skill before dependent material substance.
+For an ordinary managed-host interaction, once the Host governance layer has selected or routed the interaction into this HRA, the current applicable HRA is the controlling Host/runtime adapter, entry gate and orchestration layer before dependent material substance.
 
 The active Host may expose managed Skill selection/use through host-controlled automatic or explicit Skill-use behavior. HRA MUST use the available current host-managed Skill path without inventing a separate executor or requiring unsupported invocation telemetry.
 
@@ -49,20 +49,7 @@ Use the current host-supported managed Skill selection/use path actually availab
 `HRA ATTACHMENT / CURRENT ROUTED-SCOPE CONTROL -> CURRENT AUTHORITY -> SEMANTIC PROFESSIONAL APPLICABILITY`.
 
 
-Professional participation sequence remains:
-SEMANTIC PROFESSIONAL APPLICABILITY
--> REQUIRED PROFESSIONAL SKILL CONTROL PROFILE(S)
--> PROVIDER-MANAGED SKILL SELECTION / USE
--> PROVIDER-OBSERVABLE SKILL-USE EVIDENCE where available
--> HOST PERFORMS BOUNDED OWN-DOMAIN WORK UNDER THOSE SKILL CONTROLS
--> ATTRIBUTABLE DOMAIN-CONTROLLED OUTPUT
--> REVIEW / OWN-DOMAIN QA where required
--> PARTICIPATION COMPLETE
--> MULTI-SKILL INTEGRATION where required
--> HOST USER-FACING RESPONSE.
-
-
-A literal invoke/run function, sub-agent, run ID, trace ID or executor ID is neither required nor sufficient unless the provider surface actually defines it.
+Professional participation follows the SKILL.md Section 3.1 sequence.
 
 
 Provider labels such as Using/Used, when exposed, are evidence only to their actual strength:
@@ -91,7 +78,7 @@ Where current-interaction HRA control cannot be sufficiently established and the
 ## Provider limitation boundary
 Do not invent hidden workspace/account identity, filesystem installation path, provider telemetry, or organization-wide deployment state not supported by actual provider evidence.
 
-Do not claim that any managed Host provides an unconditional pre-dispatch HRA hook, persistent hidden Skill process or non-bypassable interlock unless current evidence actually establishes that capability.
+Do not claim that any managed Host provides an unconditional pre-dispatch HRA hook, persistent hidden Skill process or non-bypassable interlock unless current evidence actually establishes that capability. A plugin hook that prints the static bootstrap pointer is a delivery aid for the HRA entry gate: HOOK OUTPUT SHOWN != HRA BOUND != HRA APPLIED. On a Host that does not run the hook, the host instruction or the governance server instructions carry the same pointer and the same HRA contract applies.
 
 Host-generated presentation or interface enrichment MUST be treated according to its actual evidence strength and MUST NOT be promoted into canonical source, substantive authority, Professional evidence or runtime truth.
 

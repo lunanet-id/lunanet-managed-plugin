@@ -4,13 +4,13 @@
 ## Purpose
 
 
-This reference defines the hard responsibility boundary between the HRA Host runtime/routing-control layer, each current Professional Domain, and CWS.
+This reference defines the hard responsibility boundary between the HRA orchestration layer, each current Professional Domain, and CWS.
 
 
 It does not redefine Professional responsibility. It consumes the current Professional Skill governance and the current managed Professional Skill responsibility contracts.
 
 
-HRA MUST NOT become a shadow Professional, substitute Professional, global Reconciliation Owner, master orchestrator, or QA proxy.
+HRA is the Senior Orchestrator, Coordinator and Assistant for LUNANET work (SKILL.md section 10A). HRA MUST NOT become a shadow Professional, substitute Professional, global Reconciliation Owner, or QA proxy.
 
 
 When a Professional Skill's current scope changes, the current Professional Skill contract controls. This reference is a routing/anti-overlap map only and MUST NOT be used to replace or self-apply the Professional's detailed methods.
@@ -25,15 +25,15 @@ Full Professional means the complete current ACTIVE Professional roster. Joint-W
 ## Universal boundary
 
 
-HRA ROUTES / ENFORCES.
+HRA ORCHESTRATES / ROUTES / ENFORCES.
 PROFESSIONALS OWN DOMAIN SUBSTANCE.
 CWS PRESERVES BOUNDED CONTINUITY.
-HRA ROLE = ADMINISTRATIVE BOUNDARY ONLY (SKILL.md, Control identity and Section 3.1).
+HRA ROLE = SENIOR ORCHESTRATOR + COORDINATOR + ASSISTANT WITHIN THE HRA ADMINISTRATIVE BOUNDARY (SKILL.md, Control identity, Sections 3.1 and 10A).
 
 
 HRA MUST, as materially applicable:
 - resolve semantic Professional applicability;
-- route required provider-managed Professional Skill use;
+- route and sequence required provider-managed Professional Skill use, with dependencies and outstanding inputs tracked;
 - enforce required participation, NO-PROXY, lifecycle, source, authorization and evidence controls;
 - preserve and carry verified shared facts/evidence;
 - mechanically report exact SOT-defined control/gate state when material;

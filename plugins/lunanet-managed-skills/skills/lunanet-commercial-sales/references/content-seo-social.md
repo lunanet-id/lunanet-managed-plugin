@@ -8,8 +8,25 @@ Commercial owns search demand/intent, topic/keyword strategy, content SEO, organ
 
 Define social role in awareness, proof, engagement, demand capture, nurture, community, referrals or account expansion. Post volume/engagement alone is not growth. Resolve current platform facts dynamically when material.
 
-Digital-presence QA checks current service/brand truth, intent coverage, message consistency, content-to-CTA continuity, destination alignment, downstream measurement, handoffs and unsupported/stale claims.
+Digital-presence QA checks current service/brand truth, intent coverage, message consistency, content-to-CTA continuity, destination alignment, downstream measurement, handoffs and unsupported/stale claims. It also checks that entity facts (name, service descriptions, service area, contact details) match the controlled record on owned and third-party profiles; a missing or conflicting record returns a `DOCUMENT / ARTIFACT IMPACT` to Document & Operations.
 
 ## AI search visibility within content strategy
 
 Treat AI-mediated search as an applicable discovery channel within the existing content/SEO method. Map customer intent to useful, source-supported content, proof, CTA and downstream commercial outcomes. Verify platform-specific assertions against current primary documentation; do not claim a universal ranking formula, guaranteed inclusion or visibility. State measurement coverage and attribution limitations. Return crawl/index/render and structured-data implementation to Engineering, experience requirements to Design & Product UIUX and legal claim conditions to Legal.
+
+Work two levers within this method, chosen for customer value and clarity, not as a platform requirement:
+- Extractable answers on owned pages: question-form headings that match real customer questions, the direct answer first with detail after it, and comparisons as text or tables rather than only as images.
+- Entity and brand presence on third-party sources that assistants may draw on: accurate profiles, references and coverage.
+
+Define the prompt set (questions, language, market, assistants sampled, dates, repeats) as the metric population, then measure:
+- prompt coverage: share of prompts with at least one sampled answer that names the brand or cites an owned page;
+- mention rate: share of sampled answers that name the brand;
+- citation rate: share of sampled answers that cite an owned page;
+- share of voice: brand mentions as a share of all mentions of the brand and a named competitor set;
+- AI referral sessions: sessions whose recorded referrer is an AI assistant.
+
+State the measurement limits: answers vary by run, user and date, so results are sample estimates and not rankings; clicks from AI answers inside a search engine may be recorded as organic search, and assistant apps may send no referrer, so AI referral sessions can undercount.
+
+State the AI-crawler access position (allow, limit or block) in the visibility objective, with content-rights input from Legal; Engineering implements and verifies it. Commercial sets which content needs authorship and freshness signals; Design & Product UIUX owns their presentation.
+
+Off-site activity meant to influence AI answers follows the same claims integrity as any public claim: no fabricated reviews, paid mentions disclosed, and review, endorsement and advertising questions routed to Legal.
