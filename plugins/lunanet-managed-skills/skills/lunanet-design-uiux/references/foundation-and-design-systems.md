@@ -26,7 +26,7 @@ Two product-level records sit under the cross-product experience rules. Keep the
 **Product UI Foundation** (or equivalent) must be resolved at the minimum sufficient depth before design or implementation that depends on product-level experience decisions, so that nobody guesses the product experience. As applicable it covers: experience character; application shell, navigation and context treatment; layout, hierarchy and density; how the design laws are realized and inherited; supported-theme strategy and semantic color mapping (complete Light and Dark mapping when both are supported); typography; interaction language, states, overlays and motion; responsive, adaptive and input modality; accessibility; localization and content resources and formatting; feedback, loading, error and recovery; data, table and visualization conventions; the shared token, style, component and pattern architecture; design-to-code continuity.
 
 ## Brand boundary
-The cross-product experience rules control semantic roles and experience outcomes, not one brand identity. The applicable brand authority controls palette, typography identity, logo, imagery and brand expression. Map product identity into the foundation without weakening accessibility, semantic state integrity, hierarchy, usability or sustained use. Never hard-code one corporate color, font or logo as a universal product default. Brand percentages or visual ratios in brand guidelines express brand intent unless explicitly adopted as an application requirement.
+The cross-product experience rules control semantic roles and experience outcomes, not one brand identity. The applicable brand authority controls palette, typography identity, logo, imagery and brand expression. Map product identity into the foundation without weakening accessibility, semantic state integrity, hierarchy, usability or sustained use. Never hard-code one corporate color, font or logo as a universal product default. Brand percentages or visual ratios in the applicable brand authority (for LUNANET work, the LUNANET Design System) express brand intent unless explicitly adopted as an application requirement.
 
 ## Color role architecture
 Use role-based color families (or an approved equivalent): neutral, background, surface, text, structural, brand, action, status, focus and data.
@@ -132,7 +132,7 @@ Readiness evidence:
 - Baseline readiness does not require complete design or Freeze of unrelated future pages, workspaces or flows before product realization may proceed; exact visible implementation still depends on the scope-specific design-control state (`design-lifecycle-and-freeze.md`).
 
 ## Brand integration
-Consume current brand guidelines and the Product UI Profile as authority. Brand expression must not weaken task clarity, accessibility, state differentiation or system feedback.
+Consume the current applicable brand authority (for LUNANET work, the LUNANET Design System; for a customer or product with its own brand authority, that authority) and the Product UI Profile as authority. Brand expression must not weaken task clarity, accessibility, state differentiation or system feedback.
 
 ## No duplication
 Do not create local near-duplicate components/styles because a new screen/file/chat exists. Prefer existing canonical primitives and extend with governed rationale.
