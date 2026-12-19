@@ -18,15 +18,16 @@ Work two levers within this method, chosen for customer value and clarity, not a
 - Extractable answers on owned pages: question-form headings that match real customer questions, the direct answer first with detail after it, and comparisons as text or tables rather than only as images.
 - Entity and brand presence on third-party sources that assistants may draw on: accurate profiles, references and coverage.
 
-Define the prompt set (questions, language, market, assistants sampled, dates, repeats) as the metric population, then measure:
+Define the prompt set (questions, language, market, assistants sampled, dates, repeats) as the population for the sampled-answer metrics, then measure:
 - prompt coverage: share of prompts with at least one sampled answer that names the brand or cites an owned page;
 - mention rate: share of sampled answers that name the brand;
 - citation rate: share of sampled answers that cite an owned page;
-- share of voice: brand mentions as a share of all mentions of the brand and a named competitor set;
-- AI referral sessions: sessions whose recorded referrer is an AI assistant.
+- share of voice: brand mentions as a share of all mentions of the brand and a named competitor set.
+
+Measure AI referral sessions separately from the prompt set: sessions whose recorded referrer is an AI assistant, within the population of all sessions on the owned site in a stated time window, from a named analytics source. Do not divide them by prompts or sampled answers.
 
 State the measurement limits: answers vary by run, user and date, so results are sample estimates and not rankings; clicks from AI answers inside a search engine may be recorded as organic search, and assistant apps may send no referrer, so AI referral sessions can undercount.
 
-State the AI-crawler access position (allow, limit or block) in the visibility objective, with content-rights input from Legal; Engineering implements and verifies it. Commercial sets which content needs authorship and freshness signals; Design & Product UIUX owns their presentation.
+State the AI-crawler access position (allow, limit or block) in the visibility objective, with content-rights input from Legal; Engineering implements and verifies it. Commercial sets which marketing and commercial content needs authorship and freshness signals (for other content, the owner of that content decides); Design & Product UIUX owns their presentation.
 
 Off-site activity meant to influence AI answers follows the same claims integrity as any public claim: no fabricated reviews, paid mentions disclosed, and review, endorsement and advertising questions routed to Legal.
