@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 2026.12.19-r1
+release: 1.0.0
 
 level1_authority:
   source: authority/
@@ -81,7 +81,7 @@ skills:
     professional_domain: 'Commercial & Sales'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-commercial-sales
-    content_sha256: d7daca891e748f7d975dc304c3aa576a06131ba76388964aef74fa4ff9434825
+    content_sha256: 908392c94194b04e2e1dd08f69ebf27a5243fd78c62bf5b7c7718f6a1d276f58
 
   - id: lunanet-cws-service
     directory: skills/lunanet-cws-service

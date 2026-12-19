@@ -28,6 +28,6 @@ Measure AI referral sessions separately from the prompt set: sessions whose reco
 
 State the measurement limits: answers vary by run, user and date, so results are sample estimates and not rankings; clicks from AI answers inside a search engine may be recorded as organic search, and assistant apps may send no referrer, so AI referral sessions can undercount.
 
-State the AI-crawler access position (allow, limit or block) in the visibility objective, with content-rights input from Legal; Engineering implements and verifies it. Commercial sets which marketing and commercial content needs authorship and freshness signals (for other content, the owner of that content decides); Design & Product UIUX owns their presentation.
+State the AI-crawler access position (allow, limit or block) in the visibility objective, with content-rights input from Legal; Engineering implements and verifies it. An AI visibility objective does not change who owns content. Commercial sets which marketing and commercial content needs authorship and freshness signals; for other content, such as legal notices, service notices, product help and technical guides, the owner of that content decides, even when it also serves AI visibility. Design & Product UIUX owns the presentation of these signals.
 
 Off-site activity meant to influence AI answers follows the same claims integrity as any public claim: no fabricated reviews, paid mentions disclosed, and review, endorsement and advertising questions routed to Legal.
