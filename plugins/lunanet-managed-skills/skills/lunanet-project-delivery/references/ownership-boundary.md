@@ -1,7 +1,6 @@
 # Ownership Boundary and Professional Interfaces
 
 ## Core contract
-**DOMAIN OWNS READINESS TRUTH. PROJECT OWNS DELIVERY CONSEQUENCE AND CONTROL OF THAT READINESS.**
 
 Project records readiness only from authoritative evidence/owner input. Schedule pressure never authorizes Project to manufacture another profession's PASS.
 

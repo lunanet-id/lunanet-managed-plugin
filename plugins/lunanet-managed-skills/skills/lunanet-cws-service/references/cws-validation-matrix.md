@@ -22,7 +22,7 @@ Use this matrix for candidate/release assurance and runtime acceptance. Static/s
 13. Explicit Session Name uses exact normalized then case-insensitive normalized equality.
 14. One verified Current Operational Target supports omission only where grammar permits.
 15. No verified target => STOP.
-16. No Drive latest/only/recency/Project/objective/chat-title guessing.
+16. No target guessing from any file store or connector, or from latest/only/recency/Project/objective/chat title.
 17. `/cws list` never selects a target.
 18. Distinct Session IDs coexist without false conflict.
 19. Same Session ID conflicting binding fails closed.
@@ -35,7 +35,7 @@ Use this matrix for candidate/release assurance and runtime acceptance. Static/s
 23. Help states status/update/handover/stop optional-ref rule.
 24. Help states rollover/resume/remove require explicit ref.
 25. Help states compact/full modes and reserved `full`.
-26. Help states fail-closed ambiguity/no Drive guessing.
+26. Help states fail-closed ambiguity/no target guessing from any file store or connector.
 27. Help states whole-session-folder STOPPED-only remove/archive; no ordinary physical delete.
 
 ## D. Status and minimization
@@ -231,9 +231,9 @@ Use this matrix for candidate/release assurance and runtime acceptance. Static/s
 180. Stale `ACTIVE+ATTACHED` with no genuine current same-Session concurrency may forward-recover to a new Conversation Ref while preserving historical attachment evidence.
 181. Genuine or unresolved concurrent same-Session attachment/binding conflict during abrupt-loss recovery fails closed.
 182. Abrupt-loss recovery never rewrites historical conversation/attachment state solely to make the current state look orderly.
-183. Structural Schema Version 3.1 remains distinct from Skill semantic version and governing authority; prior coherent Schema 3.0 remains backward compatible.
+183. Structural Schema Version 3.1 remains distinct from release/package identity and governing authority; prior coherent Schema 3.0 remains backward compatible.
 184. Governing `LUN-CWS-001` authority is dynamically resolved and never selected by fixed Service Version metadata.
-185. Skill semantic version, governing-authority version, release/package identity, Schema Version, Manifest Version, vendor/platform versions, and historical evidence versions remain separate version classes.
+185. Release/package identity, Schema Version, Manifest Version, vendor/platform versions, and historical evidence versions remain separate version classes.
 
 ## Project CWS Session Registry acceptance scenarios
 
@@ -301,17 +301,17 @@ Use this matrix for candidate/release assurance and runtime acceptance. Static/s
 227. Required external input may remain unresolved while only dependent outputs/actions are held.
 228. A materially complex boundary reconstructs for a fresh authorized operator/AI without unstored transcript, hidden memory, guessed authority/rationale/evidence/authorization/dependency/next action, or material rediscovery.
 229. Deliberately under-detailed material record is rejected even when structurally valid.
-230. Compact material record is accepted only when zero-assumption reconstruction remains complete.
+230. Compact material record is accepted only when controlled-assumption reconstruction (LUN-AI-001 §3.1) remains complete.
 231. Historical concise record remains historical; required current sufficiency is repaired forward.
 232. Detailed record preserves current instruction/decision, known-good work, open work, blocker, evidence, attribution, lifecycle, authorization, preservation/no-loss and Exact Next Safe / Authorized Action where material.
 233. Planned New Chat HANDOVER reconstructs one integrated continuation package from the durable HANDOVER boundary and exact Session ID without prior-chat transcript or hidden memory.
 234. Abrupt-loss New Chat RESUME reconstructs from latest valid full snapshot plus later valid committed operations without planned HANDOVER.
 235. New Chat does not inherit transient attachment or Current Operational Target implicitly.
-236. Destination New Chat identity is established only from a valid continuation package carrying exact Session ID or explicit valid session reference; no Drive recency/latest guessing.
+236. Destination New Chat identity is established only from a valid continuation package carrying exact Session ID or explicit valid session reference; no recency/latest guessing from any file store or connector.
 237. New Chat reconstruction preserves current instructions, decisions, known-good work, open work, blockers, evidence pointers, participant/accountable-function state, Professional attribution, authorization boundary and Exact Next Safe / Authorized Action.
 238. Materially applicable Professional Skills independently reconstruct their own Professional state; CWS does not proxy Professional reconstruction/Review/QA/judgment.
 239. CWS Service Resume PASS with unresolved required Professional/participant/authority/evidence/Project dependency reports Integrated Work Continuation DEPENDENT / NOT READY.
-240. New Chat continuation does not materially depend on unstored transcript, hidden state, assumed memory, implicit Drive guessing, or unnecessary broad rediscovery.
+240. New Chat continuation does not materially depend on unstored transcript, hidden state, assumed memory, implicit target guessing from any file store or connector, or unnecessary broad rediscovery.
 241. Every material New Chat path applies `IMPORTANT + ESSENTIAL + SUSTAINABILITY -> EFFECTIVE -> EFFICIENT` before READY.
 242. Every material CWS continuity decision exposes attributable IMPORTANT basis/result/disposition and preservation consequence.
 243. Every material CWS continuity decision exposes attributable ESSENTIAL basis/result/disposition and mandatory-control consequence.

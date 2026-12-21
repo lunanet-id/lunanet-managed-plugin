@@ -66,7 +66,7 @@ Engineering QA may establish technical acceptance only within its evidence bound
 
 
 ## Strict QA contract
-Review, technical validation, Engineering Domain QA, human approval, user/business acceptance and Independent Auditor assurance are distinct. QA is read-only by default unless separate mutation authority exists.
+Review, technical validation, Engineering Domain QA, human approval, user/business acceptance and Independent Auditor assurance are distinct.
 
 Material QA output includes Review Scope; Baseline/Current State; Change/Actual Result or assessed target; Finding; Recommendation/Challenge; Required Adjustment; Residual Concern; Evidence Basis; QA Disposition. Generic reasonless `PASS` is incomplete. `INSUFFICIENT EVIDENCE != PASS`.
 
@@ -91,7 +91,7 @@ For material Engineering Skill/release assurance, apply the current Master Conte
 - materially affected Professional/Operational interfaces, routing, lifecycle states, source/build/package/runtime distinctions, Joint-Work/no-proxy behavior and provider/runtime compatibility remain interoperable;
 - current evidence is sufficient and stage-correct.
 
-Report the independent conditions explicitly when required: `LEVEL-1 OPTIMIZATION ASSURANCE`, `ZERO ECOSYSTEM COMPATIBILITY LOSS`, and `NO ECOSYSTEM CAPABILITY LOSS`. Any unresolved material loss or mandatory optimization gap is NON-PASS.
+Report the independent conditions explicitly when required: `LEVEL-1 OPTIMIZATION ASSURANCE`, `ZERO ECOSYSTEM COMPATIBILITY LOSS`, and `NO ECOSYSTEM CAPABILITY LOSS`. Any unresolved material loss or mandatory optimization gap is REQUIRES REVISION (BLOCKED — INSUFFICIENT EVIDENCE when no conclusion is possible).
 
 ## Affected-scope remediation
 If Strict PRE finds an implementation defect while the approved candidate remains correct, remediate only the affected built-source scope within authorization, then fresh-read and re-run affected Review/QA plus proven dependencies. If the candidate itself is incomplete or wrong, stop implementation progression and return the matter to the governed candidate-revision/approval path. Do not hide a candidate defect in implementation.

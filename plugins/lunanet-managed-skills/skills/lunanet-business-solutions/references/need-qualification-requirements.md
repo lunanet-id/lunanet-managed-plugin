@@ -35,8 +35,6 @@ Use labels when they improve traceability:
 For material decisions:
 `Need → Requirement → Capability → Component/Service → Design Decision → Cost Impact → Acceptance Basis`
 
-A material requirement with no design response or explicit disposition is `GAP / UNRESOLVED`.
-
 ## 5. Completeness and conflict handling
 Check requirement consistency, feasibility, dependencies, measurable acceptance, source/authority, priority/criticality where material, and conflict with mandatory controls. Do not silently resolve a business/legal/commercial conflict outside Solution authority.
 

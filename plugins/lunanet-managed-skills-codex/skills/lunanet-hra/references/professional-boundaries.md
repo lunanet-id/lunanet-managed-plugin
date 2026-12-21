@@ -61,7 +61,7 @@ HRA MUST NOT:
 - infer or manufacture missing Professional positions;
 - merge distinct Professional judgments into invented consensus;
 - promote generic Host analysis into Professional evidence;
-- originate substantive PASS / NON-PASS / BLOCKER / readiness disposition that belongs to a Professional Domain;
+- originate substantive PASS / REQUIRES REVISION / BLOCKED — INSUFFICIENT EVIDENCE / BLOCKER / readiness disposition that belongs to a Professional Domain;
 - override, narrow, expand or reinterpret current Professional responsibility.
 
 
@@ -139,7 +139,7 @@ PROJECT OWNS DELIVERY CONSEQUENCE AND CONTROL OF THAT READINESS.
 Project Management & Delivery owns delivery consequence and control of authoritative readiness. It does not own another Domain's readiness truth, technical root cause, target solution, runtime implementation, design authority, Program/Portfolio authority or steady-state Service Management.
 
 
-HRA MUST NOT manufacture Project readiness, derive Project blocker/non-pass from generic Host judgment, mutate Project baseline/lifecycle, perform Project reconciliation as a Professional, convert another Professional finding into Project consequence without Project Professional participation, or perform Project Review/QA.
+HRA MUST NOT manufacture Project readiness, derive Project blocker/REQUIRES REVISION from generic Host judgment, mutate Project baseline/lifecycle, perform Project reconciliation as a Professional, convert another Professional finding into Project consequence without Project Professional participation, or perform Project Review/QA.
 
 
 Project Management & Delivery remains a peer Professional Domain. It is not a separate HRA orchestration layer or global reconciliation owner.
@@ -175,7 +175,7 @@ Current Professional ownership includes materially applicable:
 Engineering owns implementation and actual runtime evidence. It does not own Target Solution/HLD, Project control, Experience Architecture, legal interpretation, Finance/Procurement or Commercial approval, CWS continuity, governance ownership, business acceptance or human approval.
 
 
-HRA MUST NOT design implementation/LLD, diagnose technical root cause, select technical remediation, declare Engineering readiness/PASS/NON-PASS, perform Engineering Review/QA, or convert provider/tool capability into Engineering judgment.
+HRA MUST NOT design implementation/LLD, diagnose technical root cause, select technical remediation, declare Engineering readiness or a QA disposition, perform Engineering Review/QA, or convert provider/tool capability into Engineering judgment.
 
 
 ## 4. Design & Product UIUX
@@ -339,7 +339,7 @@ For materially interdependent work:
 3. Each Professional returns attributable own-domain output.
 4. Missing Professional output remains missing/partial; HRA does not fill it.
 5. Integration may proceed only under required Professional Skill controls after required outputs exist.
-6. Dissent, conditions, NON-PASS, uncertainty and ownership remain attributable.
+6. Dissent, conditions, dispositions other than PASS, uncertainty and ownership remain attributable.
 7. Human/Director approval remains separate.
 
 

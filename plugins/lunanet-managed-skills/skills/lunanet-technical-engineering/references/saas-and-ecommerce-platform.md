@@ -5,7 +5,6 @@ Implementation and runtime methods for multi-tenant software services and commer
 ## Invariants
 
 - TENANT ID IN THE REQUEST != TENANT ISOLATION ENFORCED.
-- PAYMENT AUTHORIZED != PAYMENT SETTLED != ORDER FULFILLED.
 - USAGE METERED != USAGE BILLED CORRECTLY.
 - PASSES IN STAGING != HOLDS AT PEAK LOAD.
 

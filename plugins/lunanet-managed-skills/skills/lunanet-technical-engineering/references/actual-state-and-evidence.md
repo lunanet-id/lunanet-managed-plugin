@@ -22,7 +22,7 @@ Stop when sufficient evidence exists. Do not collect duplicate proof.
 Do not substitute one domain's evidence for another.
 
 ## Connected-source auto-resolution
-If a material source is available through an authorized connector, read the exact relevant scope before asking the user to reproduce it. Do not search all Drive/GitHub/design content because a session changed.
+If a material source is available through an authorized connector, read the exact relevant scope before asking the user to reproduce it. Do not search all file-store, repository or design content because a session changed.
 
 ## Git freshness
 Keep distinct:
@@ -53,4 +53,4 @@ Explicitly classify material evidence as `VERIFIED`, `INHERITED - STILL VALID`, 
 ## Optimization evidence discipline
 At PRE-WORK establish the exact accepted known-good baseline, exact changed/invalidated scope, current action authorization and the minimum evidence needed for the decision. `RESOLVE ONCE -> REUSE WHILE VALID`; do not refresh stable authority or unchanged evidence merely because a chat, gate or executor changed.
 
-At POST-WORK verify the actual changed scope plus proven dependencies, then stop. Evidence collection is NON-PASS when it is so narrow that a mandatory property is unproven or so broad that it needlessly reopens unrelated known-good state.
+At POST-WORK verify the actual changed scope plus proven dependencies, then stop. Evidence collection is REQUIRES REVISION when it is so narrow that a mandatory property is unproven or so broad that it needlessly reopens unrelated known-good state.

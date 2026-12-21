@@ -46,7 +46,7 @@ Assess proportionally:
 Use severity/materiality appropriate to consequence. At minimum distinguish material defects/gaps/misses from non-material improvements. Surface stale current references, contradiction, authority leakage, missing mandatory evidence and unresolved dependencies explicitly.
 
 ## 5. Remediation and re-QA
-`FIND → FIX AUTHORIZED AFFECTED SCOPE → FRESH READ → RE-REVIEW → RE-QA → REGRESSION → PASS / NON-PASS`
+`FIND → FIX AUTHORIZED AFFECTED SCOPE → FRESH READ → RE-REVIEW → RE-QA → REGRESSION → PASS / REQUIRES REVISION / BLOCKED — INSUFFICIENT EVIDENCE`
 
 Reopen broader scope only when evidence proves dependency/impact.
 

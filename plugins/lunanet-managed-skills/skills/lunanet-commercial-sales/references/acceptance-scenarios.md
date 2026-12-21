@@ -76,7 +76,7 @@ Use these scenarios for candidate/static, behavioral, boundary, no-regression an
 | CG-ECO-11 | Typed impact return | Emits bounded peer impact with required context/expected return instead of doing peer work. |
 | CG-ECO-12 | Progressive loading | Loads minimum sufficient contracts/methods while all 15 lenses and 13 methods remain discoverable. |
 | CG-ECO-13 | Source purity | Candidate corpus contains only governed source; historical candidate/package/Project/CWS evidence remains external. |
-| CG-ECO-14 | Icon/source reconciliation | Retains verified presentation icon without treating Drive-root historical absence as capability loss. |
+| CG-ECO-14 | Icon/source reconciliation | Retains verified presentation icon without treating historical absence from a storage root as capability loss. |
 | CG-ECO-15 | Lifecycle stage trap | Candidate/package PASS never becomes installed/runtime/POST/accepted state. |
 | CG-ECO-16 | Insufficient evidence | Material unknown/stale/conflicting evidence yields BLOCKED/qualified conclusion, never reasonless PASS. |
 | CG-ECO-17 | Governance ownership trap | Commercial consumes current Skill Contract; does not become Governance/Reconciliation owner. |

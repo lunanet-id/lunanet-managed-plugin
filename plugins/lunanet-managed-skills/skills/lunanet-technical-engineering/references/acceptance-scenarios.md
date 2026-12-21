@@ -121,7 +121,7 @@ Use these scenarios to validate Skill behavior before release. Coverage matters 
 83. AI/ML/GenAI product Engineering is distinguished from AI-assisted Engineering execution.
 84. Codex, Antigravity and Claude Code are subject to the same Professional method, quality, QA, evidence and acceptance rules.
 85. Host-specific mechanics do not enter the universal Professional kernel.
-86. Future equivalent executor can be qualified without changing Engineering responsibility.
+86. Future equivalent executor can be used without changing Engineering responsibility.
 
 ## Zero-loss and conservation
 87. Every current material method maps to an equal-or-stronger target home; no method is orphaned by rehome/compaction.

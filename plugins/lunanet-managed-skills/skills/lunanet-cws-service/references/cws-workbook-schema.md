@@ -169,7 +169,7 @@ The Project CWS Session Registry is a separate companion artifact and is NOT a 1
 
 No new tab or column is introduced for semantic reconstruction. Use the existing Schema 3.1 structures and key/value full-snapshot model to carry or deterministically point to reconstruction-complete state.
 
-For materially complex full boundaries, the existing snapshot/state rows must preserve enough current information to reconstruct without assumption, including as applicable:
+For materially complex full boundaries, the existing snapshot/state rows must preserve enough current information to reconstruct without undeclared assumption (LUN-AI-001 §3.1), including as applicable:
 - current material authoritative instruction/decision and lifecycle;
 - accepted/known-good completed scope;
 - open work/mutation and blocker;
@@ -185,4 +185,4 @@ For materially complex full boundaries, the existing snapshot/state rows must pr
 
 Five-principle evidence uses existing owning output/evidence fields and existing Event/Reference/Snapshot relationships. For `NO_WRITE`, keep zero CWS durable rows unless an independent persistence trigger exists. For `BOUNDED_DELTA_EVENT` or `CHECKPOINT_REQUIRED`, include or deterministically point to the attributable `IMPORTANT`, `ESSENTIAL`, `SUSTAINABILITY`, `EFFECTIVE`, and `EFFICIENT` evidence.
 
-A compact boundary is valid only when zero-assumption reconstruction remains complete. Historical concise records are not rewritten; supplement forward when current continuation requires more detail.
+A compact boundary is valid only when controlled-assumption reconstruction (LUN-AI-001 §3.1) remains complete. Historical concise records are not rewritten; supplement forward when current continuation requires more detail.

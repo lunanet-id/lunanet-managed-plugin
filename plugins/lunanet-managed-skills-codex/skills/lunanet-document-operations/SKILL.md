@@ -138,8 +138,6 @@ Interfaces: all substantive owners supply accepted truth; DOC returns artifact/c
 Evidence and assurance: use current authoritative evidence; stale, conflicting or insufficient material evidence holds the affected conclusion. Preserve independently attributable own-domain judgment and no-proxy assurance.
 
 ## Progressive Loading
-
-### Progressive loading
 Load only the smallest material method set, but never hide capability. Every route is one level: this list names the file to read; references do not route onward.
 - ecosystem/Joint Work: `references/ecosystem-contract.md`
 - technology artifact context: `references/technology-coverage.md`

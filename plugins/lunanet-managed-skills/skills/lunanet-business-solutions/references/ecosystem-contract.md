@@ -29,7 +29,6 @@ Before material governed work:
 - Clear intent does not require manual `@Skill` invocation or re-explanation.
 - Keyword, product name, filename, diagram, screenshot or object presence alone does not prove full Solution applicability.
 - Determine dynamic current Professional applicability as 1..N.
-- `TRIGGER / APPLICABILITY != ACTION AUTHORIZATION`.
 
 ## FSI / explicit all-participant exception
 If current authority explicitly requires all eight Professional Skills for material FSI or equivalent assurance, participate independently within Solution responsibility even when the own-domain conclusion is `NO MATERIAL DOMAIN IMPACT`. Do not infer another Professional Skill's review or PASS.

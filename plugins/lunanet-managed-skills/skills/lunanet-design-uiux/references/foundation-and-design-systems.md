@@ -72,7 +72,7 @@ Density is proportional to the task, information need, input modality and expect
 
 A lower-level equivalent may omit a physical layer when semantic roles stay explicit and auditable. Do not keep two sources of truth that compete for the same role.
 
-Before adding reusable tokens/styles/components/patterns, inspect current canonical foundation and classify `REUSE`, `EXTEND`, `CREATE SHARED`, `LOCAL/SCOPED`, `APPROVED OVERRIDE`, or `DEPRECATE/REPLACE`.
+Before adding reusable tokens/styles/components/patterns, inspect current canonical foundation and classify `REUSE`, `EXTEND`, `CREATE SHARED`, `LOCAL-SCOPED`, `APPROVED OVERRIDE`, or `DEPRECATE-REPLACE`.
 
 ## Tokens
 Reusable visual, interaction, layout, responsive, theme and semantic values use approved shared variables or tokens whenever an applicable token exists. Token categories, as applicable: color, typography, spacing, size, radius, border, elevation, motion, opacity, control size, icon size, focus, navigation, semantic state, data visualization, responsive/container, density, layer (z-axis). Hard-coded duplicates of an existing approved token are prohibited; runtime geometry, algorithmic position, SVG or canvas calculation, third-party constraints and genuinely non-design-system values may stay local when appropriate.

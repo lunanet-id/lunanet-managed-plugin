@@ -5,7 +5,7 @@ Resolve authority by applicability, jurisdiction, effective period, subject, and
 Substantive precedence when applicable:
 `Mandatory Law/Regulation -> Regulator/License Conditions -> Lawful Binding Contract -> Applicable Certification/ISO Obligations -> Current LUNANET Governance/Policy/SOP/Standards -> Guidance/Best Practice`.
 
-Source-routing order is not substantive precedence. A contract cannot override mandatory law. Search order, Drive recency, memory, provider database, or a latest-looking copy does not create authority.
+Source-routing order is not substantive precedence. A contract cannot override mandatory law. Search order, file-store or connector recency, memory, provider database, or a latest-looking copy does not create authority.
 
 Record source identity, jurisdiction, effective date/currentness, applicability, and any unresolved conflict. Fail closed when material authority is unavailable or conflicting.
 

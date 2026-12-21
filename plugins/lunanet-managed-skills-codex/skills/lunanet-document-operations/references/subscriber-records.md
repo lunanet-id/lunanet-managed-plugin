@@ -5,7 +5,6 @@ Records and evidence methods for an access and hosting provider. Legal owns whic
 ## Invariants
 
 - RECORD EXISTS != RECORD RECONCILED.
-- PARTNER-REPORTED SUBSCRIBERS != VERIFIED SUBSCRIBERS.
 - MEASURED AVAILABILITY != REPORTED AVAILABILITY until the report is reconciled to monitoring data.
 
 ## 1. Subscriber and service register

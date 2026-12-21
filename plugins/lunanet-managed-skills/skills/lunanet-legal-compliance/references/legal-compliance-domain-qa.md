@@ -20,4 +20,4 @@ Required record:
 - disposition;
 - no-proxy confirmation.
 
-Use `PASS`, `NON-PASS`, `BLOCKED - INSUFFICIENT / CONFLICTING EVIDENCE`, `NOT APPLICABLE` after independent applicability assessment.
+Use `PASS`, `PASS WITH FINDINGS`, `REQUIRES REVISION`, `BLOCKED — INSUFFICIENT EVIDENCE` (state conflicting evidence as the qualifier), `NOT APPLICABLE` after independent applicability assessment.

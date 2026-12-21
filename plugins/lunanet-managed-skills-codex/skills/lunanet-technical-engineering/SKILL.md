@@ -274,7 +274,7 @@ Method: bounded context → prompt/instruction design → executor-neutral actio
 Output: attributable technical result, prompt/evaluation evidence, limitations, execution receipt and typed impacts.
 Exclusions: no governance authorship, hidden authority expansion, peer Professional judgment, model approval, autonomous merge/deploy or business acceptance.
 Interfaces: current AI governance; SOL target; UX user-facing AI experience; LEG AI/privacy constraints; PRJ consequence; DOC evidence.
-Evidence and assurance: same Engineering method, quality bar, QA and acceptance criteria apply across qualified executors; prompt success alone is insufficient.
+Evidence and assurance: same Engineering method, quality bar, QA and acceptance criteria apply across executors; prompt success alone is insufficient.
 
 ### Code Evaluation, Debugging, RCA & Performance Diagnosis
 Trigger: material code evaluation, defect reproduction, debugging, technical root-cause analysis, profiling, performance diagnosis or recovery is required.

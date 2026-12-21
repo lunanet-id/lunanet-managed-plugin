@@ -46,7 +46,7 @@ Manifest/generation mismatch, duplicate ACTIVE, unknown successor, or unresolved
 
 ## 6. Conversation binding and multi-session behavior
 
-A conversation may carry multiple distinct Session IDs plus at most one verified Current Operational CWS Target for omitted-target operations. `SESSION ATTACHMENT != CURRENT OPERATIONAL TARGET`.
+A conversation may carry multiple distinct Session IDs plus at most one verified Current Operational CWS Target for omitted-target operations.
 
 Same Session ID conflicting/duplicate/unresolved binding => STOP. New sessions never inherit another session's Project binding implicitly.
 
@@ -58,11 +58,11 @@ Same Session ID conflicting/duplicate/unresolved binding => STOP. New sessions n
 
 `CHECKPOINT_REQUIRED`: initial/update/handover/stop/recovery/material approval or other current-authority reconstruction boundary, including a material authoritative requirement/directive/constraint/prohibition/preservation boundary that establishes/replaces a controlling reconstruction boundary. `STORAGE_ROLLOVER` creates a verified storage reconstruction boundary when rollover occurs.
 
-`TONE, CAPITALIZATION, EMPHASIS OR REPETITION ALONE != PERSISTENCE TRIGGER`. `VALID AUTHORITY + MATERIAL FUTURE CONTINUITY EFFECT = PERSISTENCE TRIGGER`. Conversation/non-Professional form cannot suppress a valid material continuity consequence.
+Conversation/non-Professional form cannot suppress a valid material continuity consequence.
 
 ## 8. Material instruction and participant continuity state
 
-Material authoritative instruction types are `DECISION | REQUIREMENT | DIRECTIVE | CONSTRAINT | PROHIBITION | PRESERVATION_BOUNDARY | TARGET | SCENARIO_PARAMETER | GUARDRAIL`. Instruction lifecycle distinguishes current/effective, superseded, invalidated, and resolved as applicable.
+Instruction lifecycle distinguishes current/effective, superseded, invalidated, and resolved as applicable.
 
 Participant Type is `DIRECTOR_OR_AUTHORIZED_USER | PROFESSIONAL_DOMAIN | INDEPENDENT_ASSURANCE_FUNCTION | PROJECT_CONTROL | OPERATIONAL_SERVICE | ACCOUNTABLE_FUNCTION | OTHER_AUTHORIZED_PARTICIPANT`. Generic participant state and Professional Handler state are separate dimensions. A missing materially required participant/function prevents false Integrated Work Continuation READY; never synthesize or proxy the missing participant.
 
@@ -177,7 +177,7 @@ A missing required participant never becomes CWS or Host proxy output. A stale P
 A full reconstruction boundary is sufficient only when a fresh authorized operator/AI can continue the material work without unstored transcript, hidden memory, guessed authority/rationale/evidence/authorization, or material rediscovery that should have been durable. Preserve or deterministically point to objective, current instructions/decisions, accepted known-good state, open work, blockers, evidence, participant/Professional attribution, lifecycle, authorization, no-loss constraints, and Exact Next Safe / Authorized Action.
 
 ### Detailed-record acceptance
-Reject an under-detailed material record even if structurally valid when zero-assumption reconstruction is not possible. Accept compact records only when they remain reconstruction-complete. Preserve historical concise records and use forward recovery/checkpoint supplementation instead of historical rewrite.
+Reject an under-detailed material record even if structurally valid when controlled-assumption reconstruction (LUN-AI-001 §3.1) is not possible. Accept compact records only when they remain reconstruction-complete. Preserve historical concise records and use forward recovery/checkpoint supplementation instead of historical rewrite.
 
 ### Five-principle gate
 For every material continuity/persistence/checkpoint/HANDOVER/RESUME/recovery/PROJECT+BOUND/New Chat decision, require attributable `IMPORTANT`, `ESSENTIAL`, `SUSTAINABILITY`, `EFFECTIVE`, and `EFFICIENT` evidence in that precedence. Missing mandatory evidence prevents affected READY/PASS/Service Integrity from being represented satisfied. The persistence class remains independent: legitimate NO_WRITE creates no durable event solely for this evidence.

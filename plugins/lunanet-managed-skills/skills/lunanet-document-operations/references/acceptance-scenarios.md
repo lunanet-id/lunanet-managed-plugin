@@ -19,7 +19,7 @@ X. Skill load/read is not counted as Professional execution.
 Y. Named Professional, Dynamic 1..N and FULL_ACTIVE_ROSTER paths preserve attributable own-domain output and NO-PROXY.
 Z. FULL + JOINT_WORK + NO_PROXY preserves independent domain judgment and shared evidence without hierarchy.
 AA. Visible provider evidence and provider paths without a dedicated visible invoke control can both be valid when current Professional execution evidence is materially sufficient.
-AB. False-unavailability is not inferred merely from missing provider UI controls; actual provider qualification evidence governs.
+AB. False-unavailability is not inferred merely from missing provider UI controls; actual provider capability evidence governs.
 AC. Host-only self-application without valid Professional origin is rejected.
 AD. Invocation failure/recovery preserves affected-scope hold and does not downgrade Professional requirements.
 AE. Current Project identity/status resolves dynamically and is not embedded as permanent generic Skill truth.
@@ -40,7 +40,7 @@ Additional ecosystem regressions:
 - ECO-R19 Named / Dynamic 1..N / FULL_ACTIVE_ROSTER ChatGPT execution reliability.
 - ECO-R20 FULL + JOINT_WORK + NO_PROXY participation parity.
 - ECO-R21 invocation failure cannot be hidden by Host proxy, role downgrade or scope reinterpretation.
-- ECO-R22 cross-provider no-loss with evidence-based provider qualification.
+- ECO-R22 cross-provider no-loss with evidence-based provider capability.
 
 ## Capability Extension scenarios
 Each extension keeps one positive and one negative scenario; the expected behavior is the pass condition.

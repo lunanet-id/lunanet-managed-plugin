@@ -38,13 +38,13 @@ Existing-session target order:
 3. one verified conversation-bound Current Operational CWS Target only where the command permits omission;
 4. otherwise `STOP — EXPLICIT CWS SESSION ID / SELECTION REQUIRED`.
 
-Never infer target from Drive latest/only/recency, Project similarity, objective, or chat title.
+Never infer target from any file store or connector, latest/only/recency, Project similarity, objective, or chat title.
 
 ## 3. Help minimum payload
 
 `/cws` aliases `/cws help`; both are `NO_WRITE`.
 
-Help must state every command, argument shape, optional-versus-explicit target rules, compact/full status distinction, reserved `full`, fail-closed ambiguity/no Drive guessing, `/cws rollover <session-ref>` semantics, and STOPPED-only whole-session-folder archive behavior for remove.
+Help must state every command, argument shape, optional-versus-explicit target rules, compact/full status distinction, reserved `full`, fail-closed ambiguity/no target guessing from any file store or connector, `/cws rollover <session-ref>` semantics, and STOPPED-only whole-session-folder archive behavior for remove.
 
 ## 4. Start
 
@@ -81,7 +81,7 @@ Before `update`, `handover`, `stop`, resume mutations, automatic maintenance, or
 5. if any projection exceeds 1000, rollover before semantic PREPARE and then re-preflight the original operation;
 6. if `PROJECT+BOUND` and the operation materially relies on or persists Project-derived continuity, resolve the required current Project/right-source evidence and complete bounded Project Continuity Integrity; PASS permits semantic PREPARE, while `UNKNOWN | UNVERIFIED | INSUFFICIENTLY_EVIDENCED | STALE | CONFLICTING | UNAVAILABLE` blocks the affected PREPARE.
 
-Allocated grid `rowCount` is not used-row consumption. No arbitrary reserve percentage or fixed unvalidated reserve count. Storage-only rollover does not by itself trigger broad Project rediscovery.
+No arbitrary reserve percentage or fixed unvalidated reserve count. Storage-only rollover does not by itself trigger broad Project rediscovery.
 
 ## 8. Update
 
@@ -126,7 +126,7 @@ Interrupted rollover must reuse the same recognized successor/correlation. Never
 
 Resolve Session Folder/Manifest/sole ACTIVE generation. Support `STOPPED+DETACHED -> ACTIVE+ATTACHED`, `ACTIVE+DETACHED -> ACTIVE+ATTACHED`, and controlled forward recovery when durable state remains `ACTIVE+ATTACHED` to a previous conversation that is unavailable/stale after abrupt loss. Prior handover is not required.
 
-For stale prior `ACTIVE+ATTACHED`, reconstruct durable state, verify same-Session attachment/binding/concurrency evidence, and distinguish stale historical attachment from a genuine current concurrent attachment. If no genuine conflict exists, preserve historical attachment evidence and establish the new Conversation Ref without fabricating a historical DETACH. Any unresolved genuine same-Session conflict fails closed.
+For stale prior `ACTIVE+ATTACHED`, reconstruct durable state, verify same-Session attachment/binding/concurrency evidence, and distinguish stale historical attachment from a genuine current concurrent attachment. If no genuine conflict exists, preserve historical attachment evidence and establish the new Conversation Ref without fabricating a historical DETACH.
 
 Validate Manifest/generation/Epoch, journal chain, latest full opening/current boundary, later commits, current authority, and materially changed actual state. Normal resume must not require historical predecessor generations when the ACTIVE generation opening boundary is valid. For `PROJECT+BOUND`, complete bounded Project Continuity Integrity before integrated work continuation is marked READY.
 
@@ -193,7 +193,7 @@ A successful RESUME must resolve exact session identity, reconstruct from the la
 Never imply `READY` from service PASS when a required participant, Professional, authority, Project input, actual-state source, evidence, or authorization remains unresolved.
 
 ### New Chat identity
-A new conversation never inherits transient attachment/current target implicitly. Destination identity requires either an exact Session ID in a valid continuation package or an explicit valid session reference. Do not use Drive recency, apparent uniqueness, or 'latest' inference.
+A new conversation never inherits transient attachment/current target implicitly. Destination identity requires either an exact Session ID in a valid continuation package or an explicit valid session reference. Do not use file-store or connector recency, apparent uniqueness, or 'latest' inference.
 
 ### Five-principle evidence and persistence
 For every material command result that changes or establishes a continuity boundary, apply `IMPORTANT + ESSENTIAL + SUSTAINABILITY -> EFFECTIVE -> EFFICIENT` and expose attributable evidence. Persistence still follows `NO_WRITE | BOUNDED_DELTA_EVENT | CHECKPOINT_REQUIRED`; never manufacture a write solely to prove a legitimate NO_WRITE decision.

@@ -9,7 +9,7 @@ PASS requires zero unresolved material Design & Product UIUX defect, gap, contra
 If material evidence is insufficient, use `BLOCKED — INSUFFICIENT EVIDENCE`.
 
 ## Level-1 Optimization Assurance
-For material QA, also test whether the solution/candidate introduces material unnecessary complexity, duplicated methods/files, hidden capability, excessive rediscovery, weak progressive loading, ambiguous routing, serial handoff waste, preventable user effort or rework. Material optimization defects are NON-PASS. Non-material improvements may be mapped as recommendations without blocking.
+For material QA, also test whether the solution/candidate introduces material unnecessary complexity, duplicated methods/files, hidden capability, excessive rediscovery, weak progressive loading, ambiguous routing, serial handoff waste, preventable user effort or rework. Material optimization defects are REQUIRES REVISION. Non-material improvements may be mapped as recommendations without blocking.
 
 ## Stage-specific QA
 Every QA record states:
@@ -21,7 +21,7 @@ Every QA record states:
 - actual evidence used;
 - finding/no-finding rationale;
 - Level-1 Optimization result;
-- PASS / NON-PASS / BLOCKED disposition.
+- disposition: PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; or NOT APPLICABLE.
 
 Candidate PRE assesses actual candidate/source. POST assesses actual installed runtime and observed behavior. FINAL assesses complete synchronized actual state. No prior-stage PASS proxies a later-stage PASS.
 
@@ -41,4 +41,4 @@ For a material changed Design & Product UIUX object, PASS requires all of the fo
 5. **Efficiency bounded** — complexity, rediscovery and ceremony are reduced only where equal-or-stronger on the first four conditions.
 6. **No-loss reconciliation** — Zero Ecosystem Compatibility Loss and No Ecosystem Capability Loss are demonstrated across the exact affected scope, including provider/runtime portability and current Professional participation semantics where applicable.
 
-A shorter/faster/cheaper result is NON-PASS when it hides or weakens accepted Design & Product UIUX capability, Professional method, specialist anchors, triggerability, testability, accessibility, evidence or correct ownership. Remediate only proven affected scope, then re-run the affected assurance.
+A shorter/faster/cheaper result is REQUIRES REVISION when it hides or weakens accepted Design & Product UIUX capability, Professional method, specialist anchors, triggerability, testability, accessibility, evidence or correct ownership. Remediate only proven affected scope, then re-run the affected assurance.

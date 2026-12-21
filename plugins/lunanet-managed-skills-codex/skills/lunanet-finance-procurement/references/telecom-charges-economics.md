@@ -7,7 +7,6 @@ Finance methods for an access, hosting and digital-services provider. Legal deci
 - REVENUE COLLECTED BY A PARTNER != REVENUE OUTSIDE THE CHARGE BASE (follow Legal's determination).
 - ESTIMATED CHARGE != FILED OR PAID CHARGE.
 - AVERAGE COST != COST TO SERVE A SPECIFIC SITE OR SEGMENT.
-- NETWORK CAPACITY BUILT != CAPACITY MONETIZED.
 
 ## 1. Regulatory charges
 

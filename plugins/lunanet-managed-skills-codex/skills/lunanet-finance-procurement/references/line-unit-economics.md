@@ -7,7 +7,6 @@ Finance methods for measuring the economics of each LUNANET business line with t
 - REVENUE != CONTRIBUTION.
 - BOOKINGS != RECOGNIZED REVENUE.
 - ALLOCATED COST != CAUSAL COST.
-- PILOT ECONOMICS != STEADY-STATE ECONOMICS.
 
 ## 1. Common definitions
 

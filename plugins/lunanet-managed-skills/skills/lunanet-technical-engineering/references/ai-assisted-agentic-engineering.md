@@ -11,7 +11,7 @@ Use authorized AI engineering environments while preserving the same Engineering
 Parity contract:
 `SAME PROFESSIONAL SKILL → SAME ENGINEERING METHOD → SAME QUALITY BAR → SAME QA/V&V → SAME EVIDENCE REQUIREMENT → SAME ACCEPTANCE CRITERIA → DIFFERENT HOST/RUNTIME ONLY.`
 
-No executor receives Professional, governance, approval, Project, design, Legal, Finance, Commercial or CWS authority. Future equivalent executors may be dynamically qualified without changing Professional responsibility.
+No executor receives Professional, governance, approval, Project, design, Legal, Finance, Commercial or CWS authority. Future equivalent executors may be used without changing Professional responsibility.
 
 ## Activation and authorization
 AI-assisted/agentic execution is task/stage scoped. A provider name, repo URL, configuration file, prior history or generic development context does not by itself authorize mutation. Resolve current LUN-AI / CTW / AI-Assisted Engineering Operations and task authorization where materially applicable.

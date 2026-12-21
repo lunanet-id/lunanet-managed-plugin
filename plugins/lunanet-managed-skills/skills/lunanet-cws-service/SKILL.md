@@ -15,7 +15,7 @@ Implement the current `LUN-CWS-001` service contract as an `OPERATIONAL_SERVICE`
 - Governing service contract: current `LUN-CWS-001`.
 - Do not acquire Professional Skill status, Professional Responsibility Scope, Domain QA, Project authority, governance authority, business approval authority, reconciliation authority, or master-orchestrator status.
 
-Source presence, embedded-roster listing, plugin installation, and tool availability are distinct from runtime qualification and acceptance. Resolve current availability from the installed bundle roster and direct runtime evidence; never infer ACTIVE state or acceptance from source presence alone.
+Source presence, embedded-roster listing, plugin installation, and tool availability are distinct from runtime verification and acceptance. Resolve current availability from the installed bundle roster and direct runtime evidence; never infer ACTIVE state or acceptance from source presence alone.
 
 ## Resolve current authority before material work
 
@@ -54,7 +54,7 @@ For an existing-session operation:
 3. Otherwise use exactly one verified conversation-bound **Current Operational CWS Target** only for commands whose grammar permits omitted target.
 4. Otherwise return `STOP — EXPLICIT CWS SESSION ID / SELECTION REQUIRED`.
 
-Never search Drive and infer a target from latest/only active session, Project association, objective similarity, chat title, recency, or apparent uniqueness. `/cws list` is discovery only.
+Never search any file store or connector and infer a target from latest/only active session, Project association, objective similarity, chat title, recency, or apparent uniqueness. `/cws list` is discovery only.
 
 Multiple distinct Session IDs may coexist in one conversation. `DIFFERENT SESSION ID != ATTACHMENT CONFLICT`. For the same Session ID, conflicting, duplicate, unresolved, or concurrently inconsistent binding/attachment state fails closed.
 
@@ -92,7 +92,7 @@ The current command grammar is:
 - all canonical commands and argument shapes, including `/cws rollover <session-ref>`;
 - optional-target versus explicit-ref rules;
 - compact versus full status modes;
-- fail-closed ambiguity and no implicit Drive guessing;
+- fail-closed ambiguity and no implicit target guessing from any file store or connector;
 - STOPPED-only remove/archive semantics;
 - read-only/NO_WRITE behavior for help/list/status.
 
@@ -351,7 +351,7 @@ Before state-changing PASS, verify applicable controls for:
 - data minimization, archive/disposition, SEALED semantics, and no substantive source-of-truth leakage;
 - no Professional Domain, Project, governance, reconciliation, business-approval, or master-orchestrator leakage.
 
-Read `references/cws-validation-matrix.md` for candidate/release QA or uncertain behavior.
+Read `references/cws-validation-matrix.md` for candidate/release QA or uncertain behavior. LUN-CWS-001 method text: `references/cws-contract-records.md`, `references/cws-contract-continuation.md`, `references/cws-contract-acceptance.md`.
 
 ## CWS-first dependency when a transition plan requires it
 
@@ -383,13 +383,13 @@ Before material continuation, START, UPDATE, HANDOVER, RESUME, recovery, PROJECT
 3. resolve all-and-only materially applicable current downstream authority/evidence; stale continuity never overrides current authority;
 4. reconstruct the minimum-sufficient current work state from durable CWS state plus current external authority/evidence;
 5. preserve exact material instruction meaning, attribution, authorization boundary, known-good work, open work, blocker, evidence pointer, current/next participant state, and Exact Next Safe / Authorized Action;
-6. reject `READY` or `FULL` when a fresh authorized operator/AI would need unstored transcript, hidden model state, assumed memory, guessed rationale/authority/evidence, implicit Drive recency, or material rediscovery.
+6. reject `READY` or `FULL` when a fresh authorized operator/AI would need unstored transcript, hidden model state, assumed memory, guessed rationale/authority/evidence, implicit file-store or connector recency, or material rediscovery.
 
 Keep `CWS Service Resume State` distinct from `Integrated Work Continuation State`. Structural/service PASS may coexist with `DEPENDENT / NOT READY` integrated continuation when any materially required participant, Professional Domain, authority, Project continuity input, evidence, actual-state source, or authorization remains unresolved.
 
 ### Deterministic detailed-record contract
 
-Every material durable record must contain or deterministically point to enough current information for zero-assumption reconstruction. Where materially applicable preserve: current instruction/decision; objective; accepted/known-good state; open work; blocker; affected scope; lifecycle; authority/evidence pointer; actual Professional attribution; participant/accountable-function state; authorization boundary; preservation/no-loss constraint; and Exact Next Safe / Authorized Action. A syntactically valid but materially under-detailed record is insufficient. Historical concise records remain historical; repair forward only when current reconstruction requires it.
+Every material durable record must contain or deterministically point to enough current information for controlled-assumption reconstruction (LUN-AI-001 §3.1). Where materially applicable preserve: current instruction/decision; objective; accepted/known-good state; open work; blocker; affected scope; lifecycle; authority/evidence pointer; actual Professional attribution; participant/accountable-function state; authorization boundary; preservation/no-loss constraint; and Exact Next Safe / Authorized Action. A syntactically valid but materially under-detailed record is insufficient. Historical concise records remain historical; repair forward only when current reconstruction requires it.
 
 ### Mandatory five-principle application evidence
 

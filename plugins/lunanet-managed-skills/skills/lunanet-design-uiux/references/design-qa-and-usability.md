@@ -63,7 +63,7 @@ For visible increments, before dependent implementation resolve the approved or 
 ## Definition of Done
 Definition of Done is PASS only when all applicable mandatory criteria are satisfied or validly excepted; one failed applicable mandatory criterion without an approved exception makes it FAIL. Minimum prompts, applied proportionally:
 - current authority and applicability are resolved;
-- design-laws dispositions are resolved, with realization or inheritance and traceability present; an unresolved applicable law failure has an approved exception or stays NON-PASS;
+- design-laws dispositions are resolved, with realization or inheritance and traceability present; an unresolved applicable law failure has an approved exception or stays REQUIRES REVISION;
 - product, user and workflow truth is sufficient and material unknowns are not silently assumed;
 - relevant component states are complete;
 - the supported-theme strategy is resolved, every implemented theme has functional and accessibility parity, and with Light and Dark both supported both are designed and evidenced at the applicable depth;

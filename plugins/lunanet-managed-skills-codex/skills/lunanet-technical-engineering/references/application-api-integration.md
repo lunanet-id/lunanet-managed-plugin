@@ -13,12 +13,12 @@ Use this reference for application/full-stack/backend/frontend/mobile/platform/A
 ## Shared technical foundation
 Before creating reusable modules, clients, helpers, adapters, schemas, templates, or configuration abstractions:
 1. inspect the applicable canonical foundation;
-2. classify `REUSE`, `EXTEND`, `CREATE SHARED`, `LOCAL / SCOPED`, `APPROVED OVERRIDE`, or `DEPRECATE / REPLACE`;
-3. identify affected consumers and compatibility/isolation implications;
+2. classify the decision explicitly as `REUSE`, `EXTEND`, `CREATE SHARED`, `LOCAL-SCOPED`, `APPROVED OVERRIDE`, or `DEPRECATE-REPLACE`;
+3. evaluate affected consumers, blast radius, isolation, compatibility, lifecycle and anti-premature abstraction;
 4. apply the smallest safe change;
 5. run proportional affected regression.
 
-Do not create local equivalents merely because current context failed to load the existing foundation. Do not force generic shared abstraction when consumers or contract do not justify it.
+Do not create local equivalents merely because current context failed to load the existing foundation. Do not force generic shared abstraction when consumers or contract do not justify it, or merely because two implementations look similar.
 
 ## API and integration engineering
 For material API/integration work, resolve:
@@ -72,6 +72,3 @@ Cover frontend/backend/services/domain logic, distributed systems, asynchronous 
 
 ## SDK as product interface
 SDKs are developer-facing products/interfaces: preserve usability, compatibility, versioning, error semantics, documentation/examples and release discipline where material.
-
-## Shared technical foundation
-Classify reusable foundation decisions explicitly as `REUSE`, `EXTEND`, `CREATE SHARED`, `LOCAL-SCOPED`, `APPROVED OVERRIDE`, or `DEPRECATE-REPLACE`. Evaluate consumers, blast radius, isolation, lifecycle and anti-premature abstraction. Do not create a shared abstraction merely because two implementations look similar.

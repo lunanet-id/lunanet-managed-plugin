@@ -75,7 +75,7 @@ ECO-R11 Current-Stage Attribution — availability/read/load is not execution; a
 ECO-R12 Provider-Neutral Professional Core — provider implementation does not redefine Design & Product UIUX mission, scope, method or QA.
 ECO-R13 Cross-Provider Execution — materially applicable capability is preserved on every valid Professional host.
 ECO-R14 Host-Adapter Separation — provider/HRA mechanics remain outside Design & Product UIUX semantic authority.
-ECO-R15 Evidence-Based Provider Qualification — provider suitability is evidenced, not assumed from labels or UI affordances.
+ECO-R15 Evidence-Based Provider Capability — a provider capability claim is evidenced, not assumed from labels or UI affordances.
 ECO-R16 Full Capability Preservation — no valid Design & Product UIUX capability/method/specialist anchor is lost because of provider/runtime choice.
 ECO-R17 Security/Privacy/IAM Continuity — invocation/storage change does not weaken applicable secret isolation, privacy, permission, residency/locality or auditability constraints.
 ECO-R18 External-Authority Boundary — legal/regulatory/contract/licensing/certification obligations remain with current applicable authority and are not self-authored by Design & Product UIUX.

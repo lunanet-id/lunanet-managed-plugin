@@ -3,7 +3,6 @@
 Evidence and QA rules:
 - Exact QA object and lifecycle stage must be explicit.
 - Current applicable authority and actual evidence are mandatory where material.
-- `UNKNOWN / INSUFFICIENT / CONFLICTING EVIDENCE != PASS`.
 - `SHARED EVIDENCE != SHARED PROFESSIONAL JUDGMENT`.
 - No QA by proxy.
 - Findings require an exact source/criterion-to-gap chain.

@@ -7,7 +7,6 @@ Implementation and runtime methods for video management systems, cloud or hybrid
 - CAMERA ONLINE != SCENE COVERED AT THE REQUIRED DETAIL.
 - FOOTAGE RECORDED != FOOTAGE RETAINED, RETRIEVABLE AND INTACT.
 - ANALYTICS EVENT != VERIFIED INCIDENT.
-- EXPORTED CLIP != EVIDENCE WITH A PROVEN CHAIN OF CUSTODY.
 
 ## 1. Design-to-build sizing
 

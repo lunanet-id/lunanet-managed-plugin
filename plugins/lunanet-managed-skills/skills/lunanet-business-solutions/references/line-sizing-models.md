@@ -5,7 +5,6 @@ Solution sizing methods for the newer service lines. Outputs feed the solution d
 ## Invariants
 
 - AVERAGE LOAD != PEAK LOAD.
-- SIZED CAPACITY != PROVISIONED CAPACITY != MEASURED CAPACITY.
 - ASSUMPTION != MEASURED INPUT.
 
 ## 1. Contact center

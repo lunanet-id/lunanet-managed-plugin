@@ -5,7 +5,6 @@ Extends `business-analysis-presales.md` and `solution-options-productization.md`
 ## Invariants
 
 - BUSINESS CASE (non-financial) != FINANCIAL VIABILITY.
-- SERVICE SPECIFICATION (target) != ACTUAL SERVICE PARAMETER.
 - REQUESTED PRODUCT / QUANTITY != VERIFIED NEED.
 - CATALOG ENTRY != APPROVED PRICE OR COMMERCIAL OFFER.
 

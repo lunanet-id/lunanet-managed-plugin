@@ -119,7 +119,7 @@ For PROJECT+BOUND material result:
 
 For the integrity step, classify the continuity claim, use the proper current source class, verify minimum identity/currentness/coherence/traceability/evidence sufficiency, and block affected semantic PREPARE on unknown, unverified, stale, conflicting, unavailable, or materially insufficient evidence. CWS does not decide substantive Professional correctness.
 
-If Project commits but CWS is behind, preserve Project truth and persist only the missing CWS continuity consequence after fresh Project/right-source verification. A newer CWS Event is not proof of newer Project progress.
+If Project commits but CWS is behind, preserve Project truth and persist only the missing CWS continuity consequence after fresh Project/right-source verification.
 
 Rollover alone does not alter Project identity/baseline/gate/progress.
 

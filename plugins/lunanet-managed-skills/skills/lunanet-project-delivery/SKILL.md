@@ -137,7 +137,7 @@ Execute proportionally:
 Trigger: transfer of a delivered capability into steady-state operation is materially controlled.
 Owned object: transition plan, readiness gate status and handover control state.
 Inputs: readiness truth from each owning domain; receiving service owner; acceptance criteria; open items.
-Method: transition scope → readiness criteria per owner → readiness gate with evidence → handover package and open-item disposition → early-life support window → closure; see `acceptance-handover-closure.md`.
+Method: transition scope → readiness criteria per owner → readiness gate with evidence → handover package and open-item disposition → early-life support window → closure; see `references/acceptance-handover-closure.md`.
 Output: attributable transition control state and typed impacts.
 Exclusions: no readiness truth of other domains, operational acceptance on behalf of the receiving owner or steady-state operation.
 Interfaces: ENG, SOL and DOC readiness; receiving service owner through the Service Management route; LEG conditions.
@@ -147,7 +147,7 @@ Evidence and assurance: READINESS REPORTED != READINESS EVIDENCED; HANDOVER DELI
 Trigger: a multi-site installation or network rollout, permit/access dependency or partner/subcontractor work package is materially controlled.
 Owned object: site/stage work breakdown, permit and material dependencies, partner work-package control, stage-count progress and forecast.
 Inputs: accepted scope and site list; permit status; Engineering acceptance readings; partner evidence; activation and acceptance records.
-Method: site × stage breakdown → permit/material/customer dependencies → partner work packages with evidence rules → verified stage counts → throughput-based forecast and recovery; see `field-rollout.md`.
+Method: site × stage breakdown → permit/material/customer dependencies → partner work packages with evidence rules → verified stage counts → throughput-based forecast and recovery; see `references/field-rollout.md`.
 Output: attributable rollout control state, forecast, open items and typed impacts.
 Exclusions: no technical execution or readings, permit interpretation, partner award or payment, access-technology redesign.
 Interfaces: ENG execution/readings; LEG permits/contracts; FIN cost/payment; FIN vendor evaluation input; DOC acceptance records; SOL solution impact for blocked sites.
@@ -157,7 +157,7 @@ Evidence and assurance: WORK REPORTED BY A PARTNER != WORK VERIFIED; INSTALLED !
 Trigger: a tender work plan or the dates, notices and certificates of a construction-type contract are materially controlled.
 Owned object: proposal work plan and schedule, contract date register, notice/claim timers and execution control.
 Inputs: tender evaluation criteria; scope and bill of quantities; contract data confirmed by Legal; resources and lead times.
-Method: evaluated elements → work plan sections and critical-path schedule → consistency checks → contract date register and notice timers → back-to-back alignment → programme baseline, physical progress and taking-over/defects control; see `bid-workplan-calendar.md`.
+Method: evaluated elements → work plan sections and critical-path schedule → consistency checks → contract date register and notice timers → back-to-back alignment → programme baseline, physical progress and taking-over/defects control; see `references/bid-workplan-calendar.md`.
 Output: attributable work plan, calendar, control state and typed impacts.
 Exclusions: no contract interpretation, claim merit decision, price or submission authority.
 Interfaces: LEG contract reading; COM bid strategy; FIN payments/bonds; DOC registers; ENG method statements.
@@ -167,7 +167,7 @@ Evidence and assurance: PLAN IN THE PROPOSAL != APPROVED CONTRACT PROGRAMME; NOT
 Trigger: delivery depends on readiness or constraints owned by several domains.
 Owned object: cross-domain dependency, constraint and readiness register with its delivery consequence.
 Inputs: owner-declared readiness and constraints; schedule; RAID.
-Method: dependency map → owner and evidence per readiness item → constraint and critical-path consequence → escalation and recovery options → forecast; see `raid-change-and-recovery.md` and `evidence-and-status.md`.
+Method: dependency map → owner and evidence per readiness item → constraint and critical-path consequence → escalation and recovery options → forecast; see `references/raid-change-and-recovery.md` and `references/evidence-and-status.md`.
 Output: attributable dependency and constraint control state, forecast and typed impacts.
 Exclusions: no domain readiness truth, technical root cause or approval.
 Interfaces: every owning Professional; HRA Joint-Work routing.
@@ -175,29 +175,27 @@ Evidence and assurance: DEPENDENCY LISTED != DEPENDENCY OWNED; CONSTRAINT REPORT
 
 ## Progressive Loading
 
-### Progressive loading
-
 Keep this file as the compact behavioral control plane. Load one-level references only when needed:
 
-- applicability/collaboration → `ecosystem-contract.md`
-- 17 technology contexts → `technology-coverage.md`
-- mode/lifecycle → `lifecycle-contract.md`
-- interfaces/boundaries → `ownership-boundary.md`
-- delivery/work/control architecture → `project-delivery-architecture.md`
-- assurance semantics → `quality-contract.md`
-- identity/bootstrap/reconciliation/promotion → `project-recognition-bootstrap.md`
-- scope/WBS/baseline → `scope-wbs-and-baselines.md`
-- scheduling/CPM → `planning-and-critical-path.md`
-- resources/PIC/capacity → `resource-capacity.md`
-- progress/S-Curve/EVM/forecast → `progress-and-forecasting.md`
-- RAID/change/recovery → `raid-change-and-recovery.md`
-- acceptance/transition/handover/closure → `acceptance-handover-closure.md`
-- multi-site field rollout, permits/access, partner/subcontractor work packages → `field-rollout.md`
-- tender work plan, construction-type contract calendar, notices and certificates → `bid-workplan-calendar.md`
-- Project governance change impact → `governance-change-impact.md`
-- evidence/current state/status → `evidence-and-status.md`
-- own-domain QA → `project-domain-qa.md`
-- candidate/release/regression validation → `acceptance-scenarios.md`
+- applicability/collaboration → `references/ecosystem-contract.md`
+- 17 technology contexts → `references/technology-coverage.md`
+- mode/lifecycle → `references/lifecycle-contract.md`
+- interfaces/boundaries → `references/ownership-boundary.md`
+- delivery/work/control architecture → `references/project-delivery-architecture.md`
+- assurance semantics → `references/quality-contract.md`
+- identity/bootstrap/reconciliation/promotion → `references/project-recognition-bootstrap.md`
+- scope/WBS/baseline → `references/scope-wbs-and-baselines.md`
+- scheduling/CPM → `references/planning-and-critical-path.md`
+- resources/PIC/capacity → `references/resource-capacity.md`
+- progress/S-Curve/EVM/forecast → `references/progress-and-forecasting.md`
+- RAID/change/recovery → `references/raid-change-and-recovery.md`
+- acceptance/transition/handover/closure → `references/acceptance-handover-closure.md`
+- multi-site field rollout, permits/access, partner/subcontractor work packages → `references/field-rollout.md`
+- tender work plan, construction-type contract calendar, notices and certificates → `references/bid-workplan-calendar.md`
+- Project governance change impact → `references/governance-change-impact.md`
+- evidence/current state/status → `references/evidence-and-status.md`
+- own-domain QA → `references/project-domain-qa.md`
+- candidate/release/regression validation → `references/acceptance-scenarios.md`
 
 `MINIMUM CONTEXT != HIDDEN CAPABILITY.` Load only materially required references, but every required method must remain deterministically discoverable.
 

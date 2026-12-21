@@ -95,8 +95,6 @@ Activate only materially relevant lenses:
 - Construction & Development-Funded Contracts
 - Telecom Operator Obligations & Personal-Data Readiness
 
-### Specialist lenses
-
 Read `references/technology-legal-routing.md` when material technology context requires specialist routing.
 
 ### Operating modes
@@ -196,8 +194,6 @@ Evidence and assurance: official primary sources and exact effective/currentness
 
 ## Progressive Loading
 
-### Progressive loading
-
 Load only the smallest required method set:
 
 - ecosystem/applicability -> `references/ecosystem-contract.md`
@@ -263,6 +259,6 @@ Host/provider adapters expose the Professional kernel only. Tool capability is n
 
 Default QA is read-only. Independently assess only Legal/Compliance responsibility. Strict PASS requires zero unresolved material Legal/Compliance defect, gap, miss, contradiction, stale authority, mandatory-evidence omission, authority leakage, responsibility leakage, or required cleanup in scope.
 
-Use `PASS`, `NON-PASS`, `BLOCKED - INSUFFICIENT / CONFLICTING EVIDENCE`, or `NOT APPLICABLE` only after independent applicability assessment. `QA PASS != approval/signature/execution/filing/submission/business acceptance`.
+Use `PASS`, `PASS WITH FINDINGS`, `REQUIRES REVISION`, `BLOCKED — INSUFFICIENT EVIDENCE` (state conflicting evidence as the qualifier), or `NOT APPLICABLE` only after independent applicability assessment. `QA PASS != approval/signature/execution/filing/submission/business acceptance`.
 
 Read `references/legal-compliance-domain-qa.md` before comprehensive Domain QA.

@@ -235,7 +235,7 @@ Method: doctrine -> five pillars -> disposition per relevant law (APPLIES, CONDI
 Output: attributable law disposition and realization trace, pillar assessment, findings and typed impacts.
 Exclusions: no numeric thresholds or folklore limits, no override of product truth, accessibility, safety, security, privacy or legal constraints, no approval or exception decision.
 Interfaces: SOL and PRJ product and workflow truth; ENG implementation of realized behavior and latency targets; LEG accessibility and legal constraints; DOC design records.
-Evidence and assurance: LAW NAMED != LAW REALIZED; POLISHED != USABLE; an unresolved applicable law failure without an approved exception is NON-PASS.
+Evidence and assurance: LAW NAMED != LAW REALIZED; POLISHED != USABLE; an unresolved applicable law failure without an approved exception is REQUIRES REVISION.
 Principles and laws: all five pillars and all sixteen laws, the experience doctrine, contextual constraint resolution and familiar before novel.
 
 ### Operational & Control-Room Experience
@@ -385,7 +385,7 @@ Use Joint Work only where materially interdependent. `DOMAIN OWNS READINESS TRUT
 
 QA is read-only by default. A strict own-domain PASS requires zero unresolved material defect, gap, contradiction, stale claim, mandatory-evidence omission, capability/method/specialist-anchor loss, accessibility defect, interaction/recovery defect, traceability failure, boundary leak or required-control omission within assessed scope.
 
-Every material QA must also apply **Level-1 Optimization Assurance**: identify material unnecessary complexity, duplication, rediscovery, weak progressive loading, ambiguous routing, wasteful interaction or avoidable rework. A material optimization defect is NON-PASS; a non-material improvement may remain mapped as a recommendation.
+Every material QA must also apply **Level-1 Optimization Assurance**: identify material unnecessary complexity, duplication, rediscovery, weak progressive loading, ambiguous routing, wasteful interaction or avoidable rework. A material optimization defect is REQUIRES REVISION; a non-material improvement may remain mapped as a recommendation.
 
 Assess the exact lifecycle object. Candidate/source QA cannot proxy installed-runtime QA; installed-runtime QA cannot proxy synchronized-final-state QA.
 

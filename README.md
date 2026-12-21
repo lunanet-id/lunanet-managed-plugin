@@ -4,7 +4,7 @@
 
 # LUNANET Managed Skills
 
-**Version:** `1.0.0+1.0.0.l5` · **Binding:** `1.0.0` · **Tag:** `binding/1.0.0.l5` · **Website:** https://lunanet.id
+**Version:** `2.0.0+2.0.0.l5` · **Binding:** `2.0.0` · **Tag:** `binding/2.0.0.l5` · **Website:** https://lunanet.id
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
@@ -78,7 +78,7 @@ Lalu **Customizations → LUNANET Managed Skills → Accounts**: `lunanet-msp-go
 
 ### Verifikasi
 
-Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `1.0.0`. Halaman plugin menampilkan versi `1.0.0+1.0.0.l5` dan 10 skill.
+Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `2.0.0`. Halaman plugin menampilkan versi `2.0.0+2.0.0.l5` dan 10 skill.
 
 ### Pembaruan
 
@@ -161,7 +161,7 @@ Then **Customizations → LUNANET Managed Skills → Accounts**: `lunanet-msp-go
 
 ### Verification
 
-In a new session ask: *"Call `governance_get_binding`."* Expected: `state` = `VALID` and `pinnedTag` = `1.0.0`. The plugin page shows version `1.0.0+1.0.0.l5` and 10 skills.
+In a new session ask: *"Call `governance_get_binding`."* Expected: `state` = `VALID` and `pinnedTag` = `2.0.0`. The plugin page shows version `2.0.0+2.0.0.l5` and 10 skills.
 
 ### Updating
 
