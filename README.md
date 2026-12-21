@@ -4,7 +4,7 @@
 
 # LUNANET Managed Skills
 
-**Version:** `2.0.0+2.0.0.l5` · **Binding:** `2.0.0` · **Tag:** `binding/2.0.0.l5` · **Website:** https://lunanet.id
+**Version:** `2.0.0+2.0.0.l6` · **Binding:** `2.0.0` · **Tag:** `binding/2.0.0.l6` · **Website:** https://lunanet.id
 
 [Bahasa Indonesia](#bahasa-indonesia) · [English](#english)
 
@@ -78,11 +78,13 @@ Lalu **Customizations → LUNANET Managed Skills → Accounts**: `lunanet-msp-go
 
 ### Verifikasi
 
-Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `2.0.0`. Halaman plugin menampilkan versi `2.0.0+2.0.0.l5` dan 10 skill.
+Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `2.0.0`. Halaman plugin menampilkan versi `2.0.0+2.0.0.l6` dan 10 skill.
 
 ### Pembaruan
 
 Claude: sinkronkan marketplace di **Customize → Plugins**. Claude Code: `/plugin marketplace update lunanet-managed-skills`. ChatGPT/Codex: **Marketplace → Upgrade**. Antigravity: `git pull` pada clone, lalu jalankan `agy plugin install` yang sama. Setelah memperbarui, mulai sesi baru dan ulangi verifikasi.
+
+Hanya Codex versi terbaru yang didukung. Jika plugin Codex Anda masih versi `.l5` (dari folder `lunanet-managed-skills-codex`), lepas plugin itu, lalu pasang **lunanet-managed-skills** dari marketplace yang sudah diperbarui. Setiap kali selesai memperbarui plugin di Codex, setujui ulang kedua hook di `/hooks`; sebelum disetujui, hook tidak berjalan.
 
 ### Pemecahan masalah
 
@@ -161,11 +163,13 @@ Then **Customizations → LUNANET Managed Skills → Accounts**: `lunanet-msp-go
 
 ### Verification
 
-In a new session ask: *"Call `governance_get_binding`."* Expected: `state` = `VALID` and `pinnedTag` = `2.0.0`. The plugin page shows version `2.0.0+2.0.0.l5` and 10 skills.
+In a new session ask: *"Call `governance_get_binding`."* Expected: `state` = `VALID` and `pinnedTag` = `2.0.0`. The plugin page shows version `2.0.0+2.0.0.l6` and 10 skills.
 
 ### Updating
 
 Claude: sync the marketplace in **Customize → Plugins**. Claude Code: `/plugin marketplace update lunanet-managed-skills`. ChatGPT/Codex: **Marketplace → Upgrade**. Antigravity: `git pull` in the clone, then run the same `agy plugin install`. After updating, start a new session and verify again.
+
+Only the latest Codex version is supported. If your Codex plugin is still an `.l5` version (from the `lunanet-managed-skills-codex` folder), remove that plugin, then install **lunanet-managed-skills** from the updated marketplace. After every plugin update in Codex, approve both hooks again in `/hooks`; the hooks do not run until you approve them.
 
 ### Troubleshooting
 
