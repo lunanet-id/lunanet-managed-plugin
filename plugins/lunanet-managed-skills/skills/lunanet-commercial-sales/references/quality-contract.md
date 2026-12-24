@@ -14,6 +14,8 @@ For material Review/QA record:
 
 No reasonless PASS. `INSUFFICIENT | UNKNOWN | STALE | CONFLICTING MATERIAL EVIDENCE != PASS`.
 
+Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001.
+
 Test ECO-R1..R10: semantic routing, multimodal applicability, shared context/no rediscovery, dynamic Joint Work, progressive-loading discoverability, one-Skill lifecycle isolation, finding containment, lifecycle timing, attributable impacts and capability/method/authority conservation.
 
 ## Level-1 / no-loss assurance

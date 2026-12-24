@@ -17,6 +17,9 @@ Trace material requirements/accepted needs through:
 ## WBS quality
 A WBS is deliverable/outcome-oriented control structure, not just chronology. Avoid both under-decomposition (uncontrollable bundles) and over-decomposition (administrative noise).
 
+## Self-contained work package
+A material work package can be carried out by another person or session without reading the history. It states: context; inputs; expected result; how to check it; condition for done; and how to step back when it fails. Point to an accepted source instead of copying it. Test it by reading only the package: a question that remains is a missing field.
+
 ## Baseline discipline
 `Approved Baseline → Actual Progress/Cost → Variance → Current Forecast → Approved Change if any → Revised Baseline only when authorized`
 

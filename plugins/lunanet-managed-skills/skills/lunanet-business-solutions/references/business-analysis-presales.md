@@ -27,3 +27,5 @@ Own the technical portion:
 8. provide technically defensible proposal substance.
 
 Do not set binding price, discount, SLA, contract terms or customer commitment.
+
+Technical feasibility at the current stage: `references/l2-ics-feasibility.json` (carried-over Level-2 text, not approved as a skill method).

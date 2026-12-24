@@ -64,6 +64,8 @@ Typography stays readable, information-efficient, scalable and consistent with t
 ## Spacing, radius, border and elevation
 Use the spacing, radius, border and elevation system of the product foundation; a 4 px-derived spacing scale may be used as a starting baseline where suitable. Exact radius, border and elevation values belong to the foundation unless a universal accessibility or behavior requirement applies. Elevation and shadow express hierarchy or interaction meaning, never decoration.
 
+Align an asymmetric icon optically, not only by its bounding box, and check it at the size used. For a box inside a box, choose inner and outer corner values from the applicable Design System so that the curves run parallel across the gap.
+
 ## Density and sustained use
 Density is proportional to the task, information need, input modality and expected duration of use; Comfortable and Compact modes may be offered when useful. Sustained-use exposure should be classified proportionally as HIGH, MODERATE or TRANSACTIONAL/SHORT; for sustained interfaces, review visual, cognitive, interaction, information and motion fatigue. Comfortable is not sparse: use productive density. Calm enough to sustain, alive enough to guide.
 

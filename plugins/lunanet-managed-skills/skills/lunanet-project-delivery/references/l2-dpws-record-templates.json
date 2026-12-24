@@ -1,0 +1,72 @@
+{
+ "id": "l2-dpws-record-templates",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DPWS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 553,
+   "doc": "LUN-DPWS-001",
+   "lines": "663-666",
+   "heading": "APPENDIX A — LIFECYCLE PROFILE MINIMUM FIELDS",
+   "text": "# APPENDIX A — LIFECYCLE PROFILE MINIMUM FIELDS\n\nWork Object; lifecycle stage(s); current product state; applicable development mode; active processes; process owners; current requirements/baseline; architecture/design states; Engineering actual state; Project state; security/privacy/data state; operational state; QA Control Assurance state; applicable quality/acceptance criteria; evidence/currentness; findings/remediation state; verification state; acceptance states; blockers; exact next action; return/re-entry/revalidation triggers.\n"
+  },
+  {
+   "row": 554,
+   "doc": "LUN-DPWS-001",
+   "lines": "667-670",
+   "heading": "APPENDIX B — PROCESS APPLICABILITY MATRIX MINIMUM FIELDS",
+   "text": "# APPENDIX B — PROCESS APPLICABILITY MATRIX MINIMUM FIELDS\n\nProcess; family; lifecycle stage(s); applicability; owner/authority; trigger; predecessor; required input; output; consumer; quality/acceptance criterion; QA Control Assurance point/state; evidence/currentness; verification/validation; Review/own-domain QA; finding/remediation state; approval; action authorization; acceptance; blocking class; repeat/re-entry/revalidation trigger.\n"
+  },
+  {
+   "row": 555,
+   "doc": "LUN-DPWS-001",
+   "lines": "671-674",
+   "heading": "APPENDIX C — WORKFLOW TRANSITION CONTRACT",
+   "text": "# APPENDIX C — WORKFLOW TRANSITION CONTRACT\n\nTransition ID; Work Object; lifecycle context; current state; target state; predecessor; owner; quality/acceptance obligation; QA Control Assurance state; evidence/currentness; readiness; parallel work; block/stop; finding/remediation state; decision; authorization; verification/validation; acceptance; exit criteria; next action; impact-return/reopen path.\n"
+  },
+  {
+   "row": 556,
+   "doc": "LUN-DPWS-001",
+   "lines": "675-678",
+   "heading": "APPENDIX D — STATE SEPARATION MATRIX",
+   "text": "# APPENDIX D — STATE SEPARATION MATRIX\n\nProduct Lifecycle State; Project State; Requirement/Baseline State; Architecture State; UI/UX State; Engineering Source/Build/Artifact/Deployment/Runtime State; Security/Privacy/Legal State; Finance/Procurement/Commercial Commitment State; Workflow Readiness; Approval; Action Authorization; Verification; Acceptance; Operational State; Retirement State.\n"
+  },
+  {
+   "row": 557,
+   "doc": "LUN-DPWS-001",
+   "lines": "679-682",
+   "heading": "APPENDIX E — DEVELOPMENT MODE TAILORING CHECK",
+   "text": "# APPENDIX E — DEVELOPMENT MODE TAILORING CHECK\n\nGreenfield; PoC/Discovery; Feature Evolution; Maintenance; Migration/Re-platform; Incident/Recovery; Retirement. For each: inherited evidence, lifecycle entry point, mandatory processes, optional processes, prohibited inference, acceptance/exit criteria, reopen path.\n"
+  },
+  {
+   "row": 558,
+   "doc": "LUN-DPWS-001",
+   "lines": "683-697",
+   "heading": "APPENDIX F — LEVEL-0 / EFFECTIVE-EFFICIENT / IMPORTANT-ESSENTIAL-SUSTAINABILITY CHECK",
+   "text": "# APPENDIX F — LEVEL-0 / EFFECTIVE-EFFICIENT / IMPORTANT-ESSENTIAL-SUSTAINABILITY CHECK\n\nApplicable LEVEL-0 requirement resolved through current authority where material.  \nMaterial objective and required outcome explicitly resolved.  \nEffective result is correct, professional, usable, supportable, decision-usable and verifiable.  \nWork depth is minimum sufficient, not minimum possible.  \nStill-valid context, authority, evidence, decisions and accepted work are reused.  \nDuplicate discovery, analysis, artifacts, handoffs, Review/QA, testing and execution are avoided unless materially required.  \nOnly affected scope plus proven dependencies are reopened or revalidated.  \nIMPORTANT requirements/capabilities/controls/value are preserved.  \nESSENTIAL authority, LEVEL-0, evidence, authorization, approval/SoD, security/safety, Review/QA, acceptance, recovery and fail-safe controls are preserved.  \nSUSTAINABILITY of maintainability, supportability, recoverability, reusability, evolvability, continuity and materially required scalability is preserved.  \nLocal optimization does not create end-to-end regression, downstream friction, rework, lifecycle-cost increase or control loss.  \nMandatory work is not classified as waste merely because it requires effort, evidence, assurance or approval.\n"
+  },
+  {
+   "row": 559,
+   "doc": "LUN-DPWS-001",
+   "lines": "698-703",
+   "heading": "APPENDIX G — PROJECT / PRODUCT DPWS PROFILE MINIMUM FIELDS",
+   "text": "# APPENDIX G — PROJECT / PRODUCT DPWS PROFILE MINIMUM FIELDS\n\nConsumer Type; Project/Product/Platform Identity; Work Object(s); Governing Project/Product Authority; DPWS Applicability Disposition; Applicability Basis; Lifecycle Position(s); Development Mode(s); Applicable Process Instances; Owning Professional/Authority per Process; Required Predecessors; Required Inputs; Owned Outputs; Cross-Domain Dependencies; Parallel-Allowed Work; Blocking Class; QA Control Assurance plan/state; quality/acceptance criteria; Current Evidence/currentness; finding/remediation state; Approval State; Execution-Authorization State; Verification State; Acceptance Classes/States; Operational/Support State; Return/Reopen Triggers; Exact Next Safe/Allowed/Authorized Action; unresolved UNKNOWN/BLOCKED items; currentness/revalidation trigger.  \nFor a DPWS Profile governing a Work Object with materially applicable Product UI/UX scope, the controlled profile or equivalent mapping MUST additionally resolve: Product UI/UX applicability disposition; current Global Product UI/UX Governance pointer; Product/Platform UI/UX Profile/equivalent pointer and currentness; Product/Platform UI/UX Foundation/equivalent pointer and currentness; Experience Architecture readiness; applicable structural/visual design readiness; Visual Pre-Approval / Design Record / editable-design approval / Design Freeze state where applicable; Product UI/UX QA / Design-vs-Actual and applicable acceptance dependency; Product UI/UX revalidation trigger; unresolved UI/UX blocker; and exact owning Product UI/UX authority/pointer for the next required action. These are consumed readiness/routing fields and MUST NOT duplicate Product UI/UX substantive content.  \nA profile MUST reference current DPWS rather than copy or fork its normative rules.\n"
+  },
+  {
+   "row": 560,
+   "doc": "LUN-DPWS-001",
+   "lines": "704-710",
+   "heading": "APPENDIX H — GLOBAL-AI / MACHINE WORKFLOW DECISION CONTRACT",
+   "text": "# APPENDIX H — GLOBAL-AI / MACHINE WORKFLOW DECISION CONTRACT\n\nRequired Inputs: exact Work Object and scope; current authority pointers; current lifecycle position; applicable Project/Product authority; accepted requirements/baselines; Professional/domain states; architecture/design/Engineering actual-state pointers; evidence pointers/currentness; approval; execution authorization; verification; acceptance; blockers; known exceptions.  \nRequired Resolution: DPWS applicability; applicable process instances; owning authorities/Professionals; required predecessors; satisfied/unsatisfied/unknown dependencies; safe parallel work; blocking classification; required evidence; required decision/approval; required action authorization; allowed next transition/action; impact-return/reopen destination; current uncertainty.  \nRequired Output State: ALLOWED / CONDITIONALLY ALLOWED / BLOCKED-AFFECTED-SCOPE / BLOCKED-GLOBAL / REQUIRES AUTHORITY DECISION / REQUIRES EVIDENCE / NOT APPLICABLE WITH BASIS, together with exact basis and next resolver/action.  \nGLOBAL-AI / MODEL / AGENT / EXECUTOR MUST NOT manufacture missing facts, approvals, PASS, lifecycle state, Professional judgment, acceptance or authorization. Unknown mandatory input remains UNKNOWN / BLOCKED for the materially dependent scope.\n"
+  },
+  {
+   "row": 562,
+   "doc": "LUN-DPWS-001",
+   "lines": "718-723",
+   "heading": "APPENDIX J — QA CONTROL ASSURANCE RECORD MINIMUM FIELDS",
+   "text": "# APPENDIX J — QA CONTROL ASSURANCE RECORD MINIMUM FIELDS\n\nQA Assurance Record ID; Work Object / exact scope; lifecycle/process/workflow context; exact revision/state assessed; controlling authority and requirement/control IDs; quality obligation / acceptance criterion; applicable Professional / accountable authority; control / test / Review / QA point; evidence pointer and currentness; expected result; actual result; finding / severity / blocking state; remediation / corrective action; post-change readback; re-review / re-QA evidence; IES preservation disposition; Level-1 Optimization Assurance disposition where applicable; approval/authorization/acceptance state; residual concern; exact next action; revalidation trigger.  \nA QA Control Assurance record is evidence/control state only. It MUST NOT create Professional judgment by proxy, approval, execution authorization or acceptance."
+  }
+ ]
+}

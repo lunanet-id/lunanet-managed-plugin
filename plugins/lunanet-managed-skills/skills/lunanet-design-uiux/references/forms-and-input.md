@@ -18,6 +18,8 @@ Choose a control by meaning, not visual preference: radio buttons for mutually e
 - Every validation message says where the problem is, what is wrong and how to fix it.
 - Place the message near the affected field where useful; never rely on color alone.
 - User input should be preserved after a validation failure. Long forms may add an error summary with focus routing when it materially improves recovery.
+- Remove an error message as soon as the input becomes valid; do not wait for the next submit.
+- Accept reasonable variations in format, such as spaces or hyphens in a phone or account number, and let the system normalize them. Reject only what cannot be interpreted safely, and show the stored value when normalization could change its meaning.
 
 ## Multi-step and high-impact workflows
 Material high-impact workflows should provide, when appropriate, a truthful sequence such as Configure -> Review Change -> Confirm -> Execute -> Result/Recovery. The review step should show the meaningful delta (before and after) rather than merely repeat the form. Both are strong defaults: a deviation needs an accountable rationale.

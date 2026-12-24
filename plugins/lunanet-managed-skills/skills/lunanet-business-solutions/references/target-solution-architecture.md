@@ -50,6 +50,8 @@ Every materially applicable family must have an explicit named section/decision 
 Inputs: verified need/requirements, current baseline/constraints, evidence, external Professional inputs, material NFRs and acceptance intent.  
 Outputs: family-level target decisions, component/service classes, integrations, capacity/resilience intent, security/operational dependencies, technical cost/value drivers, assumptions/risks and acceptance basis.
 
+Architecture method detail for digital/platform work: `references/l2-dpas-architecture-method.json`; record fields: `references/l2-dpas-record-templates.json` (carried-over Level-2 text, not approved as a skill method).
+
 ## 6. Integrated coherence
 Validate cross-family dependencies, capacity alignment, failure domains, security boundaries, lifecycle/supportability, observability, operational burden and total technical cost/value. Reject locally optimal choices that degrade the whole solution.
 

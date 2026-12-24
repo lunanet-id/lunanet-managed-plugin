@@ -52,3 +52,6 @@ Classify worktree changes as `CURRENT TASK`, `PRE-EXISTING`, `UNRELATED`, `AMBIG
 Before a material mutation, confirm the exact target, accepted known-good/recovery point, smallest safe affected scope, authorization, verification method and stop condition. Prefer fewer moving parts and reuse only after Important, Essential and Sustainability constraints are preserved. A simpler command/path is not acceptable if it weakens safety, auditability, recovery, correctness or evidence.
 
 After execution, verify intended-versus-actual state and affected regression before another write. Do not continue merely because additional authorized capability exists; stop when the authorized objective and acceptance basis are satisfied.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-cds-execution-safety.json` when lifecycle flow, gate authorization, compound gates or source-control checkpoints are material.

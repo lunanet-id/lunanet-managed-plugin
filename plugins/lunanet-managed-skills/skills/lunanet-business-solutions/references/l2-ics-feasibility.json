@@ -1,0 +1,16 @@
+{
+ "id": "l2-ics-feasibility",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-ICS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 700,
+   "doc": "LUN-ICS-001",
+   "lines": "438-443",
+   "heading": "10.4 Technical Feasibility",
+   "text": "## 10.4 Technical Feasibility\n\nThis dimension determines whether a credible target technical/capability path exists for the current stage. Solution Engineering owns target Solution/HLD truth when material. Engineering contributes actual-state/runtime/implementation constraints when materially applicable. Technical feasibility at IDEA stage does not require LLD, implementation or Production validation.\n\nTECHNICAL FEASIBILITY \\!= HLD APPROVAL \\!= LLD \\!= IMPLEMENTATION.\n"
+  }
+ ]
+}

@@ -28,3 +28,6 @@ An implementation discovery may return an architecture-impact fact to Solution o
 
 ## Architecture evidence
 State intended architecture, actual implementation, variance, material failure/degraded modes, dependencies, recovery behavior and evidence. Do not call diagrams or plans actual-state proof unless verified against the environment.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-cds-architecture-foundation.json` when a shared technical foundation decision (reuse, extend, create, consumer impact) is material.

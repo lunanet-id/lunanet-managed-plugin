@@ -41,3 +41,25 @@ Build a task-relevant evaluation set from authorized real cases or clearly label
 ## Tool-action boundary and recovery checks
 
 For authorized agent/tool engineering, test untrusted-content injection, privilege scope, token audience, provider/consumer boundaries and action authorization on approved targets. Check allowed and denied paths, duplicate requests, partial completion, interruption and retry behavior. Verify whether forbidden side effects occurred and inspect actual target state before recovery or retry. Distinguish a safe refusal, an execution error and a completed action. Preserve unrelated known-good state and return experience/confirmation semantics to Design & Product UIUX and legal constraints to Legal.
+
+## Checkpoint before each agent action
+
+- Map each action an agent can take: where its input data comes from, what checks it, and what effect it has.
+- Code checks the permission immediately before the action. An instruction in the prompt is not a permission check.
+- Mask secrets before they enter a log. Mark output that was cut, so nobody reads it as complete.
+
+## Diagnosing a wrong agent answer
+
+Before changing the prompt or the model, check one layer at a time and record what each one held: instructions, conversation history, memory, tool selection, tool result, and the final display. Change only the layer that the evidence shows to be wrong, then repeat the same case.
+
+## Approval of outbound agent messages
+
+This is a design method for approval flows. It gives no permission to send; sending needs authorization for its action class.
+
+- Bind the approval to the exact text through its hash. When the text changes, the approval lapses.
+- One approval covers one delivery. A retry after an uncertain delivery first checks whether the message arrived.
+- Keep internal reasoning, raw errors and test status out of a channel that outside parties read.
+- Treat an audience that is not identified as an outside party.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-ctw-ai-technical-assistance.json` when choosing the form of AI technical assistance or a domain troubleshooting flow.

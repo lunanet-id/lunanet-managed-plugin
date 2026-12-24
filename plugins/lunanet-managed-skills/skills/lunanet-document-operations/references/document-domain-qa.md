@@ -6,6 +6,9 @@ Inspect as applicable: artifact identity/role/class; canonical parent/location; 
 
 Substantive uncertainty -> `SUBSTANTIVE CONTENT ISSUE / SPECIALIST REVIEW REQUIRED` or typed cross-Professional impact. Do not manufacture specialist PASS.
 
-Finding format: Finding ID -> Control Area -> Severity -> Blocking -> Basis/Evidence -> Finding -> Impact -> Recommendation -> Responsible Owner/Handoff -> Status.
+Finding format: Finding ID -> Control Area -> Severity -> Blocking -> Basis/Evidence -> Finding -> Impact -> Recommendation -> Responsible Owner/Handoff -> Status. Minor/local findings MAY use a compact traceable form sufficient to identify issue, affected scope, correction/disposition and status when more fields add no control value.
 
-Domain dispositions (LUN-SKG-001 §13): PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; NOT APPLICABLE. Map legacy labels before reporting: NON-PASS -> REQUIRES REVISION (BLOCKED — INSUFFICIENT EVIDENCE when no conclusion is possible); BLOCKED punctuation/suffix variants -> BLOCKED — INSUFFICIENT EVIDENCE. A remediable defect or gap in assessed scope is REQUIRES REVISION, not PASS WITH FINDINGS.
+Domain dispositions (LUN-SKG-001 §13): PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; NOT APPLICABLE. Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001. BLOCKED punctuation/suffix variants -> BLOCKED — INSUFFICIENT EVIDENCE. A remediable defect or gap in assessed scope is REQUIRES REVISION, not PASS WITH FINDINGS.
+
+## Document against actual state
+When a document differs from the actual state, record the difference with evidence of both sides, and return it to the owner of the fact. Do not choose one side silently. A link that opens does not prove that its content is correct: compare the content with the actual state for each material statement.

@@ -225,3 +225,15 @@ Platform-managed enrichment that does not materially alter user-controlled Skill
 # STRICT FINAL PASS proves the complete synchronized actual-state object within its assurance scope. It does not retroactively authorize an unapproved candidate, unauthorized build/install, missing activation approval, or earlier lifecycle divergence.
 
 Part of this section stays in LUN-SKG-001 §28.1.
+
+# LUN-AI-001 method text: subagent records and reporting
+
+This section holds method text of LUN-AI-001, moved verbatim by Director decision. LUN-AI-001 points to it; it keeps the same normative force, section number and approval rule as that authority.
+
+### 8.5.11 Records and Reporting
+
+Each Professional output of a work step is one file whose header states the Professional, the governance binding (release tag and commit) and the sha256 of the inputs. The files are listed in a SHA256SUMS file and kept in Project records or, where none apply, with the work record.
+
+Each report begins with the status line `Subagents: <number> · Tokens: <count> ACTUAL`. Where the host does not expose actual token use, it is `Subagents: <number> · Tokens: ACTUAL UNVERIFIED`, followed by ` · <count> ESTIMATE` where possible. The next line is the exceptions list, or `Exceptions: none`. It lists, with the controlling clause and whether a Director decision is needed: other subagent use, more than three subagents, high effort, tool gaps, reduced independence, reruns and HOLDs, and a statement disabling subagents.
+
+A required receipt (§12.4) also records: number of subagents ("subagents: 0" where none); host and surface; effort; the governance binding where §8.5.7 applies; per subagent, the token estimate and the tokens used, by component (input, cache write, cache read, output) where exposed, as usage evidence only; and the exceptions with the outcome of reruns. A controlled working session (LUN-CWS-001) holds only a pointer to the receipt and checkpoint files.

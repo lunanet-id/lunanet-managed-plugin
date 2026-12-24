@@ -41,6 +41,8 @@ For tables/charts/telemetry/dashboards resolve:
 
 Do not invent metric semantics. Route definition gaps to the data/product owner.
 
+Numbers that change in place or stand in a column, such as prices, timers and table values, use digits of equal width, so that they align and do not shift.
+
 ## Search layers
 Distinguish global search across modules and entities, local search within the current view or dataset, lookup or autocomplete for selecting an entity, and optional command or search layers for power users. A command layer is never the only route to essential capability.
 

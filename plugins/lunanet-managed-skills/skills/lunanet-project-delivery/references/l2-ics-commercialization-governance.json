@@ -1,0 +1,44 @@
+{
+ "id": "l2-ics-commercialization-governance",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-ICS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 680,
+   "doc": "LUN-ICS-001",
+   "lines": "316-339",
+   "heading": "7.1 Minimum Material Lifecycle",
+   "text": "## 7.1 Minimum Material Lifecycle\n\nThe material lifecycle is progressive and dependency-driven:\n\nUSER / BUSINESS OBJECTIVE OR OPPORTUNITY SIGNAL  \n→ RESOLVE CURRENT LUNANET \\+ INDONESIA CONTEXT / AUTHORITY  \n→ ACTIVATE COMMERCIAL & GROWTH \\+ SOLUTION ENGINEERING \\+ LEGAL & COMPLIANCE AS MANDATORY SUBSTANTIVE PROFESSIONAL PARTICIPANTS  \n→ RESOLVE 0..N ADDITIONAL CURRENT PROFESSIONAL DOMAINS BY MATERIAL APPLICABILITY \\+ INPUT READINESS  \n→ ESTABLISH / REUSE SHARED VERIFIED CONTEXT LOCK  \n→ CORE PROFESSIONAL JOINT WORK: MARKET / CUSTOMER / SEGMENT / ALTERNATIVES ↔ NEED / GAP / REQUIREMENTS / SOLUTION-CAPABILITY SHAPING ↔ LEGAL / COMPLIANCE APPLICABILITY / PERMISSIBILITY / CONDITIONS  \n→ DYNAMIC PROFESSIONAL SUBSTANTIVE WORK WHEN MATERIALLY APPLICABLE  \n→ EACH REQUIRED PROFESSIONAL PRODUCES ATTRIBUTABLE PROFESSIONAL OUTPUT / IMPACT RETURN  \n→ PROGRESSIVE DECISION-DIMENSION ANALYSIS USING ACTUAL DEPENDENCY GRAPH  \n→ COMPETITIVE / DIFFERENTIATION RE-CHECK  \n→ CROSS-DOMAIN IMPACT / DEPENDENCY IDENTIFICATION  \n→ AFFECTED PROFESSIONAL DOMAINS PRODUCE ANY REQUIRED ATTRIBUTABLE RECONCILIATION RETURNS  \n→ INTEGRATED PROFESSIONAL SYNTHESIS RECORD — MECHANICAL INTEGRATION ONLY / NO NEW PROFESSIONAL JUDGMENT  \n→ CURRENT-STAGE FEASIBILITY RECORD FROM ATTRIBUTABLE PROFESSIONAL OUTPUTS \\+ REQUIRED ATTRIBUTABLE RECONCILIATION RETURNS  \n→ EVIDENCE-BASED SWOT FROM ATTRIBUTABLE PROFESSIONAL FACTORS  \n→ ATTRIBUTABLE PROFESSIONAL STRATEGIC RECONCILIATION \\+ IDEA TRANSFORMATION RECORD  \n→ REQUIRED OWN-DOMAIN REVIEW / QA FOR ACTUAL PARTICIPANTS / RELIED-UPON PROFESSIONAL OUTPUTS  \n→ INTEGRATED LUN-ICS RECOMMENDATION CONFORMANCE QA  \n→ RECOMMENDED IDEA / PRE-CONCEPT OR CONTROLLED NON-RECOMMENDATION.\n"
+  },
+  {
+   "row": 703,
+   "doc": "LUN-ICS-001",
+   "lines": "457-466",
+   "heading": "10.7 Operability & Delivery Sustainability",
+   "text": "## 10.7 Operability & Delivery Sustainability\n\nThis dimension determines whether a credible, sustainable path exists for LUNANET and the relevant delivery ecosystem to deliver, onboard, operate, support, maintain and sustain the commercialization object at the maturity being asserted.\n\nAt IDEA / PRE-CONCEPT stage, Operability & Delivery Sustainability requires a credible path and material constraint identification, not actual implementation, deployed operations or Service Management proof. Assessment MAY use applicable Solution, Engineering, Project, Finance, Commercial, Product UI/UX, Legal, vendor/partner and Service Management evidence according to responsibility and input readiness.\n\nOPERABILITY DIMENSION \\!= PROFESSIONAL DOMAIN.  \nCREDIBLE OPERABILITY PATH \\!= IMPLEMENTED OPERATION.  \nTECHNICALLY POSSIBLE \\!= OPERATIONALLY SUSTAINABLE.\n"
+  },
+  {
+   "row": 718,
+   "doc": "LUN-ICS-001",
+   "lines": "524-530",
+   "heading": "13.2 Minimum Verification Chain",
+   "text": "## 13.2 Minimum Verification Chain\n\nMaterial controls SHOULD be reconstructable through:  \nCONTROL / QUESTION → APPLICABILITY → PROFESSIONAL RESPONSIBILITY → INPUT-READINESS → VALID EVIDENCE / SOURCE → FINDING → VERIFICATION STATE → MATERIALITY / DECISION IMPACT → REQUIRED ACTION / CONDITION / RE-ENTRY TRIGGER.\n\nThe record MAY be implemented in one or more existing controlled artifacts; LUN-ICS does not require a duplicate file where an equal-or-stronger current control already provides the function.\n"
+  },
+  {
+   "row": 741,
+   "doc": "LUN-ICS-001",
+   "lines": "642-645",
+   "heading": "17.5 Recommendation Presentation",
+   "text": "## 17.5 Recommendation Presentation\n\nWhen presenting a positive IDEA / PRE-CONCEPT, AI SHOULD expose proportionally: Need/Opportunity; exact target segment; current alternative/competition basis; candidate form and value; stage-proportionate decision-dimension results; required Professional positions; material conditions/unknowns; material SWOT; transformation applied; why the idea is relevant to LUNANET; maturity boundary; and exact recommendation state.\n"
+  },
+  {
+   "row": 764,
+   "doc": "LUN-ICS-001",
+   "lines": "742-747",
+   "heading": "20.10 Remediation, Re-Review and Re-QA",
+   "text": "## 20.10 Remediation, Re-Review and Re-QA\n\nFIND → AUTHORIZED AFFECTED-SCOPE REMEDIATION → FRESH SOURCE / ACTUAL-STATE READBACK → OWNING PROFESSIONAL RE-REVIEW → OWN-DOMAIN RE-QA → PROVEN DEPENDENT-DOMAIN RECHECK WHERE REQUIRED → CROSS-DOMAIN RECONCILIATION → INTEGRATED QA REFRESH.\n\nUnaffected accepted known-good scope SHOULD be preserved and MUST NOT be reopened without evidence of dependency or broader invalidation.\n"
+  }
+ ]
+}

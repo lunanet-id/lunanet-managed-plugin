@@ -11,6 +11,8 @@ Evidence and QA rules:
 - QA PASS never creates approval, signature, filing, execution, installation, activation, or Project acceptance.
 - Preserve NO ECOSYSTEM CAPABILITY LOSS, ZERO PROFESSIONAL METHOD LOSS, ZERO SPECIALIST-ANCHOR LOSS, and ZERO ECOSYSTEM COMPATIBILITY LOSS.
 
+Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001.
+
 ## Level-1 Optimization and No-Loss Assurance
 
 For strict candidate/source assurance, test the exact current-stage object against current authority and accepted known-good baseline. Require:

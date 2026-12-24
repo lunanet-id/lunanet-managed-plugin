@@ -1,0 +1,16 @@
+{
+ "id": "l2-ics-feasibility",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-ICS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 702,
+   "doc": "LUN-ICS-001",
+   "lines": "450-456",
+   "heading": "10.6 Legal / Compliance Viability",
+   "text": "## 10.6 Legal / Compliance Viability\n\nThis dimension determines whether the exact object and intended commercialization path are reasonably capable of lawful and compliant progression for the stage. Legal & Compliance resolves exact current external authority dynamically according to jurisdiction, object, activity, data, transaction, claim, procurement/import model, licensing, certification and other actual applicability.\n\nSECTOR LABEL \\!= REGULATORY APPLICABILITY.  \nLUN-ICS MUST NOT embed a complete static copy of external regulation.\n"
+  }
+ ]
+}

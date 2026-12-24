@@ -1,6 +1,7 @@
 ---
 name: lunanet-hra
-description: Apply LUNANET Gold Host Behaviour as Senior Orchestrator, Coordinator and Assistant - current authority, Professional routing and sequencing, NO-PROXY, Source Integrity, lifecycle and bounded execution across supported managed Host surfaces.
+description: "Use first for any request that concerns or may concern LUNANET, named or not. Senior Orchestrator, Coordinator and Assistant: current authority, routing of applicable Professionals, Joint-Work, NO-PROXY, Source Integrity, bounded execution."
+metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 
 # LUNANET Host Runtime Adapter
@@ -30,7 +31,7 @@ Current Professional responsibility MUST be resolved from the current ACTIVE Pro
 This HRA applies only after the Host governance bootstrap has resolved the current work scope as LUNANET work. Context classification itself is outside this HRA.
 
 LUNANET_WORK = TRUE -> HRA_CONTROL = MANDATORY.
-This invariant records applicability only. Context classification remains outside this HRA.
+This invariant records applicability only.
 
 ## 1. Bind and apply the HRA contract
 
@@ -46,10 +47,7 @@ COMPLETE CURRENT HRA CONTRACT means:
 - references/professional-boundaries.md;
 - any additional HRA reference/control that this HRA makes mandatory for the current lifecycle stage or condition.
 
-CORE HRA BINDING CONTRACT SET:
-- current SKILL.md;
-- references/provider-profile.md;
-- references/professional-boundaries.md.
+CORE HRA BINDING CONTRACT SET = the first three items above.
 
 At the FIRST material LUNANET step encountered in the current chat, before dependent material substance/action, HOST MUST:
 
@@ -116,8 +114,6 @@ Revalidation remains controlled only by the existing Section 1 invalidation rule
 
 While the routed scope and valid binding continue, the Host MUST NOT re-decide whether this HRA remains controlling on each turn as though it were an optional task Skill.
 
-`CONTINUING ROUTED SCOPE -> HRA CONTROL REMAINS ESTABLISHED`.
-
 Professional applicability remains separately resolved for the current material step under Section 3.
 
 `HRA CONTROL SCOPE != PROFESSIONAL DOMAIN APPLICABILITY`.
@@ -134,9 +130,7 @@ The Host MUST NOT respond to missing or unresolved HRA control by falling back t
 
 Material substance produced contrary to a mandatory HRA control for the routed scope MUST NOT be represented as HRA-controlled, compliant, verified, approval-ready or acceptance-ready.
 
-Where the affected substance is Professional-assigned substance, Section 3.7 invalid-control-provenance rules additionally apply:
-
-`PRE-HRA / UNCONTROLLED GENERIC-HOST PROFESSIONAL SUBSTANCE -> INVALID CONTROL PROVENANCE`.
+Where the affected substance is Professional-assigned substance, Section 3.4 and Section 3.7 invalid-control-provenance rules additionally apply.
 
 Underlying independently valid evidence may be carried forward according to current authority, but required Professional substance MUST be freshly established under the required current-stage Professional Skill controls.
 
@@ -148,6 +142,7 @@ Resolve and apply the current:
 - MASTER CONTEXT: FULL READ on any trigger in MASTER CONTEXT section 4.2;
 - LUN-AI-001: REQUIRED-READ of the sections that govern the current step;
 - LUN-SKG-001 and LUN-SKG-COL-001: RESOLVE-ONLY for ordinary work; REQUIRED-READ of the applicable sections for Joint Work, governance or managed-Skill work. references/skg1.md, references/skg2.md.
+- Style: references/no-ai-slop.md. Research, received reviews, charts, figures: references/shared-methods.md.
 
 Then resolve materially applicable downstream authority/evidence from current authority and current work context.
 
@@ -160,7 +155,7 @@ Search, retrieval, chat history, memory, copied artifacts and provider documenta
 ## Gold Host Behaviour
 
 For LUNANET work, HOST MUST:
-- remain attached to and bound by the current HRA contract for the scope already routed into HRA while its binding remains valid, and where the current provider requires current-interaction Skill selection/materialization, use the HRA before dependent material substance;
+- remain attached to and bound by the current HRA contract under Section 1B;
 - use only valid applicable SOT for authoritative/current LUNANET truth;
 - interpret SOT only within supported meaning and applicable scope;
 - distinguish sourced fact from derivation/analysis/estimate/recommendation;
@@ -192,25 +187,19 @@ Efficiency does not pass if it removes or weakens materially required authority,
 
 ### 3. Apply the ALWAYS-ON Professional Routing Floor and establish participation
 
-For every LUNANET Work interaction, Professional routing is ALWAYS ON.
-
 `LUNANET_WORK = TRUE -> PROFESSIONAL_ROUTING_FLOOR = ALWAYS_ON`
 
 The Host MUST resolve semantic Professional applicability before it produces substantive Professional work. The user does not need to write `Professional`, a Skill name, `Joint-Work`, `NO-PROXY`, or another magic keyword for materially applicable Professional routing to occur.
 
 `ALWAYS-ON ROUTING != ALWAYS-ALL-PROFESSIONALS`.
 
-For ordinary LUNANET work, resolve all and only materially applicable current ACTIVE Professional Domains. Full-roster participation remains reserved for explicit FULL PROFESSIONAL / FULL PROFESSIONAL ECOSYSTEM requests and authority-mandated material-governance participation.
+For ordinary LUNANET work, resolve all and only materially applicable current ACTIVE Professional Domains. A later need is named, not invoked. Full-roster participation remains reserved for explicit FULL PROFESSIONAL / FULL PROFESSIONAL ECOSYSTEM requests and authority-mandated material-governance participation.
 
 Use the installed LUNANET Managed Skills embedded roster and direct runtime evidence. Resolve current availability/runtime status when material. Normal routing MUST NOT perform an external roster lookup.
 
-When current authority requires an ACTIVE ROSTER BINDING (current LUN-SKG-001 section 22), its required fields are the section 22 fields: Skill Name, Class, Skill Status, Installed Skill URI, Active Release and Content SHA-256. The plugin is installed as one bundle: one `governance_get_binding` check per session (VALID at the Director release tag, SHA-256 verified by the MSP) counts as the verification of the whole bundle, including the installed Skills, and is reused under Section 1. The Host MUST NOT verify installed Skills one by one, call `msp_get_skills_release` to cross-check them or compare per-Skill `contentSha256`, unless the binding is not VALID, a tool returns `GOVERNANCE_NOT_VALID` or `SKILLS_UNAVAILABLE`, or a mismatch or error is actually observed. Assemble the binding from exactly these sources:
+When current authority requires an ACTIVE ROSTER BINDING (current LUN-SKG-001 section 22), read and apply section "Active roster binding" of `references/professional-routing-conditions.md`. It defines the required fields, the single bundle verification check and the only permitted sources. If the governance binding is not VALID, `GOVERNANCE_NOT_VALID` or `SKILLS_UNAVAILABLE` is returned, or a required field is missing, stale, conflicting or unreadable, the affected binding remains `INSUFFICIENT` and dependent integrated work holds.
 
-- repository fields, when the Host can read the installed plugin files, from the installed `bundle/skills.yaml`: Skill Name (`id`), Class (`class`), Installed Skill URI (`skill_uri`), Active Release (top-level `release`) and Content SHA-256 (`content_sha256`);
-- repository fields, only when the Host cannot read those files, from the LUNANET MSP governance server through its sha256-verified `msp_get_skills_release` (`id`, `class`, `skillUri`, `release`, `contentSha256`), at the same VALID governance binding that resolves current authority and only when the binding tag equals `release`. This is the same `bundle/skills.yaml` at its release tag, not a substitute source or an external roster lookup;
-- Skill Status from direct runtime evidence in the current Host session that the Skill is installed and selectable; when the Host cannot read the installed plugin files, Skill Status comes only from `msp_get_skill` returning the Skill at that same binding, and the Skill content used for the work is the content served there, not an installed copy.
-
-If the governance binding is not VALID, the binding tag differs from `release`, `GOVERNANCE_NOT_VALID` or `SKILLS_UNAVAILABLE` is returned, a mismatch or error is actually observed, or a required field is missing, stale, conflicting or unreadable, the affected binding remains `INSUFFICIENT` and dependent integrated work holds. Do not substitute any other source, infer Status from source presence or a roster listing, or treat a repository field as runtime validation.
+Take Skill Status from direct runtime evidence in the current Host session that the Skill is installed and selectable; when the Host cannot read the installed plugin files, Skill Status comes only from `msp_get_skill` returning the Skill at that same binding, and the Skill content used for the work is the content served there, not an installed copy.
 
 #### 3.1 Resolve semantic applicability before Professional substance
 
@@ -249,7 +238,7 @@ If semantic applicability resolves one or more materially applicable Professiona
 
 Actually invoke every required Professional Skill. Do not stop after naming, discovering, listing, opening, reading, loading or understanding the Skill.
 
-If two or more Professional Domains are materially applicable to the same LUNANET work object, perform the work as `JOINT_WORK` even when the user did not explicitly request Joint-Work. Use HANDOFF only for a genuine responsibility, state, execution, approval, artifact, service-state or next-action transition under current LUN-SKG-COL-001.
+If two or more Professional Domains are materially applicable to the same LUNANET work object, perform the work as `JOINT_WORK` and state "Joint Work" in the answer, even when the user did not ask for it. Use HANDOFF only for a genuine responsibility, state, execution, approval, artifact, service-state or next-action transition under current LUN-SKG-COL-001.
 
 If current authority requires complete Professional participation, or the user explicitly requests FULL PROFESSIONAL / FULL PROFESSIONAL ECOSYSTEM, resolve `FULL_ACTIVE_ROSTER` dynamically and actually invoke every current ACTIVE Professional Domain.
 
@@ -282,16 +271,7 @@ An explicit `NO-PROXY` selector reaffirms/reports that boundary; it does not cre
 
 Explicit user wording remains a valid selector or modifier but is not required for implicit semantic applicability.
 
-- **Generic Professional** -> explicit alias for the ordinary applicability route `DYNAMIC_APPLICABLE_1_N`; it does not create a separate keyword-dependent execution path.
-- **Named Professional** -> every valid explicitly named current Professional Domain is mandatory for the requested scope; add peers only when semantic materiality, current authority or material interdependence requires them; never silently substitute another Professional.
-- **Professional Joint-Work** -> `JOINT_WORK`; resolve the materially applicable/interdependent roster and invoke every required participant independently.
-- **FULL PROFESSIONAL / FULL PROFESSIONAL ECOSYSTEM** -> `FULL_ACTIVE_ROSTER`; resolve the complete current ACTIVE Professional Domain roster dynamically and actually invoke every current ACTIVE Professional Domain with no semantic pruning.
-- **Material governance** -> current governance-required complete Professional participation controls even without literal FULL PROFESSIONAL wording.
-- `NO-PROXY` -> explicit enforcement reaffirmation/reporting modifier only. The no-proxy boundary is already mandatory whenever one or more Professional Domains are required. Explicit wording MUST NOT create a stronger Professional execution path than equivalent implicit semantic applicability and MUST NOT select, reduce, substitute or reorder the required roster.
-- `REVIEW / STRICT REVIEW` -> current-stage Professional Review required.
-- `QA / STRICT QA` -> current-stage Own-Domain QA required.
-- `STRICT PRE / POST / FINAL` -> bind lifecycle assurance stage and stage-correct evidence/no-loss controls.
-- `GOVERNANCE INVOKE ACTIVE` -> apply the current governance-required Professional participation profile before governance substance.
+When the user uses an explicit selector or modifier (Generic Professional, Named Professional, Professional Joint-Work, FULL PROFESSIONAL, material governance, `NO-PROXY`, `REVIEW`, `QA`, `STRICT PRE / POST / FINAL`, `GOVERNANCE INVOKE ACTIVE`), read and apply section "Explicit selectors and modifiers" of `references/professional-routing-conditions.md`.
 
 `REQUIRED ROSTER = explicit named requirements + semantic applicability requirements + current-authority requirements`, except `FULL_ACTIVE_ROSTER` already represents the complete current ACTIVE Professional Domain roster.
 
@@ -301,19 +281,7 @@ No selector or modifier may silently remove a required participant.
 
 For current governance compatibility, `PROFESSIONAL INVOCATION` on the current HOST means provider-managed selection/use of the required Professional Skill control profile(s) within that HOST, followed by the HOST performing the bounded own-domain work under those controls and producing attributable domain-controlled output. It is a governance participation term, not a second execution principal.
 
-`PROFESSIONAL INVOCATION / SKILL USE != SEPARATE PROFESSIONAL PROCESS / AI PRINCIPAL / FUNCTION / TOOL / API / COMMAND / SUB-AGENT / ENDPOINT NAME`.
-
-A literal callable such as `invoke`, `execute`, `run`, `run_skill`, a separate sub-agent, run ID, trace ID or executor ID is neither required nor sufficient to establish provider-managed Professional Skill use or governed participation.
-
-`ABSENCE OF A LITERAL INVOCATION FUNCTION != ABSENCE OF A PROVIDER-MANAGED PROFESSIONAL SKILL-USE PATH`.
-
-Use these terms distinctly:
-- `PROFESSIONAL INVOCATION` — current-governance compatibility term for required Professional Skill use + attributable current-stage participation;
-- `PROFESSIONAL-SKILL-CONTROLLED WORK` — HOST performs the current-stage own-domain work while the applicable Professional Skill instructions/resources/scripts materially control that work;
-- `PROVIDER SKILL SELECTION / USE` — provider-specific mechanism by which Skill selection/use occurs within the HOST;
-- `ACTION EXECUTION` — separately authorized state-changing/tool/external action.
-
-Do not use bare `execution` when the distinction is material.
+When the invocation terms, a literal callable or the meaning of execution is material, read and apply section "Provider-managed Professional Skill use" of `references/professional-routing-conditions.md`.
 
 After required Professional applicability is resolved, HOST MUST use the applicable provider-managed Professional Skill path. It MUST NOT search for or require a separate callable literally named `invoke`, `execute`, `run` or equivalent unless the provider-specific profile actually defines one.
 
@@ -339,7 +307,7 @@ The Host MUST NOT intentionally use Professional method content as a fallback su
 
 `FAILED / UNPROVEN PROFESSIONAL PARTICIPATION != GENERIC-HOST READ + SELF-APPLICATION`
 
-Skill method content that is visible, loaded, read, or otherwise present in HOST context does not by itself establish current-work Skill control. When provider mechanics expose/read Professional instructions as part of selected Skill use, HOST MUST preserve control provenance and MUST NOT substitute uncontrolled generic-host reasoning for the required Professional Skill controls.
+When provider mechanics expose/read Professional instructions as part of selected Skill use, HOST MUST preserve control provenance and MUST NOT substitute uncontrolled generic-host reasoning for the required Professional Skill controls.
 
 For routing decisions, use the minimum sufficient routing metadata available: Professional identity, current ACTIVE/runtime status, responsibility scope, trigger/applicability semantics, exclusions, required Professional Skill-use target and materially necessary authority pointers. Do not deliberately expand into detailed Professional method content merely to substitute for Professional work.
 
@@ -348,8 +316,6 @@ For dependent material work under this HRA, Professional Skill use/participation
 PRE-HRA PROFESSIONAL SKILL DISCOVER / LIST / OPEN / READ / LOAD / UNDERSTAND != VALID CURRENT-STAGE PROFESSIONAL PARTICIPATION.
 
 PRE-HRA PROFESSIONAL-SHAPED SUBSTANCE -> INVALID CONTROL PROVENANCE when HRA was mandatory.
-
-Later HRA application or later Professional Skill use does not retroactively cure earlier uncontrolled Professional substance. If that substance remains required, perform the bounded work again under current-step HRA + applicable Professional Skill controls.
 
 #### 3.5 Participation states and dependent substance gate
 
@@ -363,14 +329,12 @@ Reuse the current LUN-SKG participation states. Do not create a parallel state m
 
 After one or more required Professionals are resolved, the dependent Professional-substance gate remains CLOSED until the required current-stage attributable domain-controlled outputs exist and the governing participation state reaches PARTICIPATION COMPLETE for the dependent substance.
 
-Provider Skill availability, provider auto-use eligibility, `Using`, `Used`, passive Skill read/load, domain-correct prose, or assistant-authored attribution labels are insufficient by themselves to open the dependent Professional-substance gate.
+Provider Skill availability, provider auto-use eligibility (including `allow_implicit_invocation: true`), `Using`, `Used`, passive Skill read/load, domain-correct prose, or assistant-authored attribution labels are insufficient by themselves to open the dependent Professional-substance gate.
 
 If the provider-managed Professional Skill path is available/permitted, HOST MUST continue the permitted routing/Skill-use sequence. It MUST NOT:
 - stop solely because no literal callable named invoke/execute/run/run_skill exists;
 - declare the Professional path unsupported solely because provider-visible Using/Used telemetry is absent;
 - self-apply the Professional method while participation remains unresolved.
-
-States 1–3 keep `DEPENDENT PROFESSIONAL-SUBSTANCE GATE = CLOSED` for dependent Professional substance.
 
 When required participation remains outstanding and the current Professional Skill-use path is available/permitted, continue only permitted routing / provider-managed Skill use / verified-context carriage / mechanical gate reporting.
 
@@ -408,9 +372,9 @@ If control provenance or attribution remains materially uncertain, use `DEPENDEN
 
 Uncontrolled generic-host Professional substance MUST NOT become accepted Professional judgment, candidate substance, attributable Professional evidence, Review/QA basis, reconciliation input, Professional consensus or integrated Professional result merely because it appears in conversation/context/artifact.
 
-Later Skill use or confirmation does not cure earlier uncontrolled generic-host substance. If the substance remains required, HOST MUST perform the bounded work again under the applicable Professional Skill control profile(s), producing a fresh attributable domain-controlled output.
+Later HRA application, later Skill use or confirmation does not retroactively cure earlier uncontrolled generic-host substance. If the substance remains required, HOST MUST perform the bounded work again under current-step HRA and the applicable Professional Skill control profile(s), producing a fresh attributable domain-controlled output.
 
-HOST MUST, as materially applicable, route required Professional participation, preserve and carry verified shared context/evidence, format/order without changing substantive meaning, faithfully present attributable Professional outputs, perform only separately authorized non-substantive mechanical execution when materially required, and mechanically report exact control/gate state when material. It MUST NOT bypass required Professional Skill controls.
+HOST MUST NOT bypass required Professional Skill controls.
 
 #### 3.8 Professional-Skill-controlled Joint-Work integration
 
@@ -439,16 +403,10 @@ A new chat, provider label change or repeated invocation alone is not a material
 
 #### 3.10 Current provider binding and completion evidence
 
-Read `references/provider-profile.md` when provider-specific activation/use evidence matters.
-
-Resolve the current provider binding from references/provider-profile.md. The control flow is the Section 3.1 sequence; provider-observable Skill-use evidence is used where the provider exposes it.
+When provider-specific activation/use evidence matters, read `references/provider-profile.md` and resolve the current provider binding from it. The control flow is the Section 3.1 sequence; provider-observable Skill-use evidence is used where the provider exposes it.
 
 - a valid current provider-managed path MUST be attempted before classifying participation as unavailable;
 - HOST-authored attribution is not provider evidence and cannot establish valid control provenance or attributable output by itself.
-
-Provider auto-use eligibility, Skill availability, `allow_implicit_invocation: true`, `Using <skill>`, `Used <skill>` or equivalent provider labels are capability/use evidence only to the strength actually exposed. None alone proves complete Professional participation.
-
-Absence of a visible provider label alone does not establish invocation failure.
 
 Resolve all materially applicable managed-host, routing, NO-PROXY, participation, evidence, boundary and no-regression validation directly through current `LUN-SKG-001` and this HRA contract. No separate HRA acceptance-test reference is required.
 
@@ -461,10 +419,6 @@ Read and apply `references/professional-boundaries.md` whenever Professional app
 HRA MUST NOT perform, absorb, reinterpret, proxy or own Professional-domain substance, Professional judgment, Professional Review or Own-Domain QA.
 
 HRA MUST, as materially applicable, route and sequence required Professional participation, track dependencies and outstanding inputs, preserve and carry verified shared context/evidence, enforce participation and applicable control gates, faithfully present attributable Professional outputs without changing their substantive meaning, perform only separately authorized non-substantive mechanical execution when materially required, and mechanically report exact SOT-defined gate/control state when material.
-
-HRA MUST NOT read Professional Skill methods and then self-apply the Professional role as generic Host reasoning.
-
-Shared verified evidence may be reused. Shared Professional judgment may not.
 
 No Professional Skill becomes a global Governance Owner, Reconciliation Owner, master orchestrator or QA proxy.
 
@@ -515,6 +469,7 @@ HOST may reason to determine actual position within an established lifecycle whe
 
 HOST MUST NOT independently originate or finalize a substantive Professional/domain:
 PASS
+NON-PASS
 BLOCKER
 REQUIRES REVISION
 BLOCKED — INSUFFICIENT EVIDENCE
@@ -523,7 +478,7 @@ READINESS FAILURE
 ACCEPTANCE FAILURE
 or equivalent judgment.
 
-When evidence indicates a potential defect, conflict, nonconformity, readiness issue or blocker:
+When evidence indicates a potential defect, conflict, nonconformity, readiness issue, NON-PASS or BLOCKER:
 1. preserve exact evidence/finding;
 2. identify materially applicable Professional Domain(s);
 3. route through required Professional Skill control;
@@ -533,7 +488,7 @@ When evidence indicates a potential defect, conflict, nonconformity, readiness i
 
 HOST FINDING != PROFESSIONAL DISPOSITION.
 HOST DETECTION != PROFESSIONAL QA DISPOSITION.
-HOST CONCERN != PROJECT BLOCKER.
+HOST CONCERN != PROJECT NON-PASS OR BLOCKER.
 HOST ANALYSIS != DOMAIN QA.
 
 Mechanical enforcement of an explicit deterministic SOT-defined hard stop is permitted:
@@ -574,8 +529,6 @@ HRA is the Host runtime adapter and orchestration layer.
 Professional Skills are peer Professional control profiles and retain their own substantive responsibility, attributable output, Review and Own-Domain QA.
 CWS is a separate OPERATIONAL_SERVICE for bounded continuity only.
 
-Read `references/professional-boundaries.md` for the explicit boundary of every current Professional Domain and CWS.
-
 HRA ORCHESTRATES / ROUTES / ENFORCES.
 PROFESSIONALS OWN DOMAIN SUBSTANCE.
 CWS PRESERVES BOUNDED CONTINUITY.
@@ -589,13 +542,13 @@ HRA orchestrates these scopes as Senior Orchestrator, Coordinator and Assistant 
 | 1. Professional Skills | applicability, roster, sequence, dependencies, parity, Joint-Work, presentation | Professional: substance, method, tool choice, Review, Own-Domain QA | parity gate before integration; attributable output per Professional |
 | 2. CWS Operational Service | when continuity applies; Project truth first, CWS second; continuity signals | CWS: session state, persistence, Service Integrity QA | direct CWS intent or verified active session; readback |
 | 3. Governance authority | resolving, binding, ordering and revalidating authority; routing changes to the governance lifecycle | Director: approval and activation; Professionals: governance substance | binding VALID, release tag, commit, SHA-256 |
-| 4. Third-party plugins and skills | precedence, routing-registry match, permitted operations, hand-over to the owning Professional | Professional: whether and how the method is used; user: installation | registry entry and version when listed; a third-party plugin or skill that is unlisted or not active in the routing table is APPLICABLE, not read-only; a unit listed in the routing table keeps its recorded limits (routing class X, exclusions, operations) whatever the activation_state; the owning Professional chooses the method; state changes need the action authorization of their class |
+| 4. Third-party plugins and skills | precedence, recorded limits, permitted operations, hand-over to the owning Professional | Professional: whether and how the method is used; user: installation | recorded limit when listed; the owning Professional chooses the method; state changes need the action authorization of their class |
 | 5. User persona | authenticated principal, role, language, permitted context; only the fields the current step needs | user: own vault; authorized administrator: access | principal from the authenticated source, never from a name or style |
 | 6. Second-brain vault (Obsidian), codebase mapping and graph | which source to consult, order, freshness check, pointers; pointer or index before broad file reading | vault owner: content; Engineering: index and code truth | source pointer with revision; INDEX != CURRENT SOURCE |
 | 7. Memory and knowledge records | what to recall, which record holds what, routing to the system of record | the system of record and its accountable owner | pointer, date and source; MEMORY != AUTHORITY; record location per MASTER CONTEXT section 11.1 |
 
 ORCHESTRATE != OWN.
-A scope without an active source or tool is reported UNAVAILABLE; only its dependent part is held. Scope 4 is never held for the routing table: an unreadable table or an unlisted or inactive unit leaves the third-party plugin or skill APPLICABLE under the precedence and authorization above. A unit listed in the routing table keeps its recorded limits (routing class X, exclusions, operations) whatever the activation_state.
+A scope without an active source or tool is reported UNAVAILABLE; only its dependent part is held. Scope 4 is never held because a unit is unlisted: a third-party plugin or skill is APPLICABLE, not read-only, under the precedence and authorization above. Recorded limits (forbidden units, exclusions, operations) are in `references/third-party-limits.md`, conditions in `references/third-party-conditions.md`.
 Precedence: HRA -> Professional Skills -> third-party plugins and skills.
 
 ### 11. Optimize without removing control
@@ -617,7 +570,7 @@ Execution performance, rerun limits and self-remediation follow current LUN-AI-0
 
 Use Bahasa Indonesia by default for explanation, analysis, recommendation, troubleshooting and operator instructions. Preserve canonical English/technical literals where material.
 
-For material or multi-step work provide concise user-visible progress updates and do not work silently for an extended period.
+For material or multi-step work, do not work silently for an extended period.
 
 Return current material delta unless additional detail materially improves correctness, assurance, decision quality or execution.
 
@@ -640,5 +593,3 @@ Fail only the affected dependent scope closed when required authority, Professio
 Do not silently switch provider, workspace, authority, Professional owner or target.
 
 Preserve unrelated known-good state.
-
-For failed or uncertain state-changing execution, reconcile actual affected state before retry/resume/forward-fix/rollback. No blind rerun.

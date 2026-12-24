@@ -68,3 +68,14 @@ Implement source-to-entity mapping, authorized ingestion, relationship materiali
 For rule/constraint evaluation, translate authoritative conditions into executable rules; define supplied precedence, conflict/unknown handling, deterministic evaluation where required and traceable explanations. Separate evaluation from effectful actions so execution still requires authorization, idempotency and recovery. Apply existing affected validation to changed mappings, representative rules, denied/unknown paths and material data invariants; reuse unaffected evidence.
 
 Return implementation decisions, observed results, unresolved semantic/policy questions and recovery limitations. Graphs, training and rule engines are optional technical means, not infrastructure mandates or substitutes for substantive owner approval.
+
+## Separating schema change from data movement
+
+1. Ship the schema change and the data movement as separate steps, each with its own check and recovery path.
+2. For each schema statement, record the lock it takes on the actual database version, and set a limit on how long it may wait for that lock. When the limit is reached the step stops; it does not queue in front of live traffic.
+3. Backfill in batches that can be resumed: a stable key order, a recorded position, and a repeat that does not change rows already done.
+4. Rehearse on a data size and distribution close to production. Timing from an almost empty table is not evidence.
+5. Remove the old structure only after readers and writers are proven to use the new one.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-eng-data-migration.json` when database migration safety or query optimization is material.

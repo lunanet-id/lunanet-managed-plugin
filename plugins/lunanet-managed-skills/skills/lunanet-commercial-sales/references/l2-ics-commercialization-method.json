@@ -1,0 +1,16 @@
+{
+ "id": "l2-ics-commercialization-method",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-ICS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 699,
+   "doc": "LUN-ICS-001",
+   "lines": "434-437",
+   "heading": "10.3 Market & Commercial Attractiveness",
+   "text": "## 10.3 Market & Commercial Attractiveness\n\nThis dimension determines whether the defined Indonesian segment presents a sufficiently credible commercial opportunity and whether the candidate offers relevant customer/business value relative to realistic alternatives. Assessment MAY address need/problem, target segment, buyer/user, demand evidence, buying/procurement context, alternative solutions, differentiation, willingness/ability to buy or pay where material, route-to-market, timing and serviceability.\n"
+  }
+ ]
+}

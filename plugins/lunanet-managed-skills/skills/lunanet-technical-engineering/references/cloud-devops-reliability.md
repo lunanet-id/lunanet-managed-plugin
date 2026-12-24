@@ -63,3 +63,6 @@ Use `Measure → Bottleneck / Material Waste / Approved Objective → Hypothesis
 For build/release/platform/performance decisions use this order: `smallest safe change -> minimum moving parts -> reuse valid foundation -> maintainability/operability -> lifecycle/recovery -> technical effectiveness -> resource/performance efficiency`, while always preserving Important, Essential and Sustainability requirements first.
 
 Do not choose fewer resources, lower cost, lower latency, shorter code or fewer components when that path weakens correctness, security, observability, recoverability, supportability, evidence or accepted architecture. Conversely, do not add platform/dependency/process complexity when an equal-or-stronger existing foundation is sufficient.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-eng-cloud-devops-reliability.json` when maintenance type or code, runtime or frontend optimization is material.

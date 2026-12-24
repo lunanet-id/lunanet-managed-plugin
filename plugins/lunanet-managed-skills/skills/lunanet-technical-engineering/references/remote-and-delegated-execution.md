@@ -102,3 +102,16 @@ Runtime-user variant only when the runtime contract requires it: wrap with `sudo
 - **Receipt** (held in the evidence file or work record and read back before RESULT is reported; never returned in the executor message): work, parent and lane IDs; PLAN/authorization reference; mechanism; human principal/operator; actual path, target binding and effective identity; actual privilege method; target acted on; actions performed; changed scope; reused evidence; targeted revalidation; validation performed; result COMPLETE / PARTIAL / FAILED / UNCERTAIN / NOT EXECUTED; side-effect classification; source-control/checkpoint state; deviation; unproven state; recovery note; evidence pointers; last accepted checkpoint; next safe action; exact next authorized action; authorization envelope status (CURRENT / PARTIALLY CONSUMED / INVALIDATED / EXPIRED); progression eligibility; invalidation trigger; record reference.
 - An executor is an execution mechanism, not a second requirements, architecture, Project or governance layer; on material contradiction between contract and actual state it stops the affected mutation and returns DISCREPANCY / IMPACT with exact conflict, scope, evidence and required decision.
 - Host adapters translate this contract into native workspace and tool mechanics without changing its semantics; an adapter or control plane does not create a new access path or direct permission.
+
+## Automation across many network devices
+
+Vendor-neutral; RouterOS syntax and pitfalls stay in `routeros.md`.
+
+- Read-only is the default. A change follows the PLAN, gate and authorization rules above.
+- Work from an explicit device list. A range, discovery result or "all devices" is not a target.
+- Set a timeout for connecting and for each command, and limit the number of parallel connections. Take both from the platform and the management path, and state them in the PLAN.
+- A device that did not answer is reported as unknown, not as unchanged.
+- Saving the configuration is a separate step, after verification of the running state. On a platform that saves at once, the armed revert takes that role.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-ctw-remote-execution.json` when presenting operator steps for a GUI, network device, controller platform or non-shell interface.

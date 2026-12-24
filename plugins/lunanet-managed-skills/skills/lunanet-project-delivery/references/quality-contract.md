@@ -42,6 +42,8 @@ Fresh-verify dynamic/current facts when a material decision depends on them. Reu
 ## Reasoned QA
 Every QA disposition needs a professional reason/evidence basis. Silence, inferred participation, another Skill's QA, Project records, CWS labels or package status do not substitute for required Professional QA.
 
+Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001.
+
 ## Level-1 optimization and ecosystem no-loss assurance
 For candidate/release PRE, POST, FINAL or other current governance-required strict assurance, independently test the Project Skill against the current Professional Optimization Baseline and the invocation/attribution and provider-neutrality regressions in section H of `acceptance-scenarios.md` where applicable.
 

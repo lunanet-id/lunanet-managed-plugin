@@ -6,8 +6,7 @@ For every QA object state: exact object/identity; lifecycle stage; assurance bas
 
 QA dispositions are the common LUN-SKG-001 §13 enum: PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; NOT APPLICABLE (only after attributable applicability assessment). Under strict assurance, PASS WITH FINDINGS is not a final acceptance state when a finding is a defect, gap, miss or contradiction.
 
-Legacy labels map explicitly before reporting or aggregation:
-- NON-PASS -> REQUIRES REVISION when the defect is remediable in scope; BLOCKED — INSUFFICIENT EVIDENCE when the assessment cannot conclude.
+Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001.
 - BLOCKED - INSUFFICIENT/CONFLICTING EVIDENCE, BLOCKED - INSUFFICIENT EVIDENCE/AUTHORITY and other punctuation/suffix variants -> BLOCKED — INSUFFICIENT EVIDENCE; state the conflict or missing authority as the qualifier.
 QA disposition is not a participation state: missing Professional output is a participation gap, not a BLOCKED disposition.
 

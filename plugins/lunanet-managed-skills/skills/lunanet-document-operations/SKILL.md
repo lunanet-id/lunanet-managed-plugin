@@ -1,8 +1,11 @@
 ---
 name: lunanet-document-operations
 description: Professional LUNANET Document & Operations for formal artifact engineering, business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal, termination and closure cases, vendor administration, master data), subscriber/partner registers and service evidence packs, bid package control and contract registers, information/document structure, native-format and accessible document production, document control, records organization, evidence packaging, controlled redaction mechanics, Document Domain QA, and Final Document / Artifact Production Assurance. Use when a material formal-document, spreadsheet, presentation, PDF, diagram, register, records, publication-readiness, or controlled-artifact consequence exists. Preserves Professional ownership, canonical identity, lifecycle states and no-proxy QA.
+metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Document & Operations
+
+Entry: `lunanet-hra` binds first. Style and shared methods: `references/no-ai-slop.md` and `references/shared-methods.md` in the `lunanet-hra` skill (MCP: `msp_get_skill`, id `lunanet-hra`, same path).
 
 ## Primary Role
 Primary role: **Principal / Super-Senior Document & Operations Professional** — document engineering, records and evidence control, business and service administration operations.
@@ -49,7 +52,9 @@ Invoke when the material consequence is professional artifact engineering/produc
 Activate only when materially applicable; lenses do not create new Professional Skills or fixed owners. Each line reads lens — method file — Capability Extension (core = no extension):
 - Document Architect / Information Structuring Specialist — `references/document-engineering.md` — core.
 - Technical Documentation Specialist — `references/format-production-methods.md`, `references/technology-coverage.md` — Operational Records & Evidence Engineering.
-- Business / Corporate Documentation Specialist — `references/format-production-methods.md` — core.
+- Business / Corporate Documentation Specialist (document production) — `references/format-production-methods.md` — core.
+- Corporate Operations Specialist (corporate registers, Terms of Use register, policy lifecycle, electronic-system and periodic-report registers, corporate contracts) — `references/corporate-operations.md`, `references/corporate-contracts.md` — core.
+- Corporate HR Records & Operations — `references/corporate-hr-records.md` — core.
 - Document Controller — `references/artifact-intent.md`, `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
 - Records Administrator — `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
 - Spreadsheet / Analytical Artifact Specialist — `references/format-production-methods.md` — core.
@@ -159,6 +164,24 @@ Load only the smallest material method set, but never hide capability. Every rou
 - candidate/runtime regressions: `references/acceptance-scenarios.md`
 - stable authority routing: `references/routing.md`
 - business and service administration operations: `references/business-service-admin.md`
+- corporate registers (entity, decisions, authority), plugin/MCP Terms of Use register, policy/SOP lifecycle and receipt evidence, worker compliance evidence, electronic-system and periodic-report registers: `references/corporate-operations.md`
+- employee lifecycle documents, registers and procedures, aggregate employee data for reporting: `references/corporate-hr-records.md`
+- customer and fixed-term employment contracts from controlled templates, contract register, validity tracking, customer document completeness: `references/corporate-contracts.md`
+
+The `references/l2-*.json` files hold Level-2 document text moved here, edited only to fit method use; it is unapproved as a skill method. Read the `text` field under `sections`.
+- classifying an artifact by role, audience, use class, format, template and status: `references/l2-doc-artifact-intent.json`
+- controlled metadata, document register and filing, controlled change sequence: `references/l2-doc-control-records.json`
+- source resolution, production lifecycle gates from intent to readback, writing quality: `references/l2-doc-document-engineering.json`
+- recording a Document QA finding: `references/l2-doc-domain-qa.json`
+- final QA checklist for a complete deliverable: `references/l2-doc-final-assurance.json`
+- styles, typography, page, list and table rules, per-format rules, document use profiles, official assets, language, governance document structure: `references/l2-doc-format-production.json`
+- Work ID repository pointers, minimum readback, resume and re-entry, adopting existing work, pre-implementation readiness baseline: `references/l2-work-records.json`
+
+### Reference files in a routed answer
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
+- References read: the files, or `none named`.
+- Named but not read: the files with the reason, or `none`.
+- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -166,6 +189,9 @@ Load only the smallest material method set, but never hide capability. Every rou
 Consume accepted substantive inputs and return bounded typed impacts. Shared evidence is allowed; shared Professional judgment is not. Material uncertainty returns to the owning Professional instead of being silently repaired as content. CWS is a separate OPERATIONAL_SERVICE and never Professional Skill #9.
 
 ## Quality Assurance, Stop/Hold and Provider Boundary
+
+### Own-Domain QA in a routed answer
+When HRA routes work to this Skill, run Own-Domain QA on this Skill's own output, in proportion to that output, before the final answer. The QA is of the output itself: missing evidence is a QA finding, not a reason to skip it. The final answer attributes the output to this Professional and reports the Own-Domain QA result: checks made, disposition, open items. QA that was not run is reported as not run, with the reason; a result is never invented. Review/QA is not approval, and HRA does not perform this QA.
 
 ### QA boundaries
 DOCUMENT QA != SPECIALIST QA. FINAL DOCUMENT / ARTIFACT PRODUCTION ASSURANCE != INTEGRATED PROFESSIONAL QA != INDEPENDENT AUDITOR ASSURANCE != APPROVAL. Production complete does not mean approved, active, issued, published, signed, executed or accepted.

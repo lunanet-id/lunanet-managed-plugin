@@ -1,0 +1,16 @@
+{
+ "id": "l2-pgs-planning-and-critical-path",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 999,
+   "doc": "LUN-PGS-001",
+   "lines": "990-993",
+   "heading": "13.2 Schedule Components",
+   "text": "## **13.2 Schedule Components**\n\nControls MAY include activities, milestones, dependencies, sequencing, dates, calendars, constraints, resource assumptions, decision gates, and acceptance gates as applicable.\n"
+  }
+ ]
+}

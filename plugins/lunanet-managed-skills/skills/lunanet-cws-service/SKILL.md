@@ -5,6 +5,8 @@ description: Operate the LUNANET Controlled Working Session (CWS) Operational Se
 
 # LUNANET Controlled Working Session
 
+Entry: `lunanet-hra` binds first. Style and shared methods: `references/no-ai-slop.md` and `references/shared-methods.md` in the `lunanet-hra` skill (MCP: `msp_get_skill`, id `lunanet-hra`, same path).
+
 ## Capability identity
 
 Implement the current `LUN-CWS-001` service contract as an `OPERATIONAL_SERVICE`.

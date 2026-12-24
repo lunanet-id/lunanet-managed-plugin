@@ -39,3 +39,6 @@ Before change/recovery work, establish the current Project objective/baseline, k
 After the authorized action, verify actual Project-control consequence, changed/unchanged baselines, forecast/RAID/acceptance impact, residual dependencies, evidence currentness and whether any further control work has material value. Stop when the objective/acceptance is sufficiently controlled.
 
 Efficiency must never hide variance, bypass authorization, weaken recovery evidence or substitute Project analysis for Engineering root cause or another Professional's readiness truth.
+
+## Actual change against planned impact
+After a change is done, compare what actually changed with the impact that was planned. Record each item outside the planned scope together with its authorization; an item without authorization is an open issue, not an accepted extra. Record planned items that did not change as well.

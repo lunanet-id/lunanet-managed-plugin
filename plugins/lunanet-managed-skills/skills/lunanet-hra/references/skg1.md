@@ -129,6 +129,7 @@ Rows point to candidate, Change ID, dependency, requirement or evidence identifi
 Minimum Multi-Governance Change Matrix columns: Sequence; Governance Authority; Candidate ID; Candidate Path and Commit, or a pointer to the control record that holds the commit; Locked Baseline Revision; Change Scope; Dependency/Input; Staging Order; Activation Relationship; Current Gate; Review Status; Director Note.  
 Minimum Dependency Matrix columns: Dependency ID; Upstream Authority/Object; Downstream Authority/Object; Dependency Type; Required Relationship; Failure/Drift Consequence; Required Response; Current State; Review Status; Director Note.  
 Minimum Change-to-Governance Traceability Matrix columns: Trace ID; Normalization Requirement; candidate disposition or mapping; Responsible Candidate; Acceptance/Review Basis; Current State; Review Status; Director Note.  
+MATRIX REVISION LINEAGE — The PRE MATRIX STRUCTURAL BASELINE REVISION and the GATE REVIEW REVISION are commit SHAs, or recorded SHA-256 values outside Git; both are retained as evidence. Changes limited to REVIEW STATUS, DIRECTOR NOTE, Professional Finding / QA State and gate state do not reopen PRE. Any other change is a STRUCTURAL CHANGE and reopens affected PRE scope plus proven dependencies. Before Director Candidate Approval, Document & Operations compares the two revisions and records the GATE REVIEW REVISION in the Package Manifest or the approval record.  
 
 Part of this section stays in LUN-SKG-001 §6.1.9.
 

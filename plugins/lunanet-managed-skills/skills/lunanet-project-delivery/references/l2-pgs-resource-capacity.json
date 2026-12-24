@@ -1,0 +1,23 @@
+{
+ "id": "l2-pgs-resource-capacity",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 1004,
+   "doc": "LUN-PGS-001",
+   "lines": "1010-1013",
+   "heading": "14.1 Resource Types",
+   "text": "## **14.1 Resource Types**\n\nProject controls MUST consider, where material: Human/Professional Capacity; Physical Resources; Digital/Technology Resources; External/Acquired Resources; and Financial Dependencies.\n"
+  },
+  {
+   "row": 1005,
+   "doc": "LUN-PGS-001",
+   "lines": "1014-1017",
+   "heading": "14.2 Resource Modes",
+   "text": "## **14.2 Resource Modes**\n\nResources MAY be Dedicated, Shared, External/Acquired, or Hybrid.\n"
+  }
+ ]
+}

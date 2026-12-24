@@ -23,6 +23,11 @@ Before solution work, the requirement record is complete enough to decide: custo
 - Problem and outcome, value drivers (service quality, risk reduction, time-to-value, operability, scalability, strategic fit), options considered, recommended option and its trade-offs, dependencies, risks and acceptance intent.
 - Technical cost/value inputs are labeled as inputs for Finance; no margin, payback or viability conclusion is stated here.
 
+## Need test before building
+
+- Establish for whom it is, how they do the work today, the smallest evidence that is enough to decide, and the measure of success.
+- "Do not build" is always one of the options, with its own consequences. Compare it on the same basis as the others.
+
 ## Service specification and catalog
 
 - Service specification per service family and delivery model (recurring, subscription/license, project/one-time, hybrid): scope, components, options, technical parameters as target values, prerequisites, exclusions, support scope, SLA basis (target, not commitment), acceptance test intent and dependencies.

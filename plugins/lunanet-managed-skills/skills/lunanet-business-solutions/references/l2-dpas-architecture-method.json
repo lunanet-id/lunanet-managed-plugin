@@ -1,0 +1,121 @@
+{
+ "id": "l2-dpas-architecture-method",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DPAS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 314,
+   "doc": "LUN-DPAS-001",
+   "lines": "170-179",
+   "heading": "3.2 Architecture Modes",
+   "text": "## 3.2 Architecture Modes\n\nGREENFIELD — establish target architecture from verified needs/requirements.  \nEXISTING PRODUCT EVOLUTION — preserve accepted known-good architecture and change only affected scope.  \nMIGRATION / RE-PLATFORM — model current and target architecture plus coexistence/transition/recovery.  \nSHARED PLATFORM FOUNDATION — architect reusable horizontal capability with explicit consumers/contracts/lifecycle.  \nARCHITECTURE ASSESSMENT / QA — read-only conformance/review against current authority/evidence.  \nRECOVERY / CORRECTIVE ARCHITECTURE — address proven structural failure/root cause without opportunistic unrelated redesign.  \nRETIREMENT / DECOMMISSION — control architecture consequences of removal, data disposition, consumer migration and dependency shutdown.\n"
+  },
+  {
+   "row": 322,
+   "doc": "LUN-DPAS-001",
+   "lines": "253-268",
+   "heading": "5.1 Required Architecture Drivers",
+   "text": "## 5.1 Required Architecture Drivers\n\nBefore a material architecture commitment, resolve as applicable: verified need/outcome; functional requirements; NFRs; user/actor/context; data classification/authority; security/privacy/legal obligations; integration dependencies; workload/scale drivers; availability/recovery needs; operational/support capability; delivery constraints; lifecycle horizon; migration/current-state constraints; commercial/productization needs; economic/vendor constraints; and acceptance/conformance basis.\n\nDPAS-DRV-001 — A TECHNOLOGY PREFERENCE, PRODUCT BRAND, PROVIDER OR PATTERN IS NOT A REQUIREMENT UNTIL IT IS JUSTIFIED BY AN APPLICABLE DRIVER OR AUTHORITY.  \nDPAS-DRV-002 — MISSING REQUIRED EXTERNAL INPUT MUST REMAIN UNKNOWN / BLOCKING AS APPLICABLE; it must not be fabricated as fact.\n\nDPAS-DRV-003 — LEVEL-0 INPUT BEFORE AFFECTED ARCHITECTURE COMMITMENT.  \nWhere a LEVEL-0 requirement is materially applicable to an architecture object or materially constrains a dependent architecture/realization decision, the affected architecture MUST resolve the current attributable Legal & Compliance applicability/conformance disposition, evidence/currentness state, material condition or blocker, and revalidation trigger before the affected architecture decision is represented as approved, frozen, DPAS-conformant or architecture-ready. LEVEL-0 applicability/conformance remains Legal & Compliance-owned and MUST NOT be inferred by Solution/DPAS/Engineering.\n\nDPAS-DRV-004 — ENGINEERING GOVERNANCE INPUT WHERE ENGINEERING IS MATERIAL.  \nWhere Technical & Engineering is materially applicable and current Engineering authority requires a Standards Applicability Matrix or equivalent, the affected architecture MUST resolve and consume the current matrix/equivalent, current Engineering standards/version basis, explicit Applicable / N/A / Approved Exception dispositions and the resulting material architecture constraints before a dependent target architecture or realization foundation is represented as final for the affected scope.\n\nDPAS-DRV-005 — OPTION EXPLORATION \\!= ARCHITECTURE COMMITMENT.  \nArchitecture exploration and option analysis MAY proceed while source-owned mandatory inputs are being resolved. A proposed technology/framework/service/runtime/deployment option MUST remain proposed/conditional where materially required predecessor governance is missing, stale, conflicting or unresolved. Existing implementation convenience, Host/AI inference or provider default MUST NOT convert an unresolved constraint into architecture truth.\n"
+  },
+  {
+   "row": 323,
+   "doc": "LUN-DPAS-001",
+   "lines": "269-279",
+   "heading": "5.2 Decision Method",
+   "text": "## 5.2 Decision Method\n\nMaterial architecture decisions SHOULD follow:  \nProblem / Decision → Verified Drivers → Constraints → Current Architecture / Baseline → Material Options → Trade-offs → Risk / Failure / Security / Data / Operations / Cost-Value Consequences → Selected Option → Rationale → Affected Scope → Dependencies → Acceptance / Conformance Evidence → Migration/Evolution Consequence → Review Trigger.\n\nAt least one alternative should be considered for a material irreversible/high-cost decision unless the controlling requirement leaves only one viable lawful/technical choice.\n\nDPAS-DEC-001 — DECISION QUALITY \\> PATTERN FASHION.  \nDPAS-DEC-002 — AN OPTION THAT MEETS LOCAL TECHNICAL GOALS BUT FAILS SUPPORTABILITY, ECONOMICS, SECURITY, LEGAL OBLIGATION OR PRODUCT EVOLUTION IS NOT ARCHITECTURALLY ACCEPTABLE.  \nDPAS-DEC-003 — DECISION RATIONALE MUST BE TRACEABLE ENOUGH FOR FUTURE IMPACT REVIEW.\n"
+  },
+  {
+   "row": 336,
+   "doc": "LUN-DPAS-001",
+   "lines": "349-362",
+   "heading": "7.2 Scope Dimensions",
+   "text": "## 7.2 Scope Dimensions\n\nResolve as materially applicable:  \nownership\\_scope — who owns the authoritative record/value;  \nvisibility\\_scope — who may view/find it;  \noperating\\_scope — where/within what context the state/action applies;  \nauthority/source\\_of\\_truth — which domain/system is authoritative;  \nrelationship\\_scope — which contextual relationship qualifies it;  \nlifecycle\\_scope — creation/effectivity/retirement boundary;  \naccounting/reporting\\_scope — where material to Finance/reporting;  \nprovenance — origin and transformation lineage;  \ninheritance — parent/default/override behavior;  \nsynchronization/federation — whether/how state is propagated or projected.\n"
+  },
+  {
+   "row": 337,
+   "doc": "LUN-DPAS-001",
+   "lines": "363-370",
+   "heading": "7.3 Semantic Scope Classes",
+   "text": "## 7.3 Semantic Scope Classes\n\nWhere useful, classify domain objects as PLATFORM, TENANT, ORGANIZATION, SITE, RELATIONSHIP, SHARED-REFERENCE, FEDERATED, or DERIVED/AGGREGATED. This vocabulary is a semantic aid, not a forced database design.\n\nDPAS-SCP-006 — SCOPE CLASSIFICATION MUST FOLLOW DOMAIN MEANING, NOT STORAGE CONVENIENCE.  \nDPAS-SCP-007 — SHARED-REFERENCE DOES NOT MEAN EVERY CONSUMER MAY MUTATE THE RECORD.  \nDPAS-SCP-008 — DERIVED/AGGREGATED VIEWS PRESERVE SOURCE AUTHORITY AND PROVENANCE.\n"
+  },
+  {
+   "row": 343,
+   "doc": "LUN-DPAS-001",
+   "lines": "400-409",
+   "heading": "8.3 Authorization Context",
+   "text": "## 8.3 Authorization Context\n\nConceptual authorization inputs MAY include:  \nActor \\+ Tenant Context \\+ Organization/Site Context \\+ Relationship/Assignment \\+ Resource/Object Scope \\+ Permission/Policy \\+ Action \\+ relevant time/state conditions.\n\nDPAS-AUTH-001 — AUTHENTICATION \\!= AUTHORIZATION.  \nDPAS-AUTH-002 — AUTHORIZATION MUST CONSIDER CURRENT OPERATING CONTEXT AND RESOURCE SCOPE WHERE MATERIAL.  \nDPAS-AUTH-003 — CROSS-SCOPE PRIVILEGE MUST BE EXPLICIT, AUDITABLE AND LEAST-BROAD ENOUGH FOR THE USE CASE.  \nDPAS-AUTH-004 — UI HIDING IS NOT AN AUTHORIZATION CONTROL; detailed enforcement remains with IAM/Security/Engineering authorities.\n"
+  },
+  {
+   "row": 346,
+   "doc": "LUN-DPAS-001",
+   "lines": "420-429",
+   "heading": "9.2 Logical Model and Persistence",
+   "text": "## 9.2 Logical Model and Persistence\n\nPersistence selection follows:  \nDomain Model → Data Authority → Scope → Isolation → Transaction/Consistency Boundary → Access Pattern / Scale → Security/Privacy/Residency → Recovery → Persistence Topology / Technology.\n\nDPAS-DAT-006 — DATABASE-PER-TENANT, SHARED-SCHEMA, SCHEMA-PER-TENANT, PARTITIONED, SHARDED, DEDICATED OR HYBRID TOPOLOGIES ARE OPTIONS, NOT UNIVERSAL DEFAULTS.  \nDPAS-DAT-007 — LOGICAL TENANCY MUST REMAIN SEPARABLE FROM PHYSICAL PLACEMENT enough to support future scale/isolation/recovery changes when justified.  \nDPAS-DAT-008 — PHYSICAL PLACEMENT CHANGE MUST NOT SILENTLY CHANGE DOMAIN AUTHORITY OR PRODUCT SEMANTICS.  \nDPAS-DAT-009 — POLYGLOT PERSISTENCE REQUIRES A MATERIAL DATA/ACCESS/LIFECYCLE REASON; it is not a sophistication target.\n"
+  },
+  {
+   "row": 351,
+   "doc": "LUN-DPAS-001",
+   "lines": "449-458",
+   "heading": "10.2 Inheritance and Overrides",
+   "text": "## 10.2 Inheritance and Overrides\n\nWhere configuration inheritance applies, a conceptual chain MAY use:  \nPlatform Default → Product/Tier Policy → Tenant Config → Organization Config → Site Config → Controlled Local/User Override.  \nThe actual layers depend on product semantics.\n\nDPAS-CFG-004 — EFFECTIVE VALUE PROVENANCE SHOULD BE DISCOVERABLE when inherited/overridden/locked behavior affects correctness, support or audit.  \nDPAS-CFG-005 — OVERRIDE PRECEDENCE MUST BE DETERMINISTIC and cannot be dependent on undocumented code order.  \nDPAS-CFG-006 — EFFECTIVE DATING / VERSIONING MUST BE SUPPORTED where historical business/regulatory effect matters.\n"
+  },
+  {
+   "row": 361,
+   "doc": "LUN-DPAS-001",
+   "lines": "504-510",
+   "heading": "12.2 Sync vs Async",
+   "text": "## 12.2 Sync vs Async\n\nSynchronous interaction is preferred when the caller requires immediate authoritative outcome and dependency/latency/failure behavior is acceptable. Asynchronous interaction is preferred where decoupling, buffering, long-running work, fan-out, eventual processing or independent scaling provides material value and reconciliation is acceptable.\n\nDPAS-INT-003 — ASYNC IS NOT AUTOMATICALLY MORE SCALABLE OR CORRECT; it adds delivery, retry, ordering, observability and reconciliation complexity.  \nDPAS-INT-004 — ASYNC FLOW REQUIRES correlation, terminal failure/dead-letter or equivalent handling, retry policy, deduplication/idempotency where material and reconciliation/operational visibility.\n"
+  },
+  {
+   "row": 373,
+   "doc": "LUN-DPAS-001",
+   "lines": "569-572",
+   "heading": "14.4 Performance Architecture",
+   "text": "## 14.4 Performance Architecture\n\nArchitecture should identify critical latency/throughput paths, expensive synchronous dependencies, N+1/fan-out risks, repeated remote calls, unbounded queries/results, large object movement, queue backlog risk and resource-exhaustion/fairness considerations where material. Detailed performance tuning/measurement remains with current Engineering Performance/Reliability authority.\n"
+  },
+  {
+   "row": 393,
+   "doc": "LUN-DPAS-001",
+   "lines": "683-695",
+   "heading": "20.2 Reuse Decision",
+   "text": "## 20.2 Reuse Decision\n\nBefore target architecture accepts creation of a materially persistent local or shared capability that may duplicate, overlap, specialize, replace or extend an applicable reusable foundation, the current canonical foundation MUST be considered at the minimum depth necessary to determine the architecture treatment. The architecture disposition MUST be explicit as REUSE EXISTING / EXTEND EXISTING / CREATE SHARED / LOCAL-SCOPED / APPROVED OVERRIDE / DEPRECATE-REPLACE, or an explicitly mapped equivalent. DPAS governs reusable target-architecture purpose, semantic responsibility and boundary; current LUN-CDS shared-technical-foundation controls govern implementation-level canonical inspection, actual source/runtime state, implementation treatment and affected Engineering regression; Product UI/UX controls design-system tokens/styles/components/patterns within its authority.\n\nDPAS-PF-006 — SIMILARITY ALONE DOES NOT JUSTIFY SHARED ABSTRACTION.  \nDPAS-PF-007 — PREMATURE GENERIC FOUNDATION MAY BE REJECTED even if technically reusable.  \nDPAS-PF-008 — MATERIAL SHARED-FOUNDATION CHANGE MUST IDENTIFY AFFECTED CONSUMERS AND MIGRATION/COMPATIBILITY IMPACT.  \nDPAS-PF-009 — CANONICAL FOUNDATION-FIRST BEFORE LOCAL CREATION. Before target architecture accepts a materially persistent local implementation boundary that may overlap an applicable reusable foundation, the applicable current canonical foundation MUST be inspected or otherwise authoritatively resolved at sufficient depth to determine whether an existing capability applies. A known current canonical pointer / accepted evidence MAY satisfy this requirement without broad rediscovery.  \nDPAS-PF-010 — EXPLICIT FOUNDATION DISPOSITION. A material foundation decision MUST have an explicit disposition: REUSE EXISTING / EXTEND EXISTING / CREATE SHARED / LOCAL-SCOPED / APPROVED OVERRIDE / DEPRECATE-REPLACE, or an explicitly mapped equivalent. Silence, repository/path locality, Page/Screen identity, Project boundary, work package or AI task/session boundary MUST NOT become an implicit LOCAL disposition.  \nDPAS-PF-011 — NO UNJUSTIFIED LOCAL DUPLICATE / NEAR-DUPLICATE. Target architecture MUST NOT accept a materially equivalent local duplicate or near-duplicate of an applicable canonical reusable capability solely because the consumer is implemented in a different Page, Screen, Route, Module, Feature, repository path, task, Project, AI session or execution context. Reuse or bounded extension is preferred when the existing capability satisfies the required responsibility/contract. This does not force abstraction where DPAS-PF-006/007 or a valid LOCAL-SCOPED disposition establishes otherwise.  \nDPAS-PF-012 — LOCAL-SCOPED REQUIRES SEMANTIC BASIS. LOCAL-SCOPED is valid when a material semantic, responsibility, lifecycle, isolation, security/trust, compatibility, consumer-contract, product/domain or operability basis justifies locality. Faster delivery, developer/AI convenience, failure to load current foundation, new chat/session, different file/path or separate work package is not sufficient basis by itself.  \nDPAS-PF-013 — WORK OBJECT BOUNDARY \\!= FOUNDATION BOUNDARY. Page, Screen, Route, Module, Feature, Work Package, Sprint, Project or AI/executor task boundary MUST NOT by itself define ownership or canonicality of a reusable foundation capability. Foundation ownership/boundary follows architecture semantics and current authority.\n"
+  },
+  {
+   "row": 395,
+   "doc": "LUN-DPAS-001",
+   "lines": "698-734",
+   "heading": "21.1 Required Functions",
+   "text": "## 21.1 Required Functions\n\nFor a material product, the Product Architecture Profile or equivalent authoritative architecture set SHOULD resolve, when applicable:  \nA1 Product / Domain Baseline and architecture purpose  \nA2 Architecture drivers, constraints, assumptions and NFR basis  \nA3 Domain / bounded-context / module/service map  \nA4 Tenant / Organization / Site model  \nA5 Domain Scope & Authority Matrix  \nA6 Identity / Relationship / Assignment model  \nA7 Authorization / Isolation architecture  \nA8 Data Authority / Persistence architecture  \nA9 Configuration / Policy / Entitlement model  \nA10 Transaction / State / Consistency architecture  \nA11 API / Integration / Event architecture  \nA12 Security / Privacy / Trust conditions  \nA13 Workload / Scale / Performance basis  \nA14 Resilience / Failure / Degraded-mode model  \nA15 Observability / Audit / Operability architecture  \nA16 Backup / Recovery / DR intent  \nA17 Environment / Deployment / Release architecture intent  \nA18 Shared Platform Foundation / canonical foundation consumption / reuse disposition / approved local-scope or override basis  \nMinimum material semantics: foundation/capability object, canonical pointer/source, intended consumer, disposition, semantic scope/owner, local/override rationale where applicable, implementation dependency, compatibility/consumer impact and evidence/currentness. Equivalent evidence in an existing architecture artifact may satisfy this function; no separate artifact is mandatory by name.  \nA19 External provider/vendor dependency and exit boundaries  \nA20 Evolution / Migration / Compatibility model  \nA21 Product UI/UX Applicability & Context Dependencies — where materially applicable, resolve: current Global Product UI/UX Governance pointer and applicability disposition; Product/Platform UI/UX Profile/equivalent identity and currentness; Product/Platform UI/UX Foundation/equivalent identity and currentness; materially relevant client/channel classes; users/roles/context-switching and system capability constraints supplied to Experience Architecture; unresolved Product UI/UX dependency; design-readiness dependency; and Product UI/UX revalidation trigger. A21 records architecture dependencies and authoritative pointers only and MUST NOT duplicate Product UI/UX substantive design content.  \nA22 Legal / Finance / Commercial Constraints & Attributable Dispositions — where applicable, resolve the current source-owned Professional applicability/disposition, materially applicable obligation/constraint, evidence/currentness state, architecture consequence, blocker/condition, approved exception where permitted, and revalidation trigger. For materially applicable LEVEL-0 scope, A22 MUST resolve the attributable Legal & Compliance applicability/conformance disposition and MUST NOT proxy or infer Legal PASS from technical evidence. A22 records architecture-consumable constraints/pointers only and MUST NOT duplicate Legal, Finance/Procurement or Commercial substantive authority.  \nA23 Architecture decisions / exceptions / unresolved items  \nA24 Conformance / acceptance evidence and current architecture state\n\nA25 Tenancy / Isolation Topology Mode and explicit N/A basis where tenancy does not apply  \nA26 Client / Channel Architecture and release/offline/synchronization implications where applicable  \nA27 Runtime / Cluster / Availability Topology intent and failure-domain/state-ownership basis  \nA28 Deployment Context / Architecture View set and explicit view applicability dispositions  \nA29 Project Foundation / DPWS / Downstream Governance Consumption State — where applicable, resolve the current Project/DPWS foundation inputs required by the architecture object and, where Technical & Engineering is materially applicable, the current Engineering governance routing, Standards Applicability Matrix or current authority-approved equivalent, applicable standard/version set, explicit Applicable / N/A / Approved Exception dispositions, resulting realization-critical architecture constraints, unresolved dependency/blocker state and revalidation trigger. A29 is pointer-first and MUST NOT duplicate CDS, Engineering Companion Standards, Project governance or Professional substantive content.  \nA30 QA Control Assurance Plan / Evidence / Current Assurance State  \nA31 Important / Essential / Sustainability Preservation & Level-1 Optimization Disposition\n"
+  },
+  {
+   "row": 398,
+   "doc": "LUN-DPAS-001",
+   "lines": "745-752",
+   "heading": "22.1 Architecture Decision Record",
+   "text": "## 22.1 Architecture Decision Record\n\nMaterial decisions SHOULD preserve: Decision ID; problem/context; verified drivers; considered options; selected option; rationale; trade-offs; affected domains/scopes; data/security/privacy impact; scale/reliability/operability impact; economic/vendor considerations; assumptions/unknowns; migration/evolution consequence; decision authority; evidence; implementation dependency; and review trigger.\n\nDPAS-ADR-001 — ARCHITECTURAL PREFERENCE WITHOUT VERIFIED DRIVER IS NOT A MANDATORY REQUIREMENT.  \nDPAS-ADR-002 — ADR \\!= APPROVAL unless the applicable authority explicitly uses the record as the approval evidence.  \nDPAS-ADR-003 — SUPERSEDED DECISIONS REMAIN HISTORY; current architecture references the current decision.\n"
+  },
+  {
+   "row": 403,
+   "doc": "LUN-DPAS-001",
+   "lines": "776-779",
+   "heading": "23.2 Architecture Review",
+   "text": "## 23.2 Architecture Review\n\nA review checks the assessed architecture against verified requirements, DPAS controls, product-specific authority, current actual-state constraints and applicable specialist inputs. Review should identify assumptions/unknowns, alternatives/trade-offs, cross-domain impacts, failure/degraded/recovery, evolution and operational consequences proportionally.\n"
+  },
+  {
+   "row": 424,
+   "doc": "LUN-DPAS-001",
+   "lines": "924-936",
+   "heading": "27. ARCHITECTURE EVOLUTION STAGES",
+   "text": "# 27\\. ARCHITECTURE EVOLUTION STAGES\n\nA product MAY evolve progressively as evidence requires. These are options, not mandatory maturity levels.\n\nStage 1 — Modular product/platform; explicit domain/tenancy/scope; primary operational datastore(s); cache/object storage/workers/observability as justified.  \nStage 2 — Horizontal application/worker scale, read optimization, partitioning, async processing and operational hardening where measured/verified need exists.  \nStage 3 — Selective service extraction and specialized datastores where independent scale/lifecycle/failure/security/ownership characteristics justify them.  \nStage 4 — Advanced distributed platform, workload isolation, tenant placement, multi-region/distributed data only where verified requirements justify complexity and economics.\n\nDPAS-STG-001 — STAGES ARE EVOLUTION OPTIONS, NOT MATURITY BADGES.  \nDPAS-STG-002 — A SMALLER ARCHITECTURE THAT SATISFIES VERIFIED NEEDS IS PREFERRED TO UNJUSTIFIED COMPLEXITY.  \nDPAS-STG-003 — MOVING TO A HIGHER STAGE REQUIRES A MATERIAL DRIVER; moving to a simpler architecture is permitted when constraints/value change and migration is controlled.\n"
+  },
+  {
+   "row": 449,
+   "doc": "LUN-DPAS-001",
+   "lines": "1199-1205",
+   "heading": "APPENDIX M — NON-NORMATIVE APPLICATION EXAMPLES",
+   "text": "# APPENDIX M — NON-NORMATIVE APPLICATION EXAMPLES\n\nExample 1 — Golf course multi-site: Tenant may own multiple courses, but Player Profile can remain course/site-specific; subject identity linkage does not auto-merge Player Profile A@Course-A and Player Profile B@Course-B. Aggregated corporate view is a derived/federated projection with source ownership preserved.  \nExample 2 — School platform: student/guardian/teacher identity may have shared subject linkage while enrollment, class, assessment and institution-specific records remain scoped to the applicable school/site/relationship semantics.  \nExample 3 — Distribution/retail platform: company/tenant may operate branches, Modern Trade relationships and vending channels. Inventory, sales, settlement, pricing, tax and customer records must each declare their authority/scope rather than inheriting one global tenant-sharing assumption.  \nExample 4 — Growth from modular monolith: start with explicit bounded contexts and one primary operational database if sufficient; introduce queues/workers/read replicas/partitioning/service extraction only when workload, release, failure, security or ownership drivers justify the added complexity.\n"
+  }
+ ]
+}

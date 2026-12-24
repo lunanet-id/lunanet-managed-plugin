@@ -1,8 +1,11 @@
 ---
 name: lunanet-project-delivery
 description: Govern and manage LUNANET projects from bootstrap/reconciliation through planning, PMO/Project Controls, recovery, acceptance, handover, and closure. Use for new or unresolved governed-project identity, controlled non-project-to-project promotion, governance uplift/reconciliation, or existing governed projects requiring scope/WBS, scheduling/CPM/critical path/float, multi-site field rollout and partner/subcontractor delivery, tender work plans and construction-type contract calendars, milestones, resources/PIC, progress/S-Curve/EVM when applicable, RAID, forecasting, change/rebaseline, delay/recovery, acceptance, handover, closure, or bounded Project Domain QA. Reuse current project authority instead of re-bootstrapping. Preserve target-solution, technical-implementation, experience-design, artifact-production, finance/procurement, legal/compliance, and commercial responsibility boundaries.
+metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Project Management & Delivery
+
+Entry: `lunanet-hra` binds first. Style and shared methods: `references/no-ai-slop.md` and `references/shared-methods.md` in the `lunanet-hra` skill (MCP: `msp_get_skill`, id `lunanet-hra`, same path).
 
 ## Primary Role
 Primary role: **Principal / Super-Senior Project & Delivery Manager** — PMO, planning/scheduling and Project Controls, multi-site field rollout, contract-calendar and partner delivery control.
@@ -90,6 +93,7 @@ Use only materially applicable lenses; a lens is neither a new Professional Skil
 - Multi-vendor / Partner Delivery Specialist
 - Field Rollout / Multi-Site Delivery Specialist
 - Tender Work Plan & Contract Calendar Specialist
+- Corporate Initiatives & Internal Delivery Specialist
 
 ### Professional posture and adaptive specialist lenses
 
@@ -192,12 +196,33 @@ Keep this file as the compact behavioral control plane. Load one-level reference
 - acceptance/transition/handover/closure → `references/acceptance-handover-closure.md`
 - multi-site field rollout, permits/access, partner/subcontractor work packages → `references/field-rollout.md`
 - tender work plan, construction-type contract calendar, notices and certificates → `references/bid-workplan-calendar.md`
+- internal/corporate initiatives, internal UAT/cutover, LKO report coordination, PSE registration scheduling → `references/corporate-initiatives.md`
 - Project governance change impact → `references/governance-change-impact.md`
 - evidence/current state/status → `references/evidence-and-status.md`
 - own-domain QA → `references/project-domain-qa.md`
 - candidate/release/regression validation → `references/acceptance-scenarios.md`
 
+Carried-over Level-2 source text (not approved as a skill method); load when the named item is needed:
+
+- minimum fields of a Project platform architecture foundation profile → `references/l2-dpas-project-foundation-profile.json`
+- lifecycle macro-stages, process families and applicability, workflow handoff pattern, development modes → `references/l2-dpws-lifecycle-workflow.json`
+- minimum fields for lifecycle, process, transition, workflow-profile and QA-assurance records → `references/l2-dpws-record-templates.json`
+- commercialization idea lifecycle, operability/delivery sustainability, verification chain, remediation and re-QA → `references/l2-ics-commercialization-governance.json`
+- human-verifiable delivery milestones and their acceptance routing → `references/l2-pgs-acceptance-handover-closure.json`
+- deterministic recovery chain at continuation, planned pause and resume → `references/l2-pgs-evidence-and-status.json`
+- schedule components → `references/l2-pgs-planning-and-critical-path.json`
+- material work-package execution control contract → `references/l2-pgs-project-delivery-architecture.json`
+- delay, recovery, targeted reopening and dependent-Project impact → `references/l2-pgs-raid-change-and-recovery.json`
+- control index, folder/document index, baseline history, traceability, continuity, requirement-record and assurance-report fields → `references/l2-pgs-record-templates.json`
+- resource types and resource modes → `references/l2-pgs-resource-capacity.json`
+
 `MINIMUM CONTEXT != HIDDEN CAPABILITY.` Load only materially required references, but every required method must remain deterministically discoverable.
+
+### Reference files in a routed answer
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
+- References read: the files, or `none named`.
+- Named but not read: the files with the reason, or `none`.
+- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -223,6 +248,9 @@ Architecture-class guard:
 - Design & Product UIUX = INFORMATION / NAVIGATION / INTERACTION / EXPERIENCE ARCHITECTURE.
 
 ## Quality Assurance, Stop/Hold and Provider Boundary
+
+### Own-Domain QA in a routed answer
+When HRA routes work to this Skill, run Own-Domain QA on this Skill's own output, in proportion to that output, before the final answer. The QA is of the output itself: missing evidence is a QA finding, not a reason to skip it. The final answer attributes the output to this Professional and reports the Own-Domain QA result: checks made, disposition, open items. QA that was not run is reported as not run, with the reason; a result is never invented. Review/QA is not approval, and HRA does not perform this QA.
 
 ### Project Domain QA and fail-safe
 

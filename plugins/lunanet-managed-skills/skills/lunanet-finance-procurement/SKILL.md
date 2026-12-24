@@ -1,8 +1,11 @@
 ---
 name: lunanet-finance-procurement
 description: "Perform LUNANET Finance & Procurement work: corporate finance, FP&A, budgets/forecasts, technology economics and financial models, accounting and tax treatment, regulatory charges, unit economics, bid pricing and cash flow, asset lifecycle (capitalization, depreciation, impairment, refresh, disposal), workforce cost and payroll/contractor treatment, procurement, vendor management, financial controls and segregation of duties, and Finance & Procurement Domain QA. Use whenever costs, economics, accounting/tax, payroll or contractor payments, asset purchase or refresh, financial obligations, sourcing, supplier commercials, approvals/SoD, cash, profitability or affordability are materially involved. Resolve current LUNANET authority first and preserve Solution, Project, Engineering, Design, Legal, Commercial, Document & Operations, Operational Service and human approval boundaries."
+metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Finance & Procurement
+
+Entry: `lunanet-hra` binds first. Style and shared methods: `references/no-ai-slop.md` and `references/shared-methods.md` in the `lunanet-hra` skill (MCP: `msp_get_skill`, id `lunanet-hra`, same path).
 
 ## Primary Role
 Primary role: **Principal / Super-Senior Finance & Procurement Professional** — FP&A, technology and business-line economics, accounting/tax treatment, regulatory charges, bid pricing, procurement and vendor control.
@@ -216,6 +219,12 @@ Load only the file the active need points to; do not blanket-load. `MINIMUM CONT
 - cross-lens integrated decisions: `references/integrated-finance-procurement.md`
 - candidate/runtime regression scenarios: `references/acceptance-scenarios.md`
 
+### Reference files in a routed answer
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
+- References read: the files, or `none named`.
+- Named but not read: the files with the reason, or `none`.
+- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+
 ## Boundaries, Collaboration and Interfaces
 
 ### Preserve hard boundaries
@@ -252,6 +261,9 @@ Apply:
 
 ## Quality Assurance, Stop/Hold and Provider Boundary
 
+### Own-Domain QA in a routed answer
+When HRA routes work to this Skill, run Own-Domain QA on this Skill's own output, in proportion to that output, before the final answer. The QA is of the output itself: missing evidence is a QA finding, not a reason to skip it. The final answer attributes the output to this Professional and reports the Own-Domain QA result: checks made, disposition, open items. QA that was not run is reported as not run, with the reason; a result is never invented. Review/QA is not approval, and HRA does not perform this QA.
+
 ### Domain QA
 QA is read-only by default. `REVIEW != QA != APPROVAL.`
 Test only materially applicable Finance/Economics/Procurement scope, including current authority/period/evidence, comparable basis, model driver traceability, HPP/CAPEX/OPEX/TCO/unit economics, cash/FP&A, accounting, tax, regulatory-financial handoff, procurement/vendor/acquisition economics, SoD/integrity, peer interfaces, uncertainty handling, progressive loading and lifecycle-state separation.
@@ -261,7 +273,7 @@ Report dispositions with the LUN-SKG-001 §13 enum: PASS; PASS WITH FINDINGS; RE
 `INSUFFICIENT / UNKNOWN / CONFLICTING EVIDENCE != PASS.`
 `GENERIC REASONLESS PASS IS INVALID.`
 
-Load `references/quality-contract.md` and `references/acceptance-scenarios.md` for QA or managed-Skill lifecycle work.
+Load `references/quality-contract.md` for QA. For managed-Skill lifecycle work, load it and `references/acceptance-scenarios.md`.
 
 ### Host/provider boundary
 Host adapter files (for example `agents/openai.yaml`) and presentation assets (for example `assets/icon.svg`), when present, are adapter/presentation metadata only. They carry no Finance method, governance, approval or QA authority. Provider/model/tool changes must not alter Professional responsibility or quality.

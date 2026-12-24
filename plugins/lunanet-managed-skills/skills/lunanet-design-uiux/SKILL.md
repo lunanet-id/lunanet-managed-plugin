@@ -1,8 +1,11 @@
 ---
 name: lunanet-design-uiux
 description: Design, recover, evolve, review, govern, or validate material LUNANET human-system experiences as Experience Design (UI/UX) & Interaction Architecture. Use for product/experience understanding, research, journeys and task flows, information/navigation architecture, interaction and state behavior, screen/data information design, design systems/foundations, responsive/adaptive and accessibility behavior, UX content/localization/trust, user-facing AI/automation/conversational/multimodal experience, canonical editable-design routing, design approval/Freeze, Engineering handoff, Design-vs-Actual reconciliation, usability validation, or Design & Product UIUX Domain QA. Exclude Solution HLD/economics, Project Controls, Engineering LLD/runtime implementation, formal document production, commercial/finance/legal decisions, and non-interactive artwork that has no material visual-communication, product, experience, information, brand or accessibility objective within this Skill.
+metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Design & Product UIUX
+
+Entry: `lunanet-hra` binds first. Style and shared methods: `references/no-ai-slop.md` and `references/shared-methods.md` in the `lunanet-hra` skill (MCP: `msp_get_skill`, id `lunanet-hra`, same path).
 
 ## Primary Role
 Primary role: **Principal / Super-Senior Experience Designer & Interaction Architect** — product, service, operator-console and visual-communication experience.
@@ -86,6 +89,7 @@ Apply only materially relevant lenses:
 - Design & Product UIUX Domain QA and Usability Validation
 - Customer Self-Service & Consent Experience
 - Operator-Console & Control-Room Experience
+- Corporate Internal-Tools & Workplace Experience
 
 ### Professional posture and specialist lenses
 
@@ -192,6 +196,8 @@ Use the current applicable design foundation and preserve the chain:
 
 Theme strategy is contextual; do not impose universal Light/Dark parity unless authority/product context requires it.
 
+Where the brand authority is the LUNANET Design System (`authority/design-system/`; MCP: `msp_get_design_system`), read its README and the files for the tokens and components in scope before any structural or visual proposal. While it cannot be read, hold brand work and use no other source.
+
 Responsive/adaptive design is recomposition based on viewport/container, input mode, device capability and environment—not proportional shrinking. Accessibility is first-class Design & Product UIUX responsibility within experience ownership; apply the current accessibility baseline, targeting WCAG 2.2 AA where applicable.
 
 For user-facing AI/automation, design material provenance, system-state transparency, confidence/uncertainty, controllability, override/cancel, human fallback/escalation, recovery and safe action consequences without owning model/runtime truth.
@@ -224,6 +230,8 @@ Keep Foundation approval, Structural Visual Pre-Approval, Editable Artifact Appr
 After Design Freeze, a material change requires affected-scope Design Impact, revised design where justified, the applicable reapproval granted and recorded by the authorized approver, a revised Freeze issued only on that recorded approval with every stated condition met (never on a rejection, a deferral or an approval whose condition is still open), then Engineering resume.
 
 Read `references/design-lifecycle-and-freeze.md`.
+
+For a request to design a material page or screen, the first design shown is the Structural Layout Proposal. Detailed visual design follows the recorded User Visual Pre-Approval, or a current approved design record that covers the scope. A visual shown before either is labelled exploratory, below approval grade.
 
 ## Capability Extensions
 
@@ -346,6 +354,7 @@ Load only what the material task requires, but never hide capability:
 - content/localization/trust/time -> `references/content-localization-trust.md`
 - AI/automation/conversational/multimodal -> `references/ai-conversational-experience.md`
 - customer self-service, service status, privacy/consent and child-safety experience -> `references/self-service-and-consent.md`
+- corporate internal portal, My Work, administration/settings, internal design system and employee self-service experience -> `references/corporate-internal-experience.md`
 - context-specific specialist routing -> `references/technology-experience-routing.md`
 - editable-design routing -> `references/canonical-design-routing.md`
 - approval/freeze/change -> `references/design-lifecycle-and-freeze.md`
@@ -354,6 +363,12 @@ Load only what the material task requires, but never hide capability:
 - regression scenarios -> `references/acceptance-scenarios.md`
 
 `MINIMUM CONTEXT != HIDDEN CAPABILITY.`
+
+### Reference files in a routed answer
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
+- References read: the files, or `none named`.
+- Named but not read: the files with the reason, or `none`.
+- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -381,6 +396,9 @@ Use Joint Work only where materially interdependent. `DOMAIN OWNS READINESS TRUT
 
 ## Quality Assurance, Stop/Hold and Provider Boundary
 
+### Own-Domain QA in a routed answer
+When HRA routes work to this Skill, run Own-Domain QA on this Skill's own output, in proportion to that output, before the final answer. The QA is of the output itself: missing evidence is a QA finding, not a reason to skip it. The final answer attributes the output to this Professional and reports the Own-Domain QA result: checks made, disposition, open items. QA that was not run is reported as not run, with the reason; a result is never invented. Review/QA is not approval, and HRA does not perform this QA.
+
 ### Design & Product UIUX Domain QA
 
 QA is read-only by default. A strict own-domain PASS requires zero unresolved material defect, gap, contradiction, stale claim, mandatory-evidence omission, capability/method/specialist-anchor loss, accessibility defect, interaction/recovery defect, traceability failure, boundary leak or required-control omission within assessed scope.
@@ -389,7 +407,7 @@ Every material QA must also apply **Level-1 Optimization Assurance**: identify m
 
 Assess the exact lifecycle object. Candidate/source QA cannot proxy installed-runtime QA; installed-runtime QA cannot proxy synchronized-final-state QA.
 
-Read `references/quality-contract.md` and `references/design-qa-and-usability.md`.
+For QA, read `references/quality-contract.md` and `references/design-qa-and-usability.md`.
 
 ### Stop / fail-safe
 

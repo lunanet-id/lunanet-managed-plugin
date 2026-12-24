@@ -46,6 +46,13 @@ A logically valid schedule can still be infeasible. Check critical resource avai
 ## Recovery scheduling
 Model candidate levers such as resequencing, parallelization, scope/change decision, added capacity, alternative dependency, phased acceptance or vendor escalation only when feasible and authorized. State trade-offs/risks rather than presenting acceleration as free.
 
+## Rescheduling after a disruption
+1. Separate the work that is locked (in progress, committed or inside a freeze window) from the work that can still move.
+2. Rearrange only the work that is not locked.
+3. Find the resource that limits the whole and protect its time first. A long queue does not prove that a resource is the constraint; check whether more capacity there would move the finish.
+4. Recalculate the forecast and leave the approved baseline unchanged.
+The freeze window comes from the Project agreement, not from a general rule.
+
 ## Conditional probabilistic schedule analysis
 
 Use probabilistic schedule analysis only when the dependency network, calendars, current actuals and material duration/risk inputs have a defensible basis. Document distribution choices, correlations, risk treatment, simulation settings and sensitivity where applicable; do not double-count the same uncertainty as both duration variability and a separate risk event. Check controlling paths and resource constraints before interpreting percentiles. Report a forecast range with its limitations, not an approved commitment. If inputs are insufficient, return bounded scenarios and the missing basis instead of invented confidence or dates. Keep any approved deterministic baseline unchanged until authorized change.

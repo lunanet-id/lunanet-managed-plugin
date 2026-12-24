@@ -37,3 +37,12 @@ Implementation, runtime and evidence methods for operating as an Internet access
 - Service-availability evidence: measured per service with defined measurement point, maintenance windows and exclusions, so availability reports can be produced from monitoring data rather than estimated.
 - Capacity: utilization trend per upstream, backbone link, OLT/PON, wireless sector and translation pool; trigger thresholds for augmentation with lead time.
 - Incident evidence: timeline, affected services/customers, cause evidence, restoration and preventive action, handed to Document & Operations for the incident report.
+
+## 5. BGP diagnosis
+
+Vendor-neutral; take the commands from the current platform reference.
+
+1. Fix the exact object: neighbor, address family and routing instance (VRF).
+2. Read the session state and the reason for the last reset before touching anything, and record them.
+3. Follow the state. Not reaching the neighbor: reachability, source address, port and filtering. Connected but not established: AS number, authentication, capabilities and timers. Established but routes missing: received, accepted and advertised tables, policy, prefix limit and next hop.
+4. Reset a session only inside an authorized change window, after the evidence is recorded.

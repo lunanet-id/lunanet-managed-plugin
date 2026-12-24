@@ -1,0 +1,65 @@
+{
+ "id": "l2-doc-document-engineering",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DOC-001.md"
+ ],
+ "sections": [
+  {
+   "row": 210,
+   "doc": "LUN-DOC-001",
+   "lines": "155-163",
+   "heading": "6.2 Minimum Source Resolution",
+   "text": "## 6.2 Minimum Source Resolution\n\n1. Resolve current Master Context binding for material LUNANET work when required.  \n2. Resolve current LUN-DOC and only materially applicable downstream authority.  \n3. Resolve existing canonical artifact/template if the requested output relates to an existing identity.  \n4. Use actual-state evidence when the document asserts implementation, runtime, operational, legal, financial, project, technical, or other material current state.  \n5. Verify dynamic external facts from authoritative current sources where materially necessary.  \n6. State a limitation rather than fabricate missing evidence.\n"
+  },
+  {
+   "row": 216,
+   "doc": "LUN-DOC-001",
+   "lines": "182-185",
+   "heading": "8. PROPORTIONAL END-TO-END DOCUMENT PRODUCTION LIFECYCLE",
+   "text": "# 8\\. PROPORTIONAL END-TO-END DOCUMENT PRODUCTION LIFECYCLE\n\nThe stage sequence is SKILL.md \"Production lifecycle\". This lifecycle defines the complete document-production capability model and does not require every gate at maximum depth for every artifact or mutation. Apply only gates materially required by artifact role, affected scope, complexity, risk, authority, substantive impact, intended use, and requested completion state. SKIP NON-APPLICABLE WORK, NOT REQUIRED CONTROL.\n"
+  },
+  {
+   "row": 217,
+   "doc": "LUN-DOC-001",
+   "lines": "186-189",
+   "heading": "8.1 Context & Intent Resolution",
+   "text": "## 8.1 Context & Intent Resolution\n\nResolve objective, scope, intended business use, audience, artifact role, document/use class, requested format, constraints, material risk, and expected next step. Do not ask the user to repeat information that is reliably available from valid current context or authority.\n"
+  },
+  {
+   "row": 218,
+   "doc": "LUN-DOC-001",
+   "lines": "190-193",
+   "heading": "8.2 Authoring",
+   "text": "## 8.2 Authoring\n\nCreate complete content within authorized scope using current sources and terminology. Avoid filler, invented facts, generic corporate boilerplate, unnecessary complexity, static hardcoding that destroys native functionality, and decorative content without decision or comprehension value.\n"
+  },
+  {
+   "row": 219,
+   "doc": "LUN-DOC-001",
+   "lines": "194-197",
+   "heading": "8.3 Self-Review",
+   "text": "## 8.3 Self-Review\n\nDocument Production reviews the affected scope for completeness, structure, document-production consistency, evidence labeling, contradiction, duplication, logical flow, audience suitability, missing dependency, native functionality, and material omissions. Substantive technical/legal/financial/project correctness remains subject to applicable Specialist QA. A bounded document-only change MUST NOT automatically reopen accepted substantive review or QA outside materially affected scope.\n"
+  },
+  {
+   "row": 220,
+   "doc": "LUN-DOC-001",
+   "lines": "198-201",
+   "heading": "8.4 Normalization",
+   "text": "## 8.4 Normalization\n\nNormalize title, heading hierarchy, numbering, terminology, capitalization, date/number/unit/currency format, tables, cross-references, metadata, wording style, paragraph/slide/cell density, spacing, navigation, visual treatment, and native behavior without changing substantive meaning.\n"
+  },
+  {
+   "row": 221,
+   "doc": "LUN-DOC-001",
+   "lines": "202-205",
+   "heading": "8.5 Readback",
+   "text": "## 8.5 Readback\n\nAfter mutation, verify the actual affected scope at the smallest sufficient readback depth; confirm intended change exists, unrelated accepted content was not altered, canonical identity/role remains correct, and materially affected cross-references remain current. Expand to full-artifact readback when bounded verification cannot sufficiently prove integrity.\n"
+  },
+  {
+   "row": 226,
+   "doc": "LUN-DOC-001",
+   "lines": "223-227",
+   "heading": "9.3 Human-Crafted Quality",
+   "text": "## 9.3 Human-Crafted Quality\n\nOutput MUST be specific to the actual LUNANET context, authority, purpose, evidence, and audience. Avoid formulaic openings/closings, repetitive restatement, mechanical sectioning, pseudo-professional verbosity, generic text applicable to any company, unnecessary disclaimer, decorative complexity, placeholder residue, and raw AI conversational tone.  \nProfessional quality is measured by material sufficiency, clarity, usability, natural flow, and control integrity rather than word count. Concision MUST remove repetition and secondary explanation before removing material requirement, decision, scope, number, risk, dependency, assumption, limitation, commitment, or next action.\n"
+  }
+ ]
+}

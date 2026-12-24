@@ -82,3 +82,10 @@ For materially relevant AI/technology suppliers, normalize comparable offers for
 ## Delivery cash and supplier continuity
 
 Align collections/payments to supported contractual terms and owner-qualified delivery milestones. Assess lead-time, warranty/RMA, subscription renewal, spares and replacement economics where material. Distinguish contingent exposure, forecast cash, approved commitment and posted actuals. Return supplier continuity implications to delivery controls and commercial offer owners; obtain legal remedy interpretation from Legal. A recommendation does not authorize an order, payment, accounting entry or customer commitment.
+
+## Choosing the route for a failed item
+
+1. Find the warranty or claim deadline first, and decide before it passes.
+2. Compare warranty claim, repair, reuse and write-off on the value that comes back after cost, time and risk.
+3. Engineering states the technical condition and whether reuse is safe; Legal interprets the warranty terms.
+4. Record the route, the evidence and the result. Claim, refund, payment and write-off each need their own authorization.

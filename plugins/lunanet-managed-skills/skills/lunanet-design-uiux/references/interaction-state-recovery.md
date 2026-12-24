@@ -56,6 +56,7 @@ Use a skeleton for structured content, a spinner for short work of unknown durat
 - Background refresh should avoid blocking unrelated regions.
 - Cache and prefetch may speed things up but never hide stale data; freshness and invalidation stay truthful.
 - Exact technical latency targets belong to Engineering or product authority; Design & Product UIUX owns acknowledgement, state honesty and perceived continuity.
+- Reserve the space of content that arrives later, such as an image, banner, list or result, so that the layout does not jump while the user reads or aims.
 
 ## State model
 Design applicable states:
@@ -113,6 +114,8 @@ Consider keyboard/focus, target size, gesture alternatives, pointer/touch differ
 
 ## Motion purpose
 Motion has semantic purpose: continuity, spatial relationship, state transition, focus or feedback. Motion is never required just to look modern. Respect the reduced-motion preference. Continuous decorative movement, large unnecessary spatial shifts and fatiguing animation do not conform.
+
+An animation can be interrupted and never blocks input: a new user action takes effect at once. Leaving motion is shorter than entering motion, because the user has already decided to move on.
 
 ## Motion, sound and haptic interaction
 

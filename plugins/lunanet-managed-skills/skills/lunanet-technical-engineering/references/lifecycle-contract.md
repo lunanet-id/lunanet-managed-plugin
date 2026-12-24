@@ -15,3 +15,6 @@ Engineering participates only in materially applicable stages and does not acqui
 
 ## Stage non-equivalence
 Required/approved state != source. Source != build. Build != package. Package != installed runtime. Installation confirmation != runtime PASS. Runtime loaded != functionally accepted. POST PASS != FINAL PASS. Professional FINAL != Auditor PASS. Auditor PASS != Project acceptance.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-dpws-engineering-modes.json` when the work is maintenance, migration or re-platform, or incident recovery.

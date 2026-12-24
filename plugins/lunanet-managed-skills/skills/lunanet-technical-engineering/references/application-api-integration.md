@@ -72,3 +72,22 @@ Cover frontend/backend/services/domain logic, distributed systems, asynchronous 
 
 ## SDK as product interface
 SDKs are developer-facing products/interfaces: preserve usability, compatibility, versioning, error semantics, documentation/examples and release discipline where material.
+
+## One contract per API
+
+1. Keep one authoritative contract per API. Code, client, documentation and mock follow it, not each other.
+2. Start from what each consumer needs, then define the fields.
+3. Define what empty, null and absent mean for each field, and what a consumer does with an enum value it does not know.
+4. Test the producer and every known consumer against that same contract. Two sides that pass against different copies prove nothing.
+5. Before a change, list the consumers. A consumer that cannot be tested is an open risk, not a pass.
+
+## Building or reviewing an MCP server
+
+- Every tool has an input schema that rejects what it cannot handle, and states whether it reads or changes state.
+- A tool that may be repeated gives the same end state on a repeat. A tool that is not safe to repeat says so.
+- An error tells the model the cause, how to retry safely if that is possible, and when to stop.
+- Pin packages to a reviewed version and images to a reviewed digest. A floating version is a finding.
+- During a review, read the commands in a server configuration; do not run them.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-eng-app-api-integration.json` when network or API efficiency, async, batching or concurrency is material.

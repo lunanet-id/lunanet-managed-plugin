@@ -8,6 +8,8 @@
 - `INSUFFICIENT EVIDENCE != PASS`
 - `NAMED REVIEWER != REVIEW PERFORMED`
 
+Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001.
+
 ## Strict assurance behavior
 For required Solution QA:
 1. Review the actual target object/evidence, not a claimed summary.

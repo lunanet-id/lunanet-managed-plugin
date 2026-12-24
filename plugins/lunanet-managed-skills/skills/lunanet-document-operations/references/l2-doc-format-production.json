@@ -1,0 +1,184 @@
+{
+ "id": "l2-doc-format-production",
+ "source_release": "87c7a32a5eb45ba746d4e50a16f77e6da8648efd",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@87c7a32a5eb45ba746d4e50a16f77e6da8648efd:authority/LUN-DOC-001.md"
+ ],
+ "sections": [
+  {
+   "row": 228,
+   "doc": "LUN-DOC-001",
+   "lines": "230-234",
+   "heading": "10.1 Semantic Style Principle",
+   "text": "## 10.1 Semantic Style Principle\n\nSEMANTIC ROLE → NATIVE STYLE → VISUAL PRESENTATION.  \nNative style and semantic structure are the formatting source of truth. Visual imitation MUST NOT replace semantic structure. Bold body text MUST NOT be used as a fake heading. Blank paragraphs MUST NOT carry heading styles. Direct formatting is limited to bounded exceptions that do not create style drift.\n"
+  },
+  {
+   "row": 229,
+   "doc": "LUN-DOC-001",
+   "lines": "235-251",
+   "heading": "10.2 Default Governance Reference Typography Profile",
+   "text": "## 10.2 Default Governance Reference Typography Profile\n\n| Element | Default | Application |\n| :---- | :---- | :---- |\n| Primary Font | Aptos | Reference implementation default for ordinary governance/formal documents; use an authoritative approved template or justified artifact-specific profile when another permitted typography is required. |\n| Fallback | Calibri, then Arial | Permitted fallbacks, in this order, consistent with the current LUNANET Design System. |\n| Document Title | 20 pt Bold | Top-level title only; no decorative oversized cover typography for ordinary governance documents. |\n| Heading 1 | 15 pt Bold | Primary numbered sections. |\n| Heading 2 | 12 pt Bold | Primary subsections. |\n| Heading 3 | 11 pt Bold | Third-level subsection; deeper levels only when materially justified. |\n| Body | 11 pt Regular | Sustained narrative body. |\n| Table Header / Body | 10–10.5 pt | Do not shrink merely to fit an over-dense table. |\n| Footer | 10 pt | Functional footer; no brand asset by default. |\n| Footnote / Disclaimer | Minimum 9 pt | Readable secondary information only. |\n| Body Line Spacing | 1.15 | Native paragraph property. |\n| Paragraph After | Approx. 6 pt | Use style spacing rather than blank paragraphs. |\n"
+  },
+  {
+   "row": 230,
+   "doc": "LUN-DOC-001",
+   "lines": "252-258",
+   "heading": "10.3 Page Geometry",
+   "text": "## 10.3 Page Geometry\n\n* A4 portrait is the default governance reference profile for ordinary narrative governance/formal documents, not an invariant Universal-AI requirement; an approved template, accessibility/readability need, native-platform constraint, or artifact purpose MAY require another geometry.  \n* Reference implementation default margin is approximately 25 mm left/right/top and a proportional bottom margin sufficient for a functional footer. Approved templates MAY override geometry.  \n* Do not inherit legacy letterhead margins when letterhead is not active.  \n* Use page/section breaks intentionally; avoid layout gaps created only to force visual alignment.\n"
+  },
+  {
+   "row": 231,
+   "doc": "LUN-DOC-001",
+   "lines": "259-265",
+   "heading": "10.4 Heading & Section Numbering",
+   "text": "## 10.4 Heading & Section Numbering\n\n* Default hierarchy: 1\\. Heading 1 → 1.1 Heading 2 → 1.1.1 Heading 3\\.  \n* Normal governance depth SHOULD remain within three semantic heading levels unless complexity materially requires deeper hierarchy.  \n* Headings MUST use native heading styles, keep-with-next behavior, and consistent spacing.  \n* Section numbering is distinct from procedural numbered lists.\n"
+  },
+  {
+   "row": 232,
+   "doc": "LUN-DOC-001",
+   "lines": "266-273",
+   "heading": "10.5 Bulleted Lists",
+   "text": "## 10.5 Bulleted Lists\n\n* Use bullets for equivalent unordered items where sequence does not carry meaning.  \n* Use native list formatting; do not simulate bullets with manually typed symbols when native lists are supported.  \n* Keep one primary idea per bullet and maintain parallel semantics.  \n* Avoid deep list nesting; convert complex relationships to prose, table, matrix, or diagram when clearer.  \n* Use style/list spacing rather than blank paragraphs.\n"
+  },
+  {
+   "row": 233,
+   "doc": "LUN-DOC-001",
+   "lines": "274-281",
+   "heading": "10.6 Numbered Lists",
+   "text": "## 10.6 Numbered Lists\n\n* Use numbered lists only when order, sequence, priority, decision path, or referenced step identity matters.  \n* Use native numbering rather than typed manual numbering where supported.  \n* Do not use numbered lists merely to make unordered content appear more formal.\n\nORDER MATTERS → NUMBERED LIST. ORDER DOES NOT MATTER → BULLETED LIST.\n"
+  },
+  {
+   "row": 234,
+   "doc": "LUN-DOC-001",
+   "lines": "282-290",
+   "heading": "10.7 Table Standard",
+   "text": "## 10.7 Table Standard\n\n* Use a table when row-by-column structure materially improves comparison, parameter mapping, requirements, controls, status, structured financial/commercial data, responsibility, register, or decision matrix.  \n* Table header MUST be clear, concise, visually distinguishable, and repeat on multi-page tables when supported.  \n* The governance reference profile uses approximately 10–10.5 pt table text. Other approved profiles MAY use a different readable scale appropriate to format, density, accessibility, and intended use. Narrative text is left-aligned; numeric values are normally right-aligned; short status/code values MAY be centered.  \n* Units, currency, dates, percentages, and number formats MUST be explicit and consistent.  \n* Avoid unnecessary merged cells, nested tables, dense full-grid presentation, poor row splits, excessive borders, or long prose forced into narrow cells.  \n* Use sufficient cell padding and natural column widths. Color MUST NOT be the sole carrier of meaning.\n"
+  },
+  {
+   "row": 235,
+   "doc": "LUN-DOC-001",
+   "lines": "291-303",
+   "heading": "10.8 Content Representation Decision",
+   "text": "## 10.8 Content Representation Decision\n\n| Information Type | Default Representation | Rule |\n| :---- | :---- | :---- |\n| Narrative / reasoning | Paragraph | Default for explanation, analysis, rationale, context, and nuanced requirements. |\n| Equivalent unordered items | Bullet | Use when sequence does not matter. |\n| Procedure / sequence / priority | Numbered list | Use when order carries meaning. |\n| Document hierarchy | Numbered heading | Use for semantic section structure. |\n| Multi-dimensional comparison | Table | Use when row/column relationship improves comprehension. |\n| Parameter / configuration mapping | Table | Use structured columns with explicit units/labels. |\n| Process / architecture relationship | Diagram / flow | Use only when visual representation materially improves understanding. |\n| Quantitative trend | Chart | Use valid source data, clear axis/unit/period/legend, and non-misleading scale. |\n"
+  },
+  {
+   "row": 236,
+   "doc": "LUN-DOC-001",
+   "lines": "304-311",
+   "heading": "10.9 Navigation, Cross-Reference & Accessibility",
+   "text": "## 10.9 Navigation, Cross-Reference & Accessibility\n\n* Where the native format supports semantic hierarchy, outline, or navigation, the artifact MUST use the applicable native structural mechanism rather than visually simulating hierarchy. Google Docs/DOCX implementation details remain format-specific under Section 11.1.  \n* Use native Table of Contents, bookmarks, and cross-references when materially useful and technically supported; do not maintain a duplicate manual navigation list merely for appearance.  \n* Use meaningful hyperlink labels, logical reading order, readable minimum font sizes, meaningful table headers, and adequate contrast.  \n* Color MUST NOT be the only signal for status or meaning. Avoid excessive merged cells and avoid embedding critical text solely inside inaccessible images.  \n* Figures/diagrams SHOULD have a title/caption or surrounding explanatory context when needed for reliable interpretation.\n"
+  },
+  {
+   "row": 238,
+   "doc": "LUN-DOC-001",
+   "lines": "314-321",
+   "heading": "11.1 Google Docs / DOCX",
+   "text": "## 11.1 Google Docs / DOCX\n\n* Use native title/heading/body/list styles and consistent paragraph spacing.  \n* Preserve section/page structure, tables, references, links, header/footer, pagination, and export fidelity.  \n* Avoid style drift caused by direct formatting and avoid blank heading paragraphs.  \n* Use A4 for ordinary governance/formal narrative unless approved template or intended output requires otherwise.  \n* When Final QA is applicable, it MUST verify the document opens normally, outline/navigation is coherent, tables are readable, and paginated/export output has no clipping or broken structure.\n"
+  },
+  {
+   "row": 239,
+   "doc": "LUN-DOC-001",
+   "lines": "322-330",
+   "heading": "11.2 Google Sheets / XLSX",
+   "text": "## 11.2 Google Sheets / XLSX\n\n* Reusable operational, analytical, financial, pricing, costing, budgeting, RAB, reporting, and calculation-driven workbooks MUST preserve native computational logic.  \n* Reusable, living, calculation-driven or operational workbooks MUST preserve maintainable native computational logic where safely representable. Static authoritative extracts, imported source data, frozen/snapshot evidence, accepted external-system outputs, or intentionally non-recalculating evidence artifacts MAY preserve static values when that behavior is required by their artifact role.  \n* Prefer auditable references/lookups and avoid duplicated logic or unnecessary magic numbers.  \n* Use Input/Source → Calculation/Logic → Summary/Output separation when materially useful.  \n* Apply correct number/currency/percentage/date/unit formats, validation, filters/freeze panes, and reconciliation where applicable.  \n* When Final QA is applicable to a calculation-driven workbook, it MUST detect unintended \\#REF\\!, \\#DIV/0\\!, \\#VALUE\\!, circular reference, broken lookup, or reconciliation defects.\n"
+  },
+  {
+   "row": 240,
+   "doc": "LUN-DOC-001",
+   "lines": "331-337",
+   "heading": "11.3 Google Slides / PPTX",
+   "text": "## 11.3 Google Slides / PPTX\n\n* Use a coherent storyline, slide hierarchy, grid/alignment, typography, spacing, density, visual balance, and restrained brand application.  \n* Do not overcrowd slides or shrink text to preserve an arbitrary slide count.  \n* Tables, charts, and images MUST remain readable at intended presentation size and free from critical clipping/overlap.  \n* Presentation depth MAY differ from source documents but material meaning, numbers, commitments, limitations, and decisions MUST remain consistent.\n"
+  },
+  {
+   "row": 242,
+   "doc": "LUN-DOC-001",
+   "lines": "345-351",
+   "heading": "11.5 Diagram / Visual / Chart",
+   "text": "## 11.5 Diagram / Visual / Chart\n\n* Relationships, direction/flow, boundary, label, legend, source, period, unit, and scale MUST be correct when applicable.  \n* Do not introduce architecture, data relationships, process steps, or factual states unsupported by source/evidence.  \n* Generated imagery is not factual evidence, official logo, certification/legal evidence, or customer/partner official asset.  \n* Document & Operations keeps complete-deliverable integration and applicable final production assurance.\n"
+  },
+  {
+   "row": 243,
+   "doc": "LUN-DOC-001",
+   "lines": "352-355",
+   "heading": "12. DOCUMENT / USE PROFILES",
+   "text": "# 12\\. DOCUMENT / USE PROFILES\n\nDocument/use profiles provide minimum structure and treatment without creating separate competing standards. A profile does not override specialized substantive authority or an approved template.\n"
+  },
+  {
+   "row": 244,
+   "doc": "LUN-DOC-001",
+   "lines": "356-359",
+   "heading": "12.1 Governance & Controlled Documents",
+   "text": "## 12.1 Governance & Controlled Documents\n\nThis document/use profile applies to Policy, Standard, Guideline, SOP, Work Instruction, Framework, Methodology, Master Context, Project Master Context, and other controlled canonical governance/reference artifacts for document-mechanics purposes. The profile does not classify every such artifact as AI Governance and does not change what the artifact governs, its substantive owner, its execution model, or its approval authority. AI production of a human/business, Legal/contractual, Project, operational, or other controlled artifact does not convert that artifact into AI Governance. Detailed document-format requirements are in Section 13.4 of this file; the rest of Section 13 is in vault note kn-doc-governance-format-profile.\n"
+  },
+  {
+   "row": 245,
+   "doc": "LUN-DOC-001",
+   "lines": "360-363",
+   "heading": "12.2 Formal Corporate / Administrative",
+   "text": "## 12.2 Formal Corporate / Administrative\n\nApplies to formal letters, notices, memos, minutes, administrative records, BAST-supporting documents, and other formal corporate communications. Use concise, unambiguous language; include document-class-specific subject/date/addressee/reference/signature metadata only when applicable.\n"
+  },
+  {
+   "row": 246,
+   "doc": "LUN-DOC-001",
+   "lines": "364-367",
+   "heading": "12.3 Report / Analysis / Assessment",
+   "text": "## 12.3 Report / Analysis / Assessment\n\nUse purpose/context, evidence/source basis, analysis/findings, material limitations, recommendation/decision need, and next action as applicable. Do not force a full report structure onto a bounded assessment when a shorter controlled artifact is sufficient.\n"
+  },
+  {
+   "row": 247,
+   "doc": "LUN-DOC-001",
+   "lines": "368-371",
+   "heading": "12.4 Commercial / Customer / Transactional",
+   "text": "## 12.4 Commercial / Customer / Transactional\n\nUse authoritative product/service and commercial information; separate included/excluded scope, assumptions, prerequisites, prices/taxes, SLA/commitment, validity, and caveats when material. Avoid unsupported claims or overpromising. External delivery remains subject to required human review/approval.\n"
+  },
+  {
+   "row": 248,
+   "doc": "LUN-DOC-001",
+   "lines": "372-375",
+   "heading": "12.5 Technical / Project / Operational",
+   "text": "## 12.5 Technical / Project / Operational\n\nPreserve current/target/actual-state distinction, technical terminology, dependencies, requirements, risk/constraints, acceptance basis, and actual evidence. Detailed technical/project/operational correctness remains with the applicable substantive owner or specialist authority.\n"
+  },
+  {
+   "row": 249,
+   "doc": "LUN-DOC-001",
+   "lines": "376-379",
+   "heading": "12.6 Legal / Contractual Supporting",
+   "text": "## 12.6 Legal / Contractual Supporting\n\nThis profile covers form and document mechanics only. Legal drafting, interpretation, liability, rights/obligations, signature, and legal validity remain with Legal & Compliance and applicable authorized parties. Dedicated legal format or template overrides generic geometry where applicable.\n"
+  },
+  {
+   "row": 250,
+   "doc": "LUN-DOC-001",
+   "lines": "380-383",
+   "heading": "12.7 Forms / Records / Evidence",
+   "text": "## 12.7 Forms / Records / Evidence\n\nDesign for reliable completion, retrieval, traceability, and evidence value. Field labels, response areas, status values, dates, identifiers, and signatures/approvals MUST be unambiguous when applicable. Do not turn a form into a decorative report.\n"
+  },
+  {
+   "row": 255,
+   "doc": "LUN-DOC-001",
+   "lines": "405-413",
+   "heading": "13.4 Default Governance Reference Implementation Profile",
+   "text": "## 13.4 Default Governance Reference Implementation Profile\n\n* Reference implementation defaults: A4 portrait; Aptos primary; hierarchy and spacing per Section 10\\. These are default implementation values, not invariant Universal-AI requirements.  \n* Neutral professional presentation; visual appeal comes from typography, spacing, hierarchy, tables, and whitespace rather than decorative branding.  \n* No letterhead, logo, watermark, or branded header/footer during AI-assisted production unless explicitly requested by the authorized user or the current applicable approved template/controlling authority explicitly requires that exact official asset for the artifact class and current action.  \n* Functional footer/page numbering MAY be used without activating corporate brand assets.  \n* Tables and callouts are used only where they improve control, comparison, or comprehension.  \n"
+  },
+  {
+   "row": 260,
+   "doc": "LUN-DOC-001",
+   "lines": "431-436",
+   "heading": "14.3 Official Asset Use",
+   "text": "## 14.3 Official Asset Use\n\n* Resolve identity-critical assets through Master Context → Official Corporate Assets → Official Asset Index → exact canonical file path.  \n* Use the exact official asset/template; do not redraw, recreate, trace, approximate, recolor, distort, stylize, imitate, or substitute it.  \n* If an explicitly required asset cannot be resolved/materialized, do not fabricate a replacement; state the limitation and provide a clean neutral draft when appropriate.\n"
+  },
+  {
+   "row": 262,
+   "doc": "LUN-DOC-001",
+   "lines": "442-447",
+   "heading": "15. LANGUAGE & TERMINOLOGY",
+   "text": "# 15\\. LANGUAGE & TERMINOLOGY\n\nAI-facing LUNANET governance is English by default. The Director or an Authorized User may explicitly override that language for a targeted governance artifact or bounded governance scope.  \nGOVERNANCE LANGUAGE \\!= OUTPUT LANGUAGE \\!= HUMAN/OPERATOR COMMUNICATION LANGUAGE \\!= EXECUTABLE TECHNICAL LANGUAGE. Output, deliverable, and human/operator communication language MUST be resolved separately from explicit user instruction and the applicable artifact, consumer, customer, market, product/localization, Legal/contractual, Project, operational, substantive-authority, or other controlling requirement. A human-use artifact is therefore not automatically Bahasa Indonesia, and its language does not change whether the controlling authority is AI Governance.  \nTechnical literals and authoritative technical forms—including commands, code, identifiers, paths, APIs, database/configuration fields, protocols, error strings, control IDs, logs, product names, and official standard names—MUST remain in the form required by the applicable technical authority when translation would reduce precision. Applicable technical execution/communication authority controls human/operator-facing technical language and MUST NOT be overridden by the default AI-governance language. Within each artifact, terminology, capitalization, date/time, number, currency, unit, company/project/product naming, heading/numbering, cross-reference, metadata, and status labels MUST be normalized and consistent.\n"
+  },
+  {
+   "row": 291,
+   "doc": "LUN-DOC-001",
+   "lines": "586-600",
+   "heading": "APPENDIX A — GOVERNANCE DOCUMENT MINIMUM STRUCTURE",
+   "text": "# APPENDIX A — GOVERNANCE DOCUMENT MINIMUM STRUCTURE\n\nThe following is the default semantic baseline. Sections are combined, renamed, or omitted only when their semantic function is not applicable; empty template sections are not required.\n\n1. Document Control / Current Status  \n2. Purpose, Scope & Applicability  \n3. Authority Position / Relationship  \n4. Normative Language / Definitions when needed  \n5. Roles / Responsibilities when needed  \n6. Normative Requirements / Operating Rules  \n7. Evidence / Records / QA / Acceptance controls where applicable  \n8. Exceptions / Conflict / Non-Goals when needed  \n9. Review / Change Control / Lifecycle  \n10. References / Appendices only when materially useful\n"
+  }
+ ]
+}

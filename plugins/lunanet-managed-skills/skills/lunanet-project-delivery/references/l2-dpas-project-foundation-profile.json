@@ -1,0 +1,16 @@
+{
+ "id": "l2-dpas-project-foundation-profile",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DPAS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 445,
+   "doc": "LUN-DPAS-001",
+   "lines": "1183-1188",
+   "heading": "APPENDIX K — PROJECT PLATFORM ARCHITECTURE FOUNDATION PROFILE MINIMUM FIELDS",
+   "text": "# APPENDIX K — PROJECT PLATFORM ARCHITECTURE FOUNDATION PROFILE MINIMUM FIELDS\n\nProject ID; Project Blueprint/Project Architecture pointer; Platform/Digital Work Object; DPAS applicability basis; Product Architecture Profile/equivalent identity; system/product boundary; architecture drivers/NFRs; applicable architecture-view dispositions; tenancy/isolation mode; client/channel modes; domain/module/service map; data authority/persistence; identity/authorization; integration/event; runtime/cluster/availability topology; deployment context; resilience/degraded/recovery; observability; external dependencies; evolution/migration; decisions/exceptions/open items; conformance evidence; Project delivery/dependency consequences; exact next architecture resolver/action.  \nWhen materially human-facing Product UI/UX scope exists, the DPAS project-consumption profile or equivalent MUST expose as dependency metadata: Global Product UI/UX applicability disposition; Product/Platform UI/UX Profile/equivalent pointer; Product/Platform UI/UX Foundation/equivalent pointer; where materially applicable under current Product UI/UX authority, Product UI/UX-owned INFMA/equivalent identity/pointer, currentness, Product UI/UX Review/QA state and applicable current Product UI/UX design-control dependency; materially relevant source-owned system capability/function constraint pointer(s); Product UI/UX dependency/readiness state; unresolved blocker where applicable; and revalidation trigger. These fields remain dependency/routing metadata and MUST NOT duplicate or originate Product UI/UX substantive design, navigation structure, human-facing functional mapping or authoritative function truth.  \nThe Project profile MUST reference DPAS and MUST NOT create a competing Project-local platform architecture standard.\n"
+  }
+ ]
+}

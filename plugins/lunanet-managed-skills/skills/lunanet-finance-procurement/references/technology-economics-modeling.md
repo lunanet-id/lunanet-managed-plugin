@@ -49,6 +49,13 @@ Where inputs support them, calculate discounted cash flows and NPV; use IRR with
 
 Return comparable financial results, sensitivities, funding/cash implications and a recommended financial position. The authorized budget owner (determined by the governing authority; the Director where so reserved) selects and authorizes investment; Solution/Engineering retain technical choice and delivery controls retain timing truth. Advanced appraisal is not required for routine transactions. Preserve accepted-outcome and service lifecycle economics, and distinguish analysis from approved budget, expenditure and actual savings.
 
+## Electricity cost of a POP or data center
+
+1. Split the bill into its components, such as energy, capacity or demand, penalties, taxes and levies.
+2. Find what causes the peak load, using load data with Engineering, before choosing a saving.
+3. Compare the options on the component they actually change. Less energy use does not lower a charge that follows the peak or the contracted capacity.
+4. Check the tariff at the applicable official PLN source and record its date. Do not use a tariff, target or market figure from another country.
+
 ## Asset lifecycle economics
 
 Use for acquisition, capitalization, depreciation, refresh, life extension, impairment and disposal of technology assets, including customer-premises equipment (CPE/ONT/router) and network elements (OLT, routers, switches). Consume asset register, quantities, condition and refresh plans from Solution/Engineering and Document & Operations; accounting and tax treatment follow the current authority. Do not embed capitalization thresholds, useful lives, fiscal asset groups or depreciation rates.

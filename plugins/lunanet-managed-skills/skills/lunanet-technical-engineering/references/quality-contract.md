@@ -70,6 +70,8 @@ Review, technical validation, Engineering Domain QA, human approval, user/busine
 
 Material QA output includes Review Scope; Baseline/Current State; Change/Actual Result or assessed target; Finding; Recommendation/Challenge; Required Adjustment; Residual Concern; Evidence Basis; QA Disposition. Generic reasonless `PASS` is incomplete. `INSUFFICIENT EVIDENCE != PASS`.
 
+Report the §13 disposition and the impact level (LUN-AI-001 §4.3); see LUN-SKG-COL-001.
+
 ## Six simultaneous target conditions
 1. Existing Capability & Professional-Method Conservation
 2. Professional Principal / Super-Senior Depth
@@ -95,3 +97,7 @@ Report the independent conditions explicitly when required: `LEVEL-1 OPTIMIZATIO
 
 ## Affected-scope remediation
 If Strict PRE finds an implementation defect while the approved candidate remains correct, remediate only the affected built-source scope within authorization, then fresh-read and re-run affected Review/QA plus proven dependencies. If the candidate itself is incomplete or wrong, stop implementation progression and return the matter to the governed candidate-revision/approval path. Do not hide a candidate defect in implementation.
+
+## Former Level-2 text (unapproved as a Skill method)
+Load `references/l2-cds-quality-handoff.json` when a technical capability is handed to a human for testing or verification.
+Load `references/l2-ctw-regression-classes.json` when checking technical work controls for regression.

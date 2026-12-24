@@ -13,3 +13,8 @@ Preserve revision history and exact pinned/signed/frozen evidence; never rewrite
 ## Sustainable control and anti-artifact inflation
 Reuse current canonical registers, indexes and control artifacts when they remain fit. Create a new control artifact only when it adds material retrieval, audit, handover, lifecycle or evidence value. Preserve one authoritative current identity where possible; derivatives/snapshots/evidence copies must have an explicit role and relationship. Efficiency never authorizes deletion, renaming, consolidation or relocation that weakens lineage, recovery, approval evidence or required records semantics.
 
+## One owner document per fact
+Each fact has one document that owns it; other documents link to it instead of repeating it. Keep four kinds of content apart: rules, maps (where things are), current status and history. When the same fact stands in two places, name the owner document and replace the copy with a link through the authorized change.
+
+## Decision record content
+A decision record contains the context, the options that were rejected with the reason for each, and the consequences of the choice. Location and format follow the current Vault and Plane rules; do not open a new decision folder. Add only the parts that the current record schema does not have yet.

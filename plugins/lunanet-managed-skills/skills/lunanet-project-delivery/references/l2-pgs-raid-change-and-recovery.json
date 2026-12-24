@@ -1,0 +1,16 @@
+{
+ "id": "l2-pgs-raid-change-and-recovery",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 1075,
+   "doc": "LUN-PGS-001",
+   "lines": "1585-1594",
+   "heading": "21.7 Delay, Recovery and Targeted Reopening",
+   "text": "## **21.7 Delay, Recovery and Targeted Reopening**\n\nWhere material, Project control MUST assess delay/variance, affected milestones/dependencies, forecast impact and realistic recovery options. Specialist root cause remains with the applicable domain owner.\n\nDEFECT FINDING != PROJECT RESTART. Only affected scope SHOULD reopen unless broader invalidation is demonstrated.\n\nA material Project change MUST reopen DPWS/DPAS only where the change materially invalidates their affected scope or proven dependencies. NEW PROJECT CHANGE != FULL PRODUCT/PLATFORM RE-FOUNDATION. Still-valid DPWS/DPAS foundation state MUST be reused.\n\nA material change to a registered provider/counterpart Project baseline, capability, interface, Foundation, authority-bound integration or implementation constraint MUST trigger affected-scope impact assessment in every materially dependent Project relationship. Reopen only the proven affected relationship, local QA2/QA3/PRE scope and proven dependencies. PROVIDER/COUNTERPART CHANGE != AUTOMATIC CONSUMER PROJECT RESTART. RELATED-PROJECT CHANGE != AUTOMATIC FULL ECOSYSTEM RE-ASSURANCE. Still-valid unaffected Project, Professional and actual-state evidence MUST be preserved.\n"
+  }
+ ]
+}

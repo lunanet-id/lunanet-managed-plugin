@@ -31,5 +31,24 @@ Do not mechanically apply one platform's troubleshooting model to another.
 ## Network management safety
 Before material routing/firewall/network change, establish management path, return path, out-of-band/recovery path where applicable, blast radius and exact interface/resource target. Preserve current management access unless the approved change intentionally modifies it. Configuration commit success does not prove traffic, return-path, policy or active-device behavior.
 
+## Check before applying a configuration
+
+Vendor-neutral; take the syntax from the current reference of the platform (RouterOS: `routeros.md`).
+
+Before a configuration is applied, check the candidate together with the running configuration for:
+- commands that remove, reset, restart or cut management access;
+- the same address on more than one interface or device;
+- subnets that overlap where they must not;
+- references to a filter, address list, interface or profile that does not exist.
+
+Resolve each hit, or record why it is intended, before applying.
+
+## Interface error method
+
+1. Record the counters at both ends of the link, with the time. Do not clear a counter before it is recorded.
+2. Wait for a stated interval under normal traffic.
+3. Read both ends again and compare the increase, not the total. A large old total can belong to a past event.
+4. Use the direction and type of the increasing errors to choose the next physical, duplex or optical check.
+
 ## Wireless / RF method
 Distinguish coverage, capacity, interference, channel plan, client capability, roaming, backhaul, antenna pattern/polarization, regulatory constraints and physical mounting/environment. Nominal transmit power or radius estimate is not RF acceptance.

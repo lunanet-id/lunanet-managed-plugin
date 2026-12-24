@@ -1,0 +1,23 @@
+{
+ "id": "l2-eng-app-api-integration",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PRC-001.md"
+ ],
+ "sections": [
+  {
+   "row": 1169,
+   "doc": "LUN-PRC-001",
+   "lines": "92-100",
+   "heading": "7. NETWORK / API EFFICIENCY",
+   "text": "# 7\\. NETWORK / API EFFICIENCY\n\nPRC-NET-001 — Avoid unnecessary round trips dan duplicated external API calls.  \nPRC-NET-002 — Payload size dan field selection disesuaikan need; over-fetching high-volume data dihindari.  \nPRC-NET-003 — Compression MAY digunakan when materially beneficial dengan mempertimbangkan content type, payload size, CPU cost, latency, already-compressed formats, streaming behavior, protocol support, security implications, dan intermediary compatibility. Compression MUST NOT diasumsikan selalu beneficial atau diterapkan secara blanket tanpa applicability.  \nPRC-NET-004 — Connection pooling/keepalive/reuse mengikuti supported stack dan tidak menyebabkan stale/unsafe state.  \nPRC-NET-005 — Timeout/retry tidak dijadikan performance workaround; failure behavior mengikuti API/Reliability controls.  \nPRC-NET-006 — Payload serialization/encoding efficiency SHOULD be considered when payload size, encode/decode cost, transfer latency, or processing overhead is a demonstrated material contributor. Optimization MUST preserve contract semantics, compatibility, observability, and security; protocol/schema compatibility remains governed by applicable API/integration authority.\n"
+  },
+  {
+   "row": 1170,
+   "doc": "LUN-PRC-001",
+   "lines": "101-108",
+   "heading": "8. ASYNC / BATCHING / CONCURRENCY",
+   "text": "# 8\\. ASYNC / BATCHING / CONCURRENCY\n\nPRC-ASY-001 — Long-running/non-interactive/retryable operations MAY dipindahkan async bila meningkatkan responsiveness/reliability tanpa membuat complexity berlebihan.  \nPRC-ASY-002 — Batching digunakan jika mengurangi network/DB overhead dan duplicate risk dengan tetap menjaga error isolation.  \nPRC-ASY-003 — Concurrency dibatasi berdasarkan resource/dependency capacity; unlimited parallelism dilarang pada material path.  \nPRC-ASY-004 — Background job mempunyai idempotency, timeout, retry, terminal failure, observability sesuai impact.  \nPRC-ASY-005 — Message broker/distributed queue tidak diperkenalkan hanya untuk “future scale” jika simpler mechanism sufficient.\n"
+  }
+ ]
+}

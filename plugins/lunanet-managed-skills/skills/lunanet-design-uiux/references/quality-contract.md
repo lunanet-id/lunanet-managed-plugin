@@ -23,6 +23,8 @@ Every QA record states:
 - Level-1 Optimization result;
 - disposition: PASS; PASS WITH FINDINGS; REQUIRES REVISION; BLOCKED — INSUFFICIENT EVIDENCE; or NOT APPLICABLE.
 
+Report the QA disposition and the impact level (NON-PASS or BLOCKER) as the current collaboration authority requires.
+
 Candidate PRE assesses actual candidate/source. POST assesses actual installed runtime and observed behavior. FINAL assesses complete synchronized actual state. No prior-stage PASS proxies a later-stage PASS.
 
 ## No-proxy / approval boundary

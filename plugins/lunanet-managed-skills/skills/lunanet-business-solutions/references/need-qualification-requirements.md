@@ -40,3 +40,16 @@ Check requirement consistency, feasibility, dependencies, measurable acceptance,
 
 ## 6. Acceptance basis
 Define what evidence would prove the target requirement satisfied at appropriate stage. Keep solution acceptance intent separate from downstream implementation validation and business/UAT acceptance.
+
+### Form of an acceptance criterion
+Write each material criterion with: starting condition; trigger; visible result; effect that must not occur; and how it is proven. A criterion without a way to prove it is not testable yet.
+
+## 7. Implied constraints before design
+Before design, write down what people usually leave unsaid:
+- rules that always hold;
+- the states and the changes allowed between them;
+- the owner of each data item;
+- the behavior on failure;
+- what will not be done.
+
+Mark each item as a fixed rule, a preference or undecided. An undecided item that affects the design goes to its decision owner; do not design it as if it were decided.

@@ -6,6 +6,10 @@ Use `Issue -> Exposure -> Preferred LUNANET Position -> Acceptable Fallback -> R
 
 Legal review does not create Commercial commitment, pricing authority, signature, or final execution approval.
 
+## Counterparty draft and internal notes
+
+Keep the draft for the other party in a separate file from internal notes on margin, fallback, red line and negotiation strategy. Before release, check the text, comments, tracked changes, hidden content and file properties of the draft for internal notes. Sending needs its own authorization.
+
 ## Technology transaction structuring and legal due diligence
 
 Use when a material technology transaction requires allocation or transfer of rights, assets and obligations, including joint development, OEM/white-label distribution, licensing/sublicensing or acquisition. Establish the actual parties, objective, jurisdiction, asset/service scope, proposed rights and authoritative transaction inputs before selecting a structure.

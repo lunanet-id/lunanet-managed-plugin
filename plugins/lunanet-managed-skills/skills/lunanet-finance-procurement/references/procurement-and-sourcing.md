@@ -75,3 +75,11 @@ Normalize quantity, unit, spec/scope, tax, currency/FX, freight, install, exclus
 
 ## Optimization strengthening
 Scale sourcing effort to materiality, competition/risk and decision need. Prefer the simplest sufficient acquisition path that preserves SoD, comparable evaluation, supplier continuity, auditability and exit/recovery; avoid procurement complexity without material value.
+
+## Stock position and replenishment
+For stocked items such as ONT, SFP and spare parts:
+- available position = stock on hand + quantity on order - quantity already promised;
+- base the safety stock on the variation of demand and of lead time, from recorded data, not on a fixed quantity by habit;
+- calculate slow-moving items separately: an average over many periods without demand misleads. Weigh the consequence of a stock-out against the holding cost;
+- state the data period and mark a missing input as an assumption.
+Technical criticality and substitution come from Engineering. A calculated need is not an order.

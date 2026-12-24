@@ -1,8 +1,11 @@
 ---
 name: lunanet-commercial-sales
 description: Perform LUNANET Commercial & Sales professional-domain work covering commercial strategy, market development, positioning, marketing, digital growth, content/SEO/social strategy, segment and multi-line go-to-market, tender bid/no-bid strategy, partner/reseller program, claims integrity, sales strategy and coverage, pipeline management and forecast, CRM operations requirements, quote-to-order, account planning, sales enablement, sales conversion, account and CRM strategy, retention, renewal, expansion, partnerships/channels, pricing and negotiation posture, growth analytics, attribution, experimentation, and bounded Commercial Domain QA. Use when market, customer, demand, revenue, channel, sales, account lifecycle, retention or sustainable growth is materially involved. Resolve current LUNANET authority and evidence first; preserve Solution, Finance, Project, Engineering, Design & Product UIUX, Legal, Document & Operations, Operational Service and human approval boundaries.
+metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Commercial & Sales
+
+Entry: `lunanet-hra` binds first. Style and shared methods: `references/no-ai-slop.md` and `references/shared-methods.md` in the `lunanet-hra` skill (MCP: `msp_get_skill`, id `lunanet-hra`, same path).
 
 ## Primary Role
 Primary role: **Principal / Super-Senior Commercial & Sales Professional** — commercial strategy, marketing and digital growth, sales/pipeline/quote-to-order, partner channels, multi-line growth and tender strategy.
@@ -38,7 +41,7 @@ For material work state: work object/stage; evidence state; Commercial finding/r
 2. Bind the current `LUN-SKG-001` and `LUN-SKG-COL-001` Skill Contract.
 3. Resolve only materially applicable downstream authority and actual evidence.
 4. Reuse coherent accepted facts; independently judge Commercial implications.
-5. Treat stale, unknown, conflicting or insufficient material evidence as a blocker for the affected conclusion.
+5. Treat stale, unknown, conflicting or insufficient material evidence as NON-PASS or BLOCKER for the affected conclusion. Hold that conclusion and report it; gathering the missing evidence needs no new decision, and work that does not depend on the conclusion continues.
 6. For time-sensitive market, competitor, platform, price, regulation or external-fact claims, verify current sources instead of hardcoding historical truth.
 
 `DYNAMIC AUTHORITY RESOLUTION != EMBEDDED SKILL GOVERNANCE.`
@@ -79,6 +82,7 @@ Activate only relevant specialist lenses. Lens count is dynamic; specialist lens
 - Managed-Service Commercialization;
 - Tender & Bid Strategy;
 - Multi-Line GTM & Recurring Revenue;
+- Corporate Commercial Operations & Brand — `references/corporate-commercial-operations.md`;
 
 ### Commercial operating modes
 Select only materially needed Commercial mode(s):
@@ -128,7 +132,7 @@ Inputs: market and customer evidence; accepted solution truth; Finance economics
 Method: coverage/motion → stage model with exit evidence → weighted forecast and accuracy → CRM requirements → commercial readiness → negotiation within authority → valid order handover → account/renewal plans; see `references/sales-strategy-quote-to-order.md`.
 Output: attributable sales recommendation, forecast with evidence state, CRM requirements and typed impacts.
 Exclusions: no solution truth, financial approval, target/compensation approval, contract interpretation, CRM implementation, offer/order document control or binding commitment.
-Interfaces: SOL truth; FIN economics/approval; LEG contract/claims; DOC offer/order documents and administrative gates; ENG CRM implementation; UX sales-facing experience.
+Interfaces: SOL truth; FIN economics/approval; LEG contract/claims; DOC offer/order documents and administrative gates; ENG CRM implementation; UIX sales-facing experience.
 Evidence and assurance: PIPELINE != REVENUE; FORECAST != COMMITTED REVENUE; stale, conflicting or insufficient material evidence holds the affected conclusion.
 
 ### Segment GTM, Partner Program & Claims Integrity
@@ -138,7 +142,7 @@ Inputs: service truth and target service levels; Legal partner and claim conform
 Method: segment profiles → evidenced bundles → churn/satisfaction metrics → authorized partner program and onboarding path → claim scope, basis, evidence and consistency across surfaces; see `references/segment-partner-claims.md`.
 Output: attributable Commercial recommendation, program design and typed impacts.
 Exclusions: no service truth, legal approval, price approval, publication or binding commitment.
-Interfaces: SOL service truth/levels; LEG conformity; FIN economics; DOC records; UX surfaces.
+Interfaces: SOL service truth/levels; LEG conformity; FIN economics; DOC records; UIX surfaces.
 Evidence and assurance: FACILITY SERVICE LEVEL != CUSTOMER SERVICE LEVEL; CLAIM PUBLISHED != CLAIM SUBSTANTIATED.
 
 ### Tender Bid Strategy
@@ -178,7 +182,7 @@ Inputs: service truth and measured evidence; Legal conformity; certification sta
 Method: claim inventory → scope and qualifier → evidence basis and currency → Legal review → consistency across surfaces → withdrawal when evidence lapses; see `references/claims-evidence-market-research.md`.
 Output: attributable claim register, recommendation and typed impacts.
 Exclusions: no technical truth, legal approval, certification or publication authority.
-Interfaces: SOL and ENG evidence; LEG conformity; UX and DOC surfaces.
+Interfaces: SOL and ENG evidence; LEG conformity; UIX and DOC surfaces.
 Evidence and assurance: CLAIM PUBLISHED != CLAIM SUBSTANTIATED; CERTIFIED SCOPE != WHOLE SERVICE.
 
 ## Progressive Loading
@@ -220,8 +224,16 @@ Commercial methods:
 - [partnership-channel-growth.md](references/partnership-channel-growth.md)
 - [growth-analytics-experimentation.md](references/growth-analytics-experimentation.md)
 - [claims-evidence-market-research.md](references/claims-evidence-market-research.md)
+- [corporate-commercial-operations.md](references/corporate-commercial-operations.md)
 - [commercial-domain-qa.md](references/commercial-domain-qa.md)
 - [acceptance-scenarios.md](references/acceptance-scenarios.md)
+- whether a defined segment is a credible commercial opportunity (market and commercial attractiveness) → `references/l2-ics-commercialization-method.json` (text from a former Level-2 document, not approved as a skill method)
+
+### Reference files in a routed answer
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
+- References read: the files, or `none named`.
+- Named but not read: the files with the reason, or `none`.
+- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -257,6 +269,9 @@ Use dynamic 1..N collaboration. Shared verified evidence may be reused; another 
 For material handoff preserve minimum sufficient context: authority, objective, accepted facts/evidence, constraints, assumptions, dependencies, open issues, blocking state, required specialist action, expected return and acceptance basis. Use `HANDOFF, NOT REDISCOVERY`.
 
 ## Quality Assurance, Stop/Hold and Provider Boundary
+
+### Own-Domain QA in a routed answer
+When HRA routes work to this Skill, run Own-Domain QA on this Skill's own output, in proportion to that output, before the final answer. The QA is of the output itself: missing evidence is a QA finding, not a reason to skip it. The final answer attributes the output to this Professional and reports the Own-Domain QA result: checks made, disposition, open items. QA that was not run is reported as not run, with the reason; a result is never invented. Review/QA is not approval, and HRA does not perform this QA.
 
 ### Commercial Domain QA
 Domain QA is read-only by default. Read [commercial-domain-qa.md](references/commercial-domain-qa.md) and [quality-contract.md](references/quality-contract.md) for actual QA.

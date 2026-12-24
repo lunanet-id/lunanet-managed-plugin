@@ -2,6 +2,8 @@
 
 Map content to a customer decision job: discover problem, understand category, compare, establish proof, qualify fit, overcome objection, initiate inquiry, renew or expand. Define audience, stage, purpose, evidence/claim basis, channel, CTA and downstream handoff.
 
+Start content from real material: a case, a measurement, a customer question or work that was done. One content item carries one claim, with its evidence. A second claim becomes a second item.
+
 Commercial owns search demand/intent, topic/keyword strategy, content SEO, organic acquisition opportunity and commercial SEO performance. Engineering owns technical SEO implementation/release acceptance including crawl/index/render, canonical/robots/noindex, sitemap/redirects, structured data implementation, technical metadata and web performance.
 
 `SEO STRATEGY != TECHNICAL SEO IMPLEMENTATION.`

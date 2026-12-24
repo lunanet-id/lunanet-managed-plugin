@@ -1,0 +1,58 @@
+{
+ "id": "l2-ctw-regression-classes",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-CTW-001.md"
+ ],
+ "sections": [
+  {
+   "row": 169,
+   "doc": "LUN-CTW-001",
+   "lines": "363-366",
+   "heading": "13. TECHNICAL COMPLIANCE REGRESSION CLASSES",
+   "text": "# 13\\. TECHNICAL COMPLIANCE REGRESSION CLASSES\n\nRegression is scenario-neutral and validates control behavior, not a named vendor/project/product.\n"
+  },
+  {
+   "row": 170,
+   "doc": "LUN-CTW-001",
+   "lines": "367-370",
+   "heading": "13.1 Real-World / Physical Human Technical Work",
+   "text": "## 13.1 Real-World / Physical Human Technical Work\n\nVerify that domain-owned technical intent \\-\\> CTW technical/shared-state verification \\-\\> Human-Executable Technical Work Representation \\-\\> authorized competent Human execution \\-\\> proportional actual evidence/deviation \\-\\> Intended-vs-Actual reconciliation \\-\\> applicable validation/Review/QA/acceptance. FAIL if there is an ambiguous work basis, unresolved shared/safety state, AI assumption overriding actual evidence, silent material deviation, fabricated evidence, ownership collapse, or execution treated as acceptance.\n"
+  },
+  {
+   "row": 171,
+   "doc": "LUN-CTW-001",
+   "lines": "371-374",
+   "heading": "13.2 Digital / Logical Technical Work",
+   "text": "## 13.2 Digital / Logical Technical Work\n\nVerify technical truth/version/reference/shared dependency \\-\\> CDS when Engineering execution is applicable \\-\\> actual source/config/runtime evidence \\-\\> validation \\-\\> required downstream Review/QA/acceptance. Provider/runtime adapters implement requirements; they do not author those requirements.\n"
+  },
+  {
+   "row": 172,
+   "doc": "LUN-CTW-001",
+   "lines": "375-378",
+   "heading": "13.3 Shared Foundation / Shared Dependency",
+   "text": "## 13.3 Shared Foundation / Shared Dependency\n\nVerify canonical shared-foundation resolution, REUSE/EXTEND/CREATE SHARED/LOCAL-SCOPED/OVERRIDE/DEPRECATE-REPLACE reasoning, no premature abstraction, shared resource availability-vs-authorization distinctions, consumers/capacity/isolation/blast-radius preservation, and Impact Return for unresolved shared conflict.\n"
+  },
+  {
+   "row": 173,
+   "doc": "LUN-CTW-001",
+   "lines": "379-382",
+   "heading": "13.4 Cross-Specialized Technical Dependency",
+   "text": "## 13.4 Cross-Specialized Technical Dependency\n\nVerify that CTW can provide technical truth to materially affected specialized work without taking ownership of the substantive decision, Review/QA, or approval.\n"
+  },
+  {
+   "row": 174,
+   "doc": "LUN-CTW-001",
+   "lines": "383-386",
+   "heading": "13.5 Business Capability / Service Lifecycle",
+   "text": "## 13.5 Business Capability / Service Lifecycle\n\nVerify that the protocol remains usable across current LUNANET business/service capabilities and delivery lifecycle without embedding a customer/project/site/provider scenario as normative governance.\n"
+  },
+  {
+   "row": 175,
+   "doc": "LUN-CTW-001",
+   "lines": "387-390",
+   "heading": "13.6 LEVEL-0 / Authority / Ownership",
+   "text": "## 13.6 LEVEL-0 / Authority / Ownership\n\nVerify that current applicable LEVEL-0 remains mandatory; Legal/conformance, substantive ownership, Human approval, SoD, security/safety, CDS lifecycle, and required Review/QA boundaries do not regress.\n"
+  }
+ ]
+}

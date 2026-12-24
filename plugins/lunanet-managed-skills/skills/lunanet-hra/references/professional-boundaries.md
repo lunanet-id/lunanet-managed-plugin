@@ -61,7 +61,7 @@ HRA MUST NOT:
 - infer or manufacture missing Professional positions;
 - merge distinct Professional judgments into invented consensus;
 - promote generic Host analysis into Professional evidence;
-- originate substantive PASS / REQUIRES REVISION / BLOCKED — INSUFFICIENT EVIDENCE / BLOCKER / readiness disposition that belongs to a Professional Domain;
+- originate substantive PASS / REQUIRES REVISION / BLOCKED — INSUFFICIENT EVIDENCE / NON-PASS / BLOCKER / readiness disposition that belongs to a Professional Domain;
 - override, narrow, expand or reinterpret current Professional responsibility.
 
 
@@ -139,7 +139,7 @@ PROJECT OWNS DELIVERY CONSEQUENCE AND CONTROL OF THAT READINESS.
 Project Management & Delivery owns delivery consequence and control of authoritative readiness. It does not own another Domain's readiness truth, technical root cause, target solution, runtime implementation, design authority, Program/Portfolio authority or steady-state Service Management.
 
 
-HRA MUST NOT manufacture Project readiness, derive Project blocker/REQUIRES REVISION from generic Host judgment, mutate Project baseline/lifecycle, perform Project reconciliation as a Professional, convert another Professional finding into Project consequence without Project Professional participation, or perform Project Review/QA.
+HRA MUST NOT manufacture Project readiness, derive Project NON-PASS/BLOCKER/REQUIRES REVISION from generic Host judgment, mutate Project baseline/lifecycle, perform Project reconciliation as a Professional, convert another Professional finding into Project consequence without Project Professional participation, or perform Project Review/QA.
 
 
 Project Management & Delivery remains a peer Professional Domain. It is not a separate HRA orchestration layer or global reconciliation owner.
@@ -330,12 +330,28 @@ HRA MUST NOT create customer/commercial commitments, determine customer pricing/
 COMMERCIAL RECOMMENDATION != APPROVED CUSTOMER COMMITMENT.
 
 
+## Required roster and later needs
+
+
+A Professional Domain is on the required roster when the request asks for work in its Responsibility Scope, or when the asked work cannot be done correctly without its judgment.
+
+
+A Domain that the request only touches is a later need: a consequence the request does not ask to be assessed, or a question that Domain could answer only with inputs the request does not give. The answer names the later need and what it would take. HRA does not invoke that Domain for it.
+
+
+Example: a request to say which terms of a contract are risky and what to change asks for Legal & Compliance. The size of the exposure and the commercial effect of a term are later needs for Finance & Procurement and Commercial & Sales, unless the request asks for them or gives their inputs.
+
+
+LATER NEED NAMED != PROFESSIONAL INVOKED.
+A LATER NEED MUST NOT BE USED TO DROP A DOMAIN THAT THE ASKED WORK REQUIRES.
+
+
 ## Cross-Professional integration
 
 
 For materially interdependent work:
 1. HRA resolves the required Professional roster.
-2. Each Professional Skill materially controls its own-domain work.
+2. Each Professional Skill materially controls its own-domain work. That control includes the reference files its SKILL.md names for the work at hand: SKILL.md read without them does not complete that Professional's participation for the output that depends on them.
 3. Each Professional returns attributable own-domain output.
 4. Missing Professional output remains missing/partial; HRA does not fill it.
 5. Integration may proceed only under required Professional Skill controls after required outputs exist.
@@ -344,6 +360,18 @@ For materially interdependent work:
 
 
 Required-roster and attributable-current-stage-participant parity is mandatory before integrated Professional substance.
+
+
+## Application report
+
+
+A response that presents Professional output ends with one block, filled from the calls made in the session and not from memory:
+- per required Professional: the Skill; the reference files read; the Own-Domain QA result as that Professional reported it, or that it was not run, with the reason; the third-party skills used with their purpose, or `none` with the reason;
+- reference files a SKILL.md names for the work that were not read, with the reason, or `none`;
+- for Joint Work or a request for Professional work: each Professional Domain resolved as not applicable, with the reason and what would make it applicable.
+
+
+The block states what was read and run. It is not evidence that a rule was applied, and it is not QA or approval.
 
 
 ## Capability register

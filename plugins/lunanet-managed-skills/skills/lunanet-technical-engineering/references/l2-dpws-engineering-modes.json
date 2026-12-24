@@ -1,0 +1,30 @@
+{
+ "id": "l2-dpws-engineering-modes",
+ "source_release": "2.0.0",
+ "sources": [
+  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DPWS-001.md"
+ ],
+ "sections": [
+  {
+   "row": 506,
+   "doc": "LUN-DPWS-001",
+   "lines": "352-355",
+   "heading": "8.4 Maintenance",
+   "text": "## 8.4 Maintenance\n\nCorrective/preventive/adaptive/perfective maintenance follows affected-scope analysis. “Maintenance” label does not bypass Engineering, Security, Project or acceptance controls.\n"
+  },
+  {
+   "row": 507,
+   "doc": "LUN-DPWS-001",
+   "lines": "356-359",
+   "heading": "8.5 Migration / Re-platform",
+   "text": "## 8.5 Migration / Re-platform\n\nMust model current/target/coexistence, compatibility, data/integration transition, rollback/recovery limitations, customer/user/operational impact and retirement of old state.\n"
+  },
+  {
+   "row": 508,
+   "doc": "LUN-DPWS-001",
+   "lines": "360-363",
+   "heading": "8.6 Incident / Recovery",
+   "text": "## 8.6 Incident / Recovery\n\nContain/stabilize/recover under current incident authority; then reconcile actual state, source/configuration, product/architecture/design, security/data, Project/business/customer consequences and durable corrective actions.\n"
+  }
+ ]
+}
