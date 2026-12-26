@@ -6,7 +6,7 @@ Classify each material claim as supported current fact, approved internal fact, 
 
 For external claims capture source authority, publication/currentness date when material, exact supported proposition, scope/geography/product/version limitations and contradiction state. Prefer primary/authoritative sources for specifications, official pricing, regulatory status, certifications and company/service claims.
 
-Do not invent or overstate superiority, customers, partners, certifications, SLA, coverage, product capability, privacy/security, legal compliance, current platform algorithm or market fact.
+Do not invent or overstate superiority, customers, partners, certifications, SLA, coverage, product capability, privacy/security, legal compliance, current platform algorithm or market fact. Do not state guaranteed secure, fully compliant or certified unless current evidence supports the exact statement. Do not overstate AI capability, accuracy, autonomy, safety or privacy.
 
 Legal owns legal/advertising/privacy/consent/competition interpretation; Solution owns technical capability truth; Finance owns authoritative corporate economics. Stop affected claims when material evidence/applicability is unresolved.
 

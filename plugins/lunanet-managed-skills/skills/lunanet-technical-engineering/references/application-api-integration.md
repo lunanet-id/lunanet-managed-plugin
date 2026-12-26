@@ -67,11 +67,8 @@ Use only applicable checks:
 - release/deployment identity and active runtime verification.
 
 
-## Expanded application depth
+## Application depth
 Cover frontend/backend/services/domain logic, distributed systems, asynchronous workers, caches, events and concurrency. Treat API schemas/contracts/version/error semantics, timeout/retry/backoff/idempotency, webhook authenticity/replay, messaging delivery and producer/consumer failure isolation as explicit engineering contracts.
-
-## SDK as product interface
-SDKs are developer-facing products/interfaces: preserve usability, compatibility, versioning, error semantics, documentation/examples and release discipline where material.
 
 ## One contract per API
 
@@ -89,5 +86,5 @@ SDKs are developer-facing products/interfaces: preserve usability, compatibility
 - Pin packages to a reviewed version and images to a reviewed digest. A floating version is a finding.
 - During a review, read the commands in a server configuration; do not run them.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-eng-app-api-integration.json` when network or API efficiency, async, batching or concurrency is material.

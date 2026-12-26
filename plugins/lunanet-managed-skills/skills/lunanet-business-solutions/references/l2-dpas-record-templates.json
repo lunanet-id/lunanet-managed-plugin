@@ -1,91 +1,51 @@
 {
  "id": "l2-dpas-record-templates",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DPAS-001.md"
- ],
  "sections": [
   {
-   "row": 409,
-   "doc": "LUN-DPAS-001",
-   "lines": "857-860",
    "heading": "23.7 QA Control Assurance Evidence Contract",
    "text": "## 23.7 QA Control Assurance Evidence Contract\n\nFor a material architecture assurance object, record proportionally: QA Assurance Record ID; Product/Architecture Object; Product Architecture Profile/equivalent identity; exact revision/state; applicable DPAS control family/Control ID; driver/requirement/source authority; quality attribute/invariant/acceptance basis; responsible Professional/authority; selected architecture decision/response; implementation dependency; Quality Control/verification point; Review/own-domain QA point; evidence pointer/currentness; expected result and actual result where applicable; finding/severity/blocking state; remediation/corrective action; readback/reconciliation; re-review/re-QA evidence; IES preservation; applicable Level-1 Optimization Assurance; conformance outcome; approval/authorization/acceptance state; residual concern; exact next resolver/action; revalidation trigger.\n"
   },
   {
-   "row": 434,
-   "doc": "LUN-DPAS-001",
-   "lines": "989-1008",
    "heading": "APPENDIX A — DOMAIN SCOPE & AUTHORITY MATRIX MINIMUM FIELDS",
    "text": "# APPENDIX A — DOMAIN SCOPE & AUTHORITY MATRIX MINIMUM FIELDS\n\nDomain / Object  \nBusiness Meaning  \nOwning Bounded Context  \nownership\\_scope  \nvisibility\\_scope  \noperating\\_scope  \nAuthority / Source of Truth  \nrelationship\\_scope  \nlifecycle\\_scope  \nReporting / Accounting Scope where applicable  \nProvenance  \nInheritance / Default / Override  \nCross-Scope Behavior  \nPropagation / Federation / Synchronization  \nRetention / Recovery Implication  \nAuthorization Boundary  \nEvidence / Decision Reference\n"
   },
   {
-   "row": 435,
-   "doc": "LUN-DPAS-001",
-   "lines": "1009-1024",
    "heading": "APPENDIX B — IDENTITY / RELATIONSHIP LINKAGE MODEL MINIMUM FIELDS",
    "text": "# APPENDIX B — IDENTITY / RELATIONSHIP LINKAGE MODEL MINIMUM FIELDS\n\nSubject Type  \nSubject Identity / Identifier Authority  \nLocal Domain Identity  \nAuthoritative Profile(s)  \nTenant/Site/Relationship-Specific Record(s)  \nRelationship / Assignment Types  \nMatching / Linking Authority  \nShared/Federated Option  \nMerge Prohibition / Merge Conditions  \nVisibility / Cross-Scope Projection  \nPrivacy / Legal Conditions  \nUnlink / Recovery / Conflict Behavior  \nEvidence / Decision Reference\n"
   },
   {
-   "row": 436,
-   "doc": "LUN-DPAS-001",
-   "lines": "1025-1046",
    "heading": "APPENDIX C — ARCHITECTURE DECISION RECORD MINIMUM FIELDS",
    "text": "# APPENDIX C — ARCHITECTURE DECISION RECORD MINIMUM FIELDS\n\nDecision ID  \nTitle / Problem  \nAffected Product / Scope  \nCurrent Baseline  \nVerified Drivers / Requirements  \nConstraints / Assumptions / Unknowns  \nOptions Considered  \nSelected Option  \nRationale  \nTrade-Offs  \nDomain / Data / Security / Privacy Impact  \nScale / Reliability / Operability / Recovery Impact  \nEconomic / Vendor / Legal / Commercial Inputs where material  \nMigration / Compatibility Consequence  \nDecision Authority / Approval State  \nImplementation Dependency  \nEvidence  \nReview / Expiry Trigger  \nStatus: PROPOSED / ACCEPTED / SUPERSEDED / WITHDRAWN\n"
   },
   {
-   "row": 438,
-   "doc": "LUN-DPAS-001",
-   "lines": "1081-1104",
    "heading": "APPENDIX E — ARCHITECTURE CONFORMANCE RECORD MINIMUM FIELDS",
    "text": "# APPENDIX E — ARCHITECTURE CONFORMANCE RECORD MINIMUM FIELDS\n\nConformance ID  \nProduct / Architecture Object  \nExact Architecture/Profile Revision or Evidence Set  \nDPAS Version/Baseline  \nAssessed Scope  \nApplicable Control Families  \nN/A with Basis  \nMaterial Findings  \nCross-Domain Impacts  \nExceptions  \nEvidence Pointers  \nProfessional Review/QA Pointers  \nConformance Outcome  \nBlocking Scope  \nRequired Remediation / Next Decision  \nAssessment Date / Currentness Trigger  \nQA Control Assurance State  \nImportant / Essential / Sustainability Preservation Disposition  \nLevel-1 Optimization Assurance Disposition where applicable  \nActual-State Readback / Reconciliation Evidence where applicable  \nRe-Review / Re-QA Evidence after remediation where applicable\n"
   },
   {
-   "row": 439,
-   "doc": "LUN-DPAS-001",
-   "lines": "1105-1120",
    "heading": "APPENDIX F — FAILURE / DEGRADE / RECOVERY MATRIX MINIMUM FIELDS",
    "text": "# APPENDIX F — FAILURE / DEGRADE / RECOVERY MATRIX MINIMUM FIELDS\n\nCapability / Dependency  \nFailure Mode  \nAffected Scope / Failure Domain  \nDetection Signal  \nFail Closed / Fail Open / Degrade / Queue / Retry / Fallback / Manual Recovery  \nData/Transaction Consequence  \nSecurity/Privacy Consequence  \nCustomer/User Consequence  \nRecovery Mechanism  \nReconciliation Needed  \nRPO/RTO / Priority Source if applicable  \nOwner / Authority  \nEvidence / Test Pointer\n"
   },
   {
-   "row": 440,
-   "doc": "LUN-DPAS-001",
-   "lines": "1121-1140",
    "heading": "APPENDIX G — INTEGRATION CONTRACT ARCHITECTURE MINIMUM FIELDS",
    "text": "# APPENDIX G — INTEGRATION CONTRACT ARCHITECTURE MINIMUM FIELDS\n\nIntegration ID  \nProducer / Consumer  \nBusiness / Technical Purpose  \nAuthority / Source of Truth  \nProtocol/Pattern at target level  \nSync / Async  \nData Scope / Classification  \nIdentity / Trust Context  \nContract / Schema / Version Pointer  \nRetry / Idempotency / Duplicate Behavior  \nOrdering / Consistency  \nFailure / Terminal State  \nReconciliation  \nObservability / Correlation  \nProvider / Dependency / Exit Consequence  \nOwner  \nAcceptance / Evidence\n"
   },
   {
-   "row": 441,
-   "doc": "LUN-DPAS-001",
-   "lines": "1141-1160",
    "heading": "APPENDIX H — MIGRATION / EVOLUTION ARCHITECTURE MINIMUM FIELDS",
    "text": "# APPENDIX H — MIGRATION / EVOLUTION ARCHITECTURE MINIMUM FIELDS\n\nMigration ID  \nCurrent State  \nTarget State  \nDrivers  \nAffected Domains / Scopes  \nCompatibility / Coexistence Window  \nData Migration / Authority  \nIntegration Consumer Transition  \nIdentity / Authorization Impact  \nDeployment / Cutover Intent  \nRollback / Recovery Limitation  \nReconciliation  \nCustomer/User/Operational Impact  \nProvider/Vendor Impact  \nAcceptance Evidence  \nRetirement of Old State  \nDecision / Owner\n"
   },
   {
-   "row": 442,
-   "doc": "LUN-DPAS-001",
-   "lines": "1161-1176",
    "heading": "APPENDIX I — NFR / CAPACITY BASIS MINIMUM FIELDS",
    "text": "# APPENDIX I — NFR / CAPACITY BASIS MINIMUM FIELDS\n\nNFR ID  \nRequirement / Driver  \nSource / Authority  \nMetric / Unit  \nCurrent / Forecast Basis  \nAssumptions  \nPeak / Burst / Growth Model where material  \nHeadroom / Safety Basis  \nAffected Architecture Component  \nDesign Response  \nAcceptance / Measurement Method  \nEvidence / Currentness  \nUnknown / Risk\n"
   },
   {
-   "row": 443,
-   "doc": "LUN-DPAS-001",
-   "lines": "1177-1180",
    "heading": "APPENDIX J — ARCHITECTURE CONTROL-FAMILY DISPOSITION MATRIX MINIMUM FIELDS",
    "text": "# APPENDIX J — ARCHITECTURE CONTROL-FAMILY DISPOSITION MATRIX MINIMUM FIELDS\n\nArchitecture Object/Profile; Control Family; Applicability Disposition \\[REQUIRED/APPLICABLE \\| N/A WITH BASIS \\| UNKNOWN/BLOCKED \\| APPROVED EXCEPTION\\]; Driver/Requirement Source; Current Decision; Selected Mode/Pattern; Alternative(s) where material; Owner/Authority; Evidence; Dependencies; Unresolved Item; Conformance State; Project/DPWS Impact; Exact Next Resolver/Action; Revalidation Trigger.\n"
   },
   {
-   "row": 447,
-   "doc": "LUN-DPAS-001",
-   "lines": "1191-1196",
    "heading": "APPENDIX L — GLOBAL-AI ARCHITECTURE CONSUMPTION CONTRACT",
    "text": "# APPENDIX L — GLOBAL-AI ARCHITECTURE CONSUMPTION CONTRACT\n\nRequired Inputs: exact architecture object/profile; current authority; verified drivers/requirements; current/target architecture state; current architecture decisions; applicable control-family dispositions; evidence/currentness; Project/Product context; exceptions; unresolved items.  \nRequired Output: applicable control families; explicit N/A basis; unknown/blocking items; required owner/authority; architecture option/decision status; evidence gaps; conformance consequence; affected Project/DPWS/Engineering/UIUX/Legal/Finance/Commercial impacts; exact next resolver/action.  \nGLOBAL-AI / MODEL / AGENT MUST NOT infer tenancy, deployment, HA, cluster, mobile/client channel, data authority, security boundary, scale, RPO/RTO, provider, approval or conformance state from absence of evidence. Required unknowns remain UNKNOWN/BLOCKED for affected dependent scope.\n"
   },
   {
-   "row": 450,
-   "doc": "LUN-DPAS-001",
-   "lines": "1206-1253",
    "heading": "APPENDIX N — QA CONTROL ASSURANCE RECORD MINIMUM FIELDS",
    "text": "# APPENDIX N — QA CONTROL ASSURANCE RECORD MINIMUM FIELDS\n\nThe QA Control Assurance record uses the minimum fields of LUN-DPWS-001 Appendix J (skill `lunanet-project-delivery`, file `l2-dpws-record-templates.json`, row 562), plus these architecture fields where applicable: architecture driver / requirement / authority source; quality attribute / invariant / acceptance basis; architecture decision / target response; implementation dependency; conformance outcome.  \n\nPRE-IMPLEMENTATION ARCHITECTURE NORMALIZATION (DPAS-PIAF-001..009, DPAS-DBA-001..004) is not repeated here; it stands in vault note `kn-dpas-pre-implementation-framework` at the vault commit in `bundle/l2-vault-pointer.json`.\n"
   }

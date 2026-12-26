@@ -44,6 +44,6 @@ Business/Product authority supplies or decides business objective, product/busin
 Service Management/Operations authority supplies operating constraints, supportability/service-policy requirements, service acceptance or operational-accountability decisions assigned by current authority. Solution uses these as inputs for Service HLD/supportability and returns material service-design impacts. Do not silently convert technical service assumptions into operational policy or binding SLA.
 
 ## Typed impact returns
-Use concise typed returns when another responsibility must decide: `SOLUTION IMPACT`, `REQUIREMENT GAP`, `PROJECT IMPACT`, `ENGINEERING FEASIBILITY / ACTUAL-STATE IMPACT`, `EXPERIENCE REQUIREMENT / UIUX IMPACT`, `FINANCIAL / PROCUREMENT INPUT REQUIRED`, `COMMERCIAL INPUT / COMMITMENT REQUIRED`, `LEGAL / COMPLIANCE REVIEW REQUIRED`, `DOMAIN CONTENT ISSUE / DOMAIN REVIEW REQUIRED`, `BUSINESS / PRODUCT AUTHORITY DECISION REQUIRED`, `SERVICE MANAGEMENT AUTHORITY DECISION REQUIRED`.
+Use concise typed returns when another responsibility must decide: `SOLUTION IMPACT`, `REQUIREMENT GAP`, `PROJECT IMPACT`, `ENGINEERING IMPACT`, `DESIGN IMPACT`, `FINANCE / PROCUREMENT IMPACT`, `COMMERCIAL IMPACT`, `LEGAL / COMPLIANCE IMPACT`, `DOCUMENT / ARTIFACT IMPACT`, `DOMAIN INTERFACE FINDING`, `BUSINESS / PRODUCT AUTHORITY DECISION REQUIRED`, `SERVICE MANAGEMENT AUTHORITY DECISION REQUIRED`, `HR / PEOPLE AUTHORITY DECISION REQUIRED`.
 
 Do not create hierarchy; return only material evidence, affected scope, decision needed, risk/constraint and next action.

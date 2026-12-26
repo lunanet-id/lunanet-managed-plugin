@@ -39,8 +39,8 @@ Internal NOC/NMS scope; Project coordinates delivery. Methods for service-networ
 
 ## 4. Operator annual report: technical evidence assembly
 
-Engineering owns the technical part of the annual ISP report: AS number and IP resources, device data, traffic and bandwidth, negative-content filtering. Project owns coordination and deadline (deadline UNVERIFIED here); Legal owns validity and content; Document & Operations owns registers; the Director operates the reporting portal. Method:
-1. Take the field list from the current reporting form supplied through Project or Legal; do not reconstruct it from memory.
+Engineering fills these parts of the annual operator report (LKO, Laporan Jasa): service commitment and PoP, AS number and IP resources, devices and support systems, traffic and bandwidth, negative-content filtering, network media, and the network data behind the customer part. Project leads the report; the Director submits it in the portal. Method:
+1. Take the field list from the current reporting form supplied through Project; do not reconstruct it from memory.
 2. Map each technical field to its system of record: registry objects and routing tables, device inventory, monitoring and flow data, resolver filtering logs (`references/isp-network.md` sections 1 and 4).
 3. Extract for the reporting period; record query or export identity, source, time and scope.
 4. Reconcile across sources (registry vs announced prefixes, inventory vs monitoring); keep differences explicit.
@@ -68,7 +68,7 @@ Engineering returns implementation and evidence only; the owner keeps the decisi
 
 ## 7. Plugin and MCP terms-of-use gate
 
-The gate is built in the plugin work, not here. Engineering does not design or change it; when asked, it returns technical gate evidence only.
+Engineering does not design or change it; when asked, it returns technical gate evidence only.
 
 ## Exclusions and interfaces
 

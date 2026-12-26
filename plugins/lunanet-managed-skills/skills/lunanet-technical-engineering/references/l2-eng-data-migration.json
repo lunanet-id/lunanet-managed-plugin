@@ -1,22 +1,11 @@
 {
  "id": "l2-eng-data-migration",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-CDS-001.md",
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PRC-001.md"
- ],
  "sections": [
   {
-   "row": 85,
-   "doc": "LUN-CDS-001",
-   "lines": "316-325",
    "heading": "22. DATABASE & MIGRATION SAFETY",
    "text": "# 22\\. DATABASE & MIGRATION SAFETY\n\nCDS-DB-001 — Inspect migration head/schema dan actual database state sebelum migration material.  \nCDS-DB-002 — Migration yang telah menjadi accepted/applied history MUST NOT ditulis ulang in-place sebagai normal corrective method. Prefer forward corrective migration atau new controlled change setelah history established. Perubahan terhadap unapplied/local-only migration MAY dilakukan bila project authority dan actual distribution/apply state membuktikan belum menjadi shared accepted history; recovery exception mengikuti approved database/recovery procedure.  \nCDS-DB-003 — Destructive dan irreversible change diidentifikasi sebelum execution.  \nCDS-DB-004 — Backward compatibility dan expand–migrate–contract dipertimbangkan bila rolling/compatible transition dibutuhkan.  \nCDS-DB-005 — Migration success tidak sama dengan runtime health; post-migration application validation wajib.  \nCDS-DB-006 — Application rollback dan database recovery adalah concern berbeda; rollback limitation harus diketahui sebelum irreversible operation.  \nCDS-DB-007 — Post-Migration State Reconciliation. Setelah migration/apply material, actual database migration head/schema/state MUST diverifikasi terhadap intended target sebelum gate berikutnya dianggap PASS. Sesuai risk dan jenis perubahan, verification dapat mencakup migration head/version, schema object/constraint, material row/count reconciliation, business/data invariant, ownership/permission, atau state lain yang membuktikan apply benar. Exit code sukses dari migration tool saja tidak cukup. Setelah database state reconciled, application/runtime read-write path yang affected tetap harus divalidasi sesuai CDS-DB-005 dan applicable Global Testing authority. Jika actual head/schema/data state berbeda dari intended target atau statusnya uncertain, sequence berhenti sampai state direkonsiliasi. Evidence wajib bounded dan secret-safe.\n"
   },
   {
-   "row": 1167,
-   "doc": "LUN-PRC-001",
-   "lines": "74-82",
    "heading": "5. DATABASE / QUERY OPTIMIZATION",
    "text": "# 5\\. DATABASE / QUERY OPTIMIZATION\n\nPRC-DB-001 — Avoid N+1/repeated query patterns pada high-volume path bila ORM/database access digunakan.  \nPRC-DB-002 — Pagination/streaming/chunking digunakan untuk potentially large data; full unbounded dataset load bukan normal baseline.  \nPRC-DB-003 — Indexing didasarkan actual query/access pattern dan write/storage tradeoff, bukan menambah index ke semua column.  \nPRC-DB-004 — Query plan/profiling digunakan bila DB bottleneck tidak jelas atau query material lambat.  \nPRC-DB-005 — Optimization tidak mengubah transactional/data correctness secara diam-diam.  \nPRC-DB-006 — Aggregation/materialized view/read model MAY digunakan bila demonstrated need dan source-of-truth/rebuild/invalidation clear.\n"
   }

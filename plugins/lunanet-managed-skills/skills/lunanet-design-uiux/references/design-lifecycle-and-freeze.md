@@ -34,7 +34,7 @@ Material structural or compositional design never goes to implementation by gues
 A material Design Record should preserve enough product/experience scope, decision/rationale, structure, exact editable artifact pointers, approval state, acceptance constraints and change lineage to prevent rediscovery by guesswork.
 
 ## Freeze
-Design Freeze means the approved design is the current implementation reference for the frozen scope. It is not Project closure, technical completion or business acceptance. Visible, human-experience implementation in the affected scope waits for explicit artifact approval, recorded by the authorized approver under current Level-1 approval authority with every stated condition met, and an active Freeze (or a recorded valid exception); this never withholds unrelated non-visible engineering whose own prerequisites are met. If an earlier approval cannot be proven or recovered, treat the design as a candidate that needs reconfirmation, never as approved.
+Design Freeze means the approved design is the current implementation reference for the frozen scope. The approver is the user who asks for the work; the request to make, continue or build the design is that approval, recorded without asking again (LUN-APV-001 §9.1). It is not Project closure, technical completion or business acceptance. Visible, human-experience implementation in the affected scope waits for explicit artifact approval, recorded by the authorized approver under current Level-1 approval authority with every stated condition met, and an active Freeze (or a recorded valid exception); this never withholds unrelated non-visible engineering whose own prerequisites are met. If an earlier approval cannot be proven or recovered, treat the design as a candidate that needs reconfirmation, never as approved.
 
 ## Change after Freeze
 For a material requested/required change:
@@ -43,7 +43,7 @@ For a material requested/required change:
 3. resolve new/changed authority and evidence;
 4. revise affected design only if justified;
 5. run affected design QA/usability validation as applicable;
-6. refer the revised design to the authorized approver and hold the dependent work until the approver's decision is recorded;
+6. record the user's request for the change as the reapproval (LUN-APV-001 §9.1); when Design started the change itself, show the revised design to the user first;
 7. issue the revised Freeze only when that recorded decision is an explicit approval of the revised design with every stated condition met. A rejection, a deferral, an approval whose condition is still open, or no decision issues no Freeze: the affected scope stays on hold, a rejection returns the design to step 4, and the earlier Freeze remains the reference for unaffected scope;
 8. return exact implementation constraints to Engineering.
 

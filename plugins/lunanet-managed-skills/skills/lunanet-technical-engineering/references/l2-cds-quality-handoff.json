@@ -1,49 +1,27 @@
 {
  "id": "l2-cds-quality-handoff",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-CDS-001.md"
- ],
  "sections": [
   {
-   "row": 102,
-   "doc": "LUN-CDS-001",
-   "lines": "409-412",
    "heading": "36.1 Human-Verifiable Technical Capability Handoff",
-   "text": "## 36.1 Human-Verifiable Technical Capability Handoff\n\nDefinition and assurance: LUN-DPWS-001 §14.6A. This section holds the Engineering method only.  \n"
+   "text": "## 36.1 Human-Verifiable Technical Capability Handoff\n\nDefinition and assurance: the LUN-DPWS-001 vault notes. This section holds the Engineering method only.  \n"
   },
   {
-   "row": 103,
-   "doc": "LUN-CDS-001",
-   "lines": "413-416",
    "heading": "CDS-HVC-001 — REAL IMPLEMENTATION EVIDENCE",
    "text": "## CDS-HVC-001 — REAL IMPLEMENTATION EVIDENCE\n\nResolve exact authorized source/build, deployed runtime/environment, actual versus simulated integration dependencies, contract trust boundaries and risk-based Engineering technical evidence. Mock/isolated/sandbox/health/source checkpoints must not be presented as active integrated working capability.\n"
   },
   {
-   "row": 104,
-   "doc": "LUN-CDS-001",
-   "lines": "417-420",
    "heading": "CDS-HVC-002 — CONTROLLED HUMAN TEST PATH",
    "text": "## CDS-HVC-002 — CONTROLLED HUMAN TEST PATH\n\nFor user-facing functions requiring human verification, provide a secure authorized way for identified human tester to execute actual working workflow and observe recorded result. For nonvisual system/integration tests, qualified technical human witness/review of reproducible tests MAY satisfy a specifically applicable method. Logs, screenshots or AI-generated summaries do not substitute for required human function execution. No witness, access or demo grants UAT/Director/production authorization; preserve IAM, least privilege, safe data and exposure.\n"
   },
   {
-   "row": 105,
-   "doc": "LUN-CDS-001",
-   "lines": "421-424",
    "heading": "CDS-HVC-003 — TEST CONTRACT / OWN-DOMAIN QA",
    "text": "## CDS-HVC-003 — TEST CONTRACT / OWN-DOMAIN QA\n\nTesting baseline: current CDS §16 (vault note `kn-cds-testing-quality-engineering`) CDS-TST-001..006 and applicable Project/Product/Security/Release authority when no separately approved/current ACTIVE Global Testing & Quality Engineering Standard is deterministically resolvable, per CDS §43 (vault note `kn-cds-companion-standards`). Re-resolve when authority changes. Tests cover applicable function, API/contract, integration, data, authz negative, E2E, recovery/performance; inconclusive/flaky test is not reliable PASS. Human review never replaces independent Engineering/UX/Legal QA.\n"
   },
   {
-   "row": 106,
-   "doc": "LUN-CDS-001",
-   "lines": "425-428",
    "heading": "CDS-HVC-004 — HANDOFF STATUS",
    "text": "## CDS-HVC-004 — HANDOFF STATUS\n\nSeparately record actual technical checkpoint, runtime-eligible human test, human participant/result if performed and User/UAT/Business acceptance status. Technical commit MAY be retained pending User QA under CDS-DOD-002; pending human verification holds only dependent acceptance, not unrelated authorized work.\n"
   },
   {
-   "row": 107,
-   "doc": "LUN-CDS-001",
-   "lines": "429-432",
    "heading": "CDS-HVC-005 — AFFECTED READBACK",
    "text": "## CDS-HVC-005 — AFFECTED READBACK\n\nOn defect/uncertain mutation reconcile exact source/runtime/data/security actual state before action; affected-only remediation/readback/QA/regression preserves still-valid state. Existing bounded execution authorization (CDS-EXEC-020), approval, compound actions, deployment/cutover and recovery rules unchanged.\n"
   }

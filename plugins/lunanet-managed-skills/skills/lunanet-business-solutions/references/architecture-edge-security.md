@@ -8,7 +8,7 @@
 ## 1. AI Architecture
 **Trigger:** AI/ML/Generative AI/Conversational AI capability materially affects target solution.  
 **HLD decisions:** use-case/capability; training/inference direction; provider/model class; data/RAG/search dependencies; model/provider gateway; guardrails; human-in-the-loop/action authorization; observability/evaluation/audit; latency/throughput/compute; MLOps lifecycle; fallback/degraded behavior; security/privacy/isolation.  
-**Adaptive lenses:** activate **RAG Architect** for retrieval-grounded systems and **Agentic System Architect** for tool/action-capable agents. They remain inside AI family 15.  
+**Adaptive lenses:** activate **RAG Architect** for retrieval-grounded systems and **Agentic System Architect** for tool/action-capable agents.  
 **Excludes:** model/runtime configuration, orchestration code, deployment and actual evaluation execution → Engineering.
 
 ## 2. IoT / Edge / OT Architecture

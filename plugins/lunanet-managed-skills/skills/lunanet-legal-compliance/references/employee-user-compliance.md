@@ -38,7 +38,7 @@ An obligation that a Skill proposes outside these articles is not added here; it
 
 ## 3. Evidence of acceptance
 
-- The official acceptance record is kept by each plugin/MCP server in its own acceptance store, append-only (Director decision, 21 December 2026 23:39 WIB). Document & Operations keeps the register of the text (version, SHA-256, pointer to the system record); it does not own the record.
+- The official acceptance record is kept by each plugin/MCP server in its own acceptance store, append-only. Document & Operations keeps the register of the text (version, SHA-256, pointer to the system record); it does not own the record.
 - Legal checks that evidence exists and matches: account identity, time and text version (Art. 8(1)). UTC time, SHA-256 of the accepted text, channel and result are proposed record fields, not yet decided. Acceptance of an older text version after a text change is stale. Legal does not assess the content of the Terms of Use.
 - The technical gate that enforces acceptance before activation belongs to the plugin and Engineering. Legal is an advisor, not a blocker: a missing record is a finding with a completion route, never a decision by Legal to block work.
 - Whether pressing "Agree" is a valid electronic consent or signature for each purpose is UNVERIFIED until tested with the Digital Trust method (`references/privacy-data-and-cyber-law.md`); the Director decides.

@@ -52,9 +52,3 @@ Return `REQUIREMENT GAP` where authoritative behavior is missing or contradictor
 
 ## Research quality
 Material research should state question, method, sample/evidence basis, limitations, findings, confidence and design consequence. Do not over-generalize small or biased evidence.
-
-## PRE-design optimization gate
-Before expanding research or producing material design form, apply the Design & Product UIUX optimization order:
-`user/business outcome -> essential task/decision/state/recovery coverage -> sustainable reusable foundation/pattern fit -> effective completion/comprehension -> efficient interaction/visual complexity`.
-
-Reuse current verified product/research truth and accepted traceability while still valid. Investigate only the material unknown that can change the decision. Stop research expansion when the evidence is sufficient for the bounded decision; do not manufacture certainty or research volume. Preserve `UNKNOWN / REQUIRES VERIFICATION` when unresolved truth remains material.

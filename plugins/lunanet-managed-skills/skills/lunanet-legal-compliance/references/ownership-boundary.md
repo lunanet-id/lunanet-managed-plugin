@@ -11,5 +11,6 @@ Interfaces:
 - Finance/Procurement: calculation/accounting/tax/economics/sourcing/vendor award/payment/SoD remain Finance/Procurement-owned.
 - Commercial: market/GTM/pricing/offers/sales/account/customer commitments remain Commercial-owned.
 - CWS: continuity only.
+- A security incident, vulnerability or data breach may create Legal applicability; root cause and remediation stay with Engineering.
 
 Mandatory legal constraints may shape another Professional's work without transferring ownership. `LEGAL REQUIREMENT != TECHNICAL IMPLEMENTATION DESIGN`. `CONTRACT REVIEW != COMMERCIAL COMMITMENT`.

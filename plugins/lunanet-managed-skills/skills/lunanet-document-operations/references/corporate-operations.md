@@ -27,8 +27,8 @@ One register with three entry classes. Each entry: ID, class, title, source reco
 ## 2. Terms of Use register of the LUNANET plugin/MCP
 
 - One text for all Users. Per published text: version label, SHA-256 of the text, effective date, approval reference, pointer to the official acceptance records.
-- The official acceptance records are kept by each plugin/MCP server in its own acceptance store, append-only (Director decision, 21 December 2026 23:39 WIB). The Terms of Use, Art. 8(1), name account identity, time and text version; UTC time, SHA-256 of the accepted text, channel and result are proposed record fields, not yet decided. Document & Operations does not own, copy or edit the records; it keeps the pointer.
-- A new text gets a new entry; the previous entry is superseded, never overwritten.
+- The official acceptance records are kept by each plugin/MCP server in its own acceptance store, append-only. The Terms of Use, Art. 8(1), name the recorded fields: account identity, time and text version. Document & Operations does not own, copy or edit the records; it keeps the pointer.
+- The text itself is changed in its existing vault note. The register keeps one row per published text, because each acceptance names the text version that was accepted.
 
 ## 3. Policy and SOP lifecycle with evidence of receipt
 
@@ -48,10 +48,10 @@ One register with three entry classes. Each entry: ID, class, title, source reco
 
 ## 6. Mandatory periodic reports (including the annual operator report LKO)
 
-- Use the calendar of `references/subscriber-records.md` §3. For each report add: parts, owner function per part, data request date, data received, draft, Legal check, submitted by the Director, acknowledgement, evidence pointer.
+- Use the calendar of `references/subscriber-records.md` §3. For each report add: parts, owner function per part, data request date, data received, owner check, submitted by the Director, acknowledgement, evidence pointer.
 - Due dates are entered only from the primary source with its check date; otherwise the entry is UNVERIFIED.
-- Content and values come from the owning functions. Document & Operations keeps the schedule and evidence only.
+- For the LKO (Laporan Jasa), led by Project, Document & Operations fills the legal entity data, contacts, deeds, directors, employees and branches (with Corporate HR) and the customer data from the subscriber register, and supplies the license, contract and partner registers. For other reports, content and values come from the owning functions.
 
 ## Interfaces
 
-Legal: validity and currency of entity facts, licenses, decisions, policies and obligations. Finance: approval limits, charges and billing data. Engineering: system and technical evidence. Project: schedules of reports and releases. HR route: worker evidence requests and decisions. Director: portal accounts, submissions, registrations.
+Legal: validity and currency of entity facts, licenses, decisions, policies and obligations. Finance: charges and billing data. Engineering: system and technical evidence. Project: schedules of reports and releases. HR route: worker evidence requests and decisions. Director: portal accounts, submissions, registrations.

@@ -113,13 +113,13 @@ Use only when the action is low-risk, reversible/reconcilable and authoritative 
 Consider keyboard/focus, target size, gesture alternatives, pointer/touch differences, latency, repeated operations, bulk actions, undo, confirmation fatigue and sustained-use efficiency.
 
 ## Motion purpose
-Motion has semantic purpose: continuity, spatial relationship, state transition, focus or feedback. Motion is never required just to look modern. Respect the reduced-motion preference. Continuous decorative movement, large unnecessary spatial shifts and fatiguing animation do not conform.
+Motion has a purpose: continuity, spatial relationship, state transition, focus, feedback or, on marketing pages, atmosphere and storytelling. Respect the reduced-motion preference. In working interfaces, continuous decorative movement, large unnecessary spatial shifts and fatiguing animation do not conform.
 
 An animation can be interrupted and never blocks input: a new user action takes effect at once. Leaving motion is shorter than entering motion, because the user has already decided to move on.
 
 ## Motion, sound and haptic interaction
 
-Use motion, sound or haptic feedback where it materially clarifies orientation, continuity, acknowledgement, attention or task outcome. Tie each cue to a user intent and actual state transition; define onset, duration, interruption, sequencing and reduced/disabled behavior at the level needed for implementation. Avoid ornamental effects that obscure work, imply false completion or delay consequential feedback.
+Use motion, sound or haptic feedback where it materially clarifies orientation, continuity, acknowledgement, attention or task outcome. Tie each cue to a user intent and actual state transition; define onset, duration, interruption, sequencing and reduced/disabled behavior at the level needed for implementation. Avoid effects that obscure work, imply false completion or delay consequential feedback.
 
 Design coordinated visual, auditory and tactile cues without relying on one modality for essential meaning. Preserve readable persistent state, keyboard/focus continuity, alternatives, user controls and a usable reduced-motion/silent/no-haptic experience. Consider repeated use, distraction, environment and accessibility; consume Engineering device/platform feasibility, Legal safety/accessibility conditions and Commercial brand intent where material.
 

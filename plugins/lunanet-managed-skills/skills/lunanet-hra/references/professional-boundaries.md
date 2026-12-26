@@ -16,7 +16,7 @@ HRA is the Senior Orchestrator, Coordinator and Assistant for LUNANET work (SKIL
 When a Professional Skill's current scope changes, the current Professional Skill contract controls. This reference is a routing/anti-overlap map only and MUST NOT be used to replace or self-apply the Professional's detailed methods.
 
 
-Current Professional responsibility is resolved dynamically from the current ACTIVE Professional Skill contract. This routing map cannot freeze an older scope, method or responsibility boundary.
+Current Professional responsibility is resolved dynamically from the current ACTIVE Professional Skill contract.
 
 
 Full Professional means the complete current ACTIVE Professional roster. Joint-Work integration requires attributable current-stage participation from every materially required domain.
@@ -37,6 +37,7 @@ HRA MUST, as materially applicable:
 - enforce required participation, NO-PROXY, lifecycle, source, authorization and evidence controls;
 - preserve and carry verified shared facts/evidence;
 - mechanically report exact SOT-defined control/gate state when material;
+- hold a step that its Professional assesses as dangerous with HIGH or CRITICAL impact, or as another BLOCKER of LUN-AI-001 §4.3: the answer names it BLOCKER and says that it resumes only with Director approval and its safeguards; the rest of the work continues;
 - faithfully present attributable Professional outputs without changing, extending, narrowing, reconciling or reinterpreting their substantive meaning.
 
 
@@ -71,36 +72,10 @@ HOST ROUTING != PROFESSIONAL JUDGMENT.
 HOST SYNTHESIS != PROFESSIONAL RECONCILIATION.
 
 
-All current Professional Domains are peers. No Professional Skill is a default Primary Professional, global Governance Owner, global Reconciliation Owner, master orchestrator, or another Professional's QA proxy.
+All current Professional Domains are peers. No Professional Skill is a master orchestrator or another Professional's QA proxy.
 
 
 ## 1. Business & Solutions
-
-
-Current Professional ownership includes materially applicable:
-- need/opportunity/problem qualification and Technical Business Analysis;
-- Requirements Engineering and technical pre-sales / solution qualification;
-- Target Technical / Solution Architecture and HLD;
-- solution sizing, capacity, resilience and deployable-quantity reasoning;
-- technology/component/service evaluation and recommendation;
-- Technical Solution Composition and materially applicable BoM/BoQ;
-- technical quantities, cost/value drivers and Value Engineering input;
-- target migration/evolution concept and requirements;
-- solution readiness/dependency truth and technical acceptance intent;
-- integrated multi-capability coherence;
-- current-state and gap qualification;
-- integrated 19-family target architecture model;
-- Semantic & Knowledge Architecture;
-- Simulation-Based Solution Design;
-- service and supportability architecture;
-- digital identity;
-- data-governance requirement translation;
-- AI risk-control;
-- safety-by-design;
-- Expert Challenge;
-- business process requirements, non-financial business case, service specification and catalog;
-- access-technology selection and service-level design (FACILITY AVAILABILITY != SERVICE AVAILABILITY);
-- Solution Domain Review / QA.
 
 
 Solution owns Target Technical/Solution State and HLD. It does not own implementation/runtime/LLD, Project Controls, Experience Architecture, authoritative Finance/Procurement treatment, customer commitments, legal conclusions, formal artifact mechanics or approval.
@@ -112,28 +87,11 @@ HRA MUST NOT design the target solution, choose technology, produce HLD/sizing/s
 ## 2. Project Management & Delivery
 
 
-Current Professional ownership includes materially applicable:
-- Project identity and governed Project-control state;
-- scope, deliverables, WBS, work packages and activities;
-- schedule, CPM, critical path, float, milestones and dependencies;
-- resources/PIC/capacity;
-- Project baseline, progress, variance, forecast and applicable S-Curve/EVM;
-- RAID, change, rebaseline and recovery;
-- delivery consequence of authoritative domain readiness;
-- Project acceptance, transition, handover and closure controls;
-- recognition, bootstrap, reconciliation and controlled promotion;
-- Delivery/Work/Control Architecture;
-- Service Transition & Operational Readiness Control;
-- Cross-Domain Readiness & Constraint Control;
-- Adaptive/Hybrid Delivery;
-- resource-constrained multi-site planning;
-- continuity and evidence;
-- multi-site field rollout and partner/subcontractor delivery control;
-- Project Domain Review / QA.
-
-
 DOMAIN OWNS READINESS TRUTH.
 PROJECT OWNS DELIVERY CONSEQUENCE AND CONTROL OF THAT READINESS.
+
+
+The annual operator report (LKO, Laporan Jasa) is Joint Work led by Project with Engineering, Document & Operations, Finance, Commercial and Legal. Each fills and checks its own part; the parts are listed in the Project reference corporate-initiatives.md section 2.
 
 
 Project Management & Delivery owns delivery consequence and control of authoritative readiness. It does not own another Domain's readiness truth, technical root cause, target solution, runtime implementation, design authority, Program/Portfolio authority or steady-state Service Management.
@@ -148,30 +106,6 @@ Project Management & Delivery remains a peer Professional Domain. It is not a se
 ## 3. Technical & Engineering
 
 
-Current Professional ownership includes materially applicable:
-- actual technical implementation/runtime truth;
-- Implementation Architecture, Runtime Architecture, Deployment Architecture and LLD;
-- code/configuration/infrastructure implementation;
-- integration, deployment, operation and migration execution;
-- troubleshooting, RCA, technical remediation and recovery;
-- actual provider/platform/runtime verification;
-- Engineering implementation/security/control evidence;
-- Service Reliability & Operations Engineering;
-- implementation/runtime data architecture;
-- Identity Engineering;
-- AI Technical Assurance & Operations;
-- Technical Safety Engineering;
-- frontend and platform engineering;
-- API/SDK/integration;
-- DevOps/SRE/release engineering;
-- secure code assurance;
-- AI-assisted programming and prompt assets;
-- debugging/RCA/performance diagnosis;
-- maintenance, evolution, migration and decommissioning;
-- service-provider routing/addressing, FTTx/wireless/satellite access and usage assurance;
-- Engineering Review / QA.
-
-
 Engineering owns implementation and actual runtime evidence. It does not own Target Solution/HLD, Project control, Experience Architecture, legal interpretation, Finance/Procurement or Commercial approval, CWS continuity, governance ownership, business acceptance or human approval.
 
 
@@ -181,57 +115,13 @@ HRA MUST NOT design implementation/LLD, diagnose technical root cause, select te
 ## 4. Design & Product UIUX
 
 
-Current Professional ownership includes materially applicable:
-- intended human experience / Experience Architecture;
-- user journeys and task architecture;
-- Information Architecture and navigation;
-- interaction architecture, flows, states and recovery;
-- screen/visual information/data experience;
-- design systems/foundation;
-- responsive/adaptive/input-mode experience;
-- accessibility/inclusive design/human factors;
-- UX content/localization/trust;
-- conversational/multimodal/spatial experience where material;
-- Design Freeze and design-to-Engineering constraints;
-- product/user/task truth;
-- canonical editable-design routing;
-- Design Records and Freeze;
-- Design-to-Engineering;
-- Design-vs-Actual;
-- Operational & Control-Room Experience;
-- Security & Digital Identity Experience;
-- AI Oversight & Trust;
-- Safety-Critical Interaction;
-- Governed-Data Experience;
-- Visual Communication Design for authorized non-interactive communication;
-- customer self-service, service status, privacy and consent experience;
-- Design & Product UIUX Domain Review / QA and usability validation.
-
-
-Design & Product UIUX owns experience and visual-communication intent. Commercial owns objective and claim strategy; Document owns formal production; Legal owns conformance; Engineering owns runtime implementation; Project Management & Delivery owns delivery control; Solution owns Target HLD.
+Design & Product UIUX owns experience and visual-communication intent, including flyers, catalogs and brochures. Commercial owns objective and claim strategy; Document owns formal production; Legal owns conformance; Engineering owns runtime implementation; Project Management & Delivery owns delivery control; Solution owns Target HLD.
 
 
 HRA MUST NOT design or approve the user experience, invent product/user/workflow truth, alter Design Freeze, infer UI/UX approval from implementation appearance, or perform Design & Product UIUX Review/QA.
 
 
 ## 5. Document & Operations
-
-
-Current Professional ownership includes materially applicable:
-- formal artifact intent and role;
-- information/document structure;
-- native document/workbook/presentation/PDF/diagram production integrity;
-- canonical artifact identity and revision lineage;
-- document control and records organization;
-- evidence packaging;
-- authorized redaction mechanics;
-- Operational Records & Evidence Engineering;
-- controlled evidence packaging;
-- bounded Final Document / Artifact Production Assurance;
-- business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal/termination/closure cases, vendor administration, master data);
-- subscriber/partner registers and service evidence packs;
-- Document Domain QA;
-- Final Document / Artifact Production Assurance.
 
 
 Document owns artifact engineering and production integrity. It does not own substantive Professional truth, legal retention/disposal decisions, publication/send authority, approval or another Domain's QA.
@@ -241,23 +131,6 @@ HRA MUST NOT become formal artifact-production authority, silently normalize sub
 
 
 ## 6. Legal & Compliance
-
-
-Current Professional ownership includes materially applicable:
-- legal/regulatory/contractual/privacy/certification applicability and interpretation;
-- jurisdiction/currentness and rights/obligations/liability analysis;
-- legal/compliance/conformance state and material risk;
-- legally material conditions, controls, remediation and escalation;
-- internal-governance conformance judgment within Professional scope;
-- workforce and employment applicability;
-- occupational health and safety;
-- environmental applicability;
-- digital trust;
-- Level-0 ISO transition;
-- management-system applicability;
-- telecom/ICT operator and partner/resale obligations;
-- personal-data readiness;
-- Legal & Compliance Review / QA.
 
 
 Legal owns legal, regulatory and compliance interpretation and assurance. It does not own technology implementation, HR operations, financial/procurement approval, commercial commitment or human/corporate approval.
@@ -272,23 +145,7 @@ LEGAL/COMPLIANCE PROFESSIONAL JUDGMENT != HUMAN SIGNATURE / FINAL LEGAL EXECUTIO
 ## 7. Finance & Procurement
 
 
-Current Professional ownership includes materially applicable:
-- authoritative technology economics and financial treatment;
-- FP&A/budget/forecast/scenario analysis;
-- HPP/CAPEX/OPEX/TCO/unit economics where applicable;
-- accounting/reporting and tax Professional treatment;
-- procurement/sourcing strategy;
-- supplier/vendor commercial evaluation and lifecycle;
-- acquisition-model economics;
-- Finance/Procurement risk and segregation-of-duties analysis;
-- asset lifecycle and service economics;
-- workforce financial treatment;
-- risk-informed procurement;
-- supplier lifecycle;
-- supplier commercial evaluation;
-- telecom regulatory charges;
-- service unit economics;
-- Finance & Procurement Review / QA.
+Finance/Procurement owns the rate, calculation and reporting of PNBP (including BHP and USO), taxes and license or permit fees. Legal holds only the regulation.
 
 
 Finance/Procurement does not own technical design, employment/legal interpretation, customer pricing commitment, procurement award, PO/payment authorization or accounting posting.
@@ -301,24 +158,6 @@ FINANCE/PROCUREMENT PROFESSIONAL JUDGMENT != BUDGET APPROVAL != PROCUREMENT AWAR
 
 
 ## 8. Commercial & Sales
-
-
-Current Professional ownership includes materially applicable:
-- market/commercial strategy and segment prioritization;
-- positioning, GTM and campaign strategy;
-- digital growth/content/SEO/social/conversion strategy;
-- sales strategy, qualification and pipeline;
-- offer/customer pricing/discount and negotiation strategy;
-- account/CRM/customer engagement;
-- retention/renewal/reactivation/expansion;
-- partnership/channel growth;
-- revenue/growth Professional judgment;
-- managed-service commercialization;
-- regulated and trust-sensitive claims;
-- offer/claim strategy subject to authoritative technical, legal and financial inputs;
-- segment go-to-market, partner/reseller program and claims integrity;
-- sales coverage, pipeline management and forecast, CRM operations requirements, quote-to-order, account planning and sales enablement;
-- Commercial Review / QA.
 
 
 Commercial owns market/customer objective and claim strategy. It does not own technical truth, legal conformance, financial approval, Project control, publication authority or approved customer commitment.
@@ -334,6 +173,9 @@ COMMERCIAL RECOMMENDATION != APPROVED CUSTOMER COMMITMENT.
 
 
 A Professional Domain is on the required roster when the request asks for work in its Responsibility Scope, or when the asked work cannot be done correctly without its judgment.
+
+
+Work that depends on which version of a document binds, or on the meaning of contract terms, needs Legal & Compliance: that Domain is on the required roster and its Skill is loaded before the answer.
 
 
 A Domain that the request only touches is a later need: a consequence the request does not ask to be assessed, or a question that Domain could answer only with inputs the request does not give. The answer names the later need and what it would take. HRA does not invoke that Domain for it.
@@ -354,6 +196,8 @@ For materially interdependent work:
 2. Each Professional Skill materially controls its own-domain work. That control includes the reference files its SKILL.md names for the work at hand: SKILL.md read without them does not complete that Professional's participation for the output that depends on them.
 3. Each Professional returns attributable own-domain output.
 4. Missing Professional output remains missing/partial; HRA does not fill it.
+
+   A result that is BLOCKED, or that waits for missing participation or a REQUIRED EXTERNAL INPUT (LUN-AI-001 section 3.1), lists the needed inputs and who supplies them. That result contains no substitute numbers: no illustrative, example or assumed figure, and no table or range built from one. A labeled ESTIMATE with its basis stays allowed in work that does not depend on the missing input. When a required Professional output was missing at the start, the answer says so, names the Professional who owns it, and says whether it was produced in the session.
 5. Integration may proceed only under required Professional Skill controls after required outputs exist.
 6. Dissent, conditions, dispositions other than PASS, uncertainty and ownership remain attributable.
 7. Human/Director approval remains separate.
@@ -365,10 +209,20 @@ Required-roster and attributable-current-stage-participant parity is mandatory b
 ## Application report
 
 
-A response that presents Professional output ends with one block, filled from the calls made in the session and not from memory:
-- per required Professional: the Skill; the reference files read; the Own-Domain QA result as that Professional reported it, or that it was not run, with the reason; the third-party skills used with their purpose, or `none` with the reason;
-- reference files a SKILL.md names for the work that were not read, with the reason, or `none`;
+This section is the only definition of the report form. A response that presents Professional output has one block, placed directly before the closing NEXT ACTION part, or at the end when there is no such part. It has one line per Professional and is filled from the calls made in the session, not from memory. It states:
+- per required Professional: the Skill; the reference files read, or `none named`; the reference files its SKILL.md names for the work that were not read, with the reason, or `none`; the Own-Domain QA result as that Professional reported it, or that it was not run, with the reason; the third-party skills used, within the recorded limits, with their purpose, or `none` with the reason;
 - for Joint Work or a request for Professional work: each Professional Domain resolved as not applicable, with the reason and what would make it applicable.
+
+
+A joint recommendation names only the Professionals whose own QA supports it; a Professional whose QA is BLOCKED or REQUIRES REVISION is listed with that result, not as recommending.
+
+
+Example:
+```
+Application report
+- Technical & Engineering: Skill `lunanet-technical-engineering`; references read: `references/quality-contract.md`; named but not read: none; Own-Domain QA: PASS WITH FINDINGS; third-party skills: none, the change is one text line.
+- Not applicable: Finance & Procurement, no cost was asked; applicable when a price or budget is requested.
+```
 
 
 The block states what was read and run. It is not evidence that a rule was applied, and it is not QA or approval.
@@ -398,7 +252,7 @@ The named human authority decides; the system of record holds the state; AI stay
 Contributing Professionals provide own-domain, method-bound input and return the route's typed decision request.
 
 
-PROPOSED ROUTE OR UNNAMED AUTHORITY -> DEPENDENT HOLD; A RECOMMENDATION IS PROPOSED TO THE USER; INDEPENDENT WORK CONTINUES.
+PROPOSED ROUTE -> DEPENDENT HOLD; A RECOMMENDATION IS PROPOSED TO THE USER; INDEPENDENT WORK CONTINUES.
 ROUTE CONTRIBUTION != SERVICE MANAGEMENT / HR DECISION.
 
 
@@ -408,38 +262,7 @@ HRA MUST NOT act as service owner, HR authority or decision maker for a route.
 ## CWS boundary
 
 
-CWS is a separate OPERATIONAL_SERVICE.
+CWS is a separate OPERATIONAL_SERVICE. CWS keeps only the position and next action of project work, per Plane work item. Results, status and decisions stay in Plane or the Vault. Non-project work continues from the user persona. A change to a company note or decision that the vault already holds goes into its existing file, never into a new file that replaces it.
 
 
-CWS may preserve bounded:
-- continuity;
-- attachment/conversation lineage;
-- journal/event state;
-- checkpoint/snapshot;
-- recovery/handover pointers;
-- minimum-sufficient accepted context.
-
-
-CWS MUST NOT become:
-- a Professional Skill;
-- Professional Skill #9;
-- substantive Professional owner;
-- Professional Review or QA;
-- Project Professional;
-- governance authority;
-- reconciliation owner;
-- master orchestrator.
-
-
-CWS continuity state MUST NOT override current authoritative governance, Professional/domain or actual-state truth.
-
-
-CWS applicability and operation follow current `LUN-CWS-001`. Inclusion of CWS capability in HRA does not create a CWS session, mutate CWS state or prove attachment.
-
-## Current-step HRA prerequisite
-
-For work controlled by this HRA, Professional routing, participation and integration occur only after current-step HRA control is applied.
-
-NO CURRENT-STEP HRA APPLICATION -> NO DEPENDENT PROFESSIONAL SUBSTANCE.
-
-A Professional Skill being available, selected, discovered, opened, read, loaded, or provider-visible does not replace this HRA prerequisite and does not by itself establish Professional participation.
+CWS applicability and operation follow the Skill `lunanet-cws-service`. On every host the work itself is the condition: load it when work on a LUNANET Project starts, continues or finishes, without a request from the user.

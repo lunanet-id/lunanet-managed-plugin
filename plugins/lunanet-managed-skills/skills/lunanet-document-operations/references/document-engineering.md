@@ -8,9 +8,6 @@ Use title/subtitle/heading hierarchy, coherent numbering, TOC/navigation where u
 
 Document information structure is not Design & Product UIUX Experience Architecture and must not silently change substantive relationships, requirements, formulas, decisions or approval state.
 
-## Minimum-sufficient structure
-Optimize structure only after preserving substantive truth, audience/decision need, required relationships, accessibility, evidence and control semantics. Prefer the smallest coherent hierarchy that remains decision-usable. Avoid table monoculture, repetitive executive/body duplication, ornamental sectioning and excessive cross-references when they add no control or comprehension value. Do not remove required detail, traceability or specialist content to achieve brevity.
-
 ## One term, one meaning
 Use one term for one meaning and one meaning for one term. When two uses of a term collide, test both with a real case from the work: if the case gives different answers, the document needs two terms or one agreed definition. The substantive owner decides the definition.
 

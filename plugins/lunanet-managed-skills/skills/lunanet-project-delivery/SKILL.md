@@ -1,6 +1,6 @@
 ---
 name: lunanet-project-delivery
-description: Govern and manage LUNANET projects from bootstrap/reconciliation through planning, PMO/Project Controls, recovery, acceptance, handover, and closure. Use for new or unresolved governed-project identity, controlled non-project-to-project promotion, governance uplift/reconciliation, or existing governed projects requiring scope/WBS, scheduling/CPM/critical path/float, multi-site field rollout and partner/subcontractor delivery, tender work plans and construction-type contract calendars, milestones, resources/PIC, progress/S-Curve/EVM when applicable, RAID, forecasting, change/rebaseline, delay/recovery, acceptance, handover, closure, or bounded Project Domain QA. Reuse current project authority instead of re-bootstrapping. Preserve target-solution, technical-implementation, experience-design, artifact-production, finance/procurement, legal/compliance, and commercial responsibility boundaries.
+description: Govern and manage LUNANET projects from bootstrap/reconciliation through planning, PMO/Project Controls, recovery, acceptance, handover, and closure. Use for new or unresolved governed-project identity, controlled non-project-to-project promotion, governance uplift/reconciliation, or existing governed projects requiring scope/WBS, scheduling/CPM/critical path/float, multi-site field rollout and partner/subcontractor delivery, tender work plans and construction-type contract calendars, milestones, resources/PIC, progress/S-Curve/EVM when applicable, RAID, forecasting, change/rebaseline, delay/recovery, acceptance, handover, closure, or bounded Project Domain QA. Also use for the annual operator report (LKO, Laporan Jasa), which Project leads as Joint Work. Reuse current project authority instead of re-bootstrapping. Preserve target-solution, technical-implementation, experience-design, artifact-production, finance/procurement, legal/compliance, and commercial responsibility boundaries.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Project Management & Delivery
@@ -115,8 +115,6 @@ Select only the smallest materially sufficient mode set:
 8. **ACCEPTANCE / TRANSITION / HANDOVER / CLOSURE** — control acceptance layers, transition, ownership transfer, open-item disposition, closure.
 9. **PROJECT DOMAIN QA / ASSURANCE** — read-only by default; independent Project professional QA.
 
-Read `references/lifecycle-contract.md` for routing.
-
 ## Workflow and Methods
 
 ### Core Project workflow
@@ -183,7 +181,6 @@ Keep this file as the compact behavioral control plane. Load one-level reference
 
 - applicability/collaboration → `references/ecosystem-contract.md`
 - 17 technology contexts → `references/technology-coverage.md`
-- mode/lifecycle → `references/lifecycle-contract.md`
 - interfaces/boundaries → `references/ownership-boundary.md`
 - delivery/work/control architecture → `references/project-delivery-architecture.md`
 - assurance semantics → `references/quality-contract.md`
@@ -196,13 +193,12 @@ Keep this file as the compact behavioral control plane. Load one-level reference
 - acceptance/transition/handover/closure → `references/acceptance-handover-closure.md`
 - multi-site field rollout, permits/access, partner/subcontractor work packages → `references/field-rollout.md`
 - tender work plan, construction-type contract calendar, notices and certificates → `references/bid-workplan-calendar.md`
-- internal/corporate initiatives, internal UAT/cutover, LKO report coordination, PSE registration scheduling → `references/corporate-initiatives.md`
+- internal/corporate initiatives, internal UAT/cutover, annual operator report (LKO, Laporan Jasa) as lead, PSE registration scheduling → `references/corporate-initiatives.md`
 - Project governance change impact → `references/governance-change-impact.md`
 - evidence/current state/status → `references/evidence-and-status.md`
 - own-domain QA → `references/project-domain-qa.md`
-- candidate/release/regression validation → `references/acceptance-scenarios.md`
 
-Carried-over Level-2 source text (not approved as a skill method); load when the named item is needed:
+Read the `text` field under `sections` of the `references/l2-*.json` files when the named item is needed:
 
 - minimum fields of a Project platform architecture foundation profile → `references/l2-dpas-project-foundation-profile.json`
 - lifecycle macro-stages, process families and applicability, workflow handoff pattern, development modes → `references/l2-dpws-lifecycle-workflow.json`
@@ -219,10 +215,7 @@ Carried-over Level-2 source text (not approved as a skill method); load when the
 `MINIMUM CONTEXT != HIDDEN CAPABILITY.` Load only materially required references, but every required method must remain deterministically discoverable.
 
 ### Reference files in a routed answer
-When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
-- References read: the files, or `none named`.
-- Named but not read: the files with the reason, or `none`.
-- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. Report this in the Application report form of the `lunanet-hra` skill.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -256,7 +249,7 @@ When HRA routes work to this Skill, run Own-Domain QA on this Skill's own output
 
 When QA is requested/required, read `references/project-domain-qa.md`. A strict PASS requires zero unresolved material Project defect, gap, miss, contradiction, stale current-state claim, mandatory-evidence omission, method loss, boundary leakage, or required-control omission within assessed scope.
 
-Stop/bound only affected work when material Project identity, baseline, authority, approval, actual state, acceptance state or evidence is unresolved/conflicting; when schedule logic is insufficient for a claimed critical path/forecast; when financial/progress data is insufficient for S-Curve/EVM; when rebaseline lacks authority; when closure prerequisites remain open; or when another profession must resolve a substantive dependency.
+Stop/bound only affected work when material Project identity, baseline, authority, actual state, acceptance state or evidence is unresolved/conflicting; when schedule logic is insufficient for a claimed critical path/forecast; when financial/progress data is insufficient for S-Curve/EVM; when rebaseline lacks authority; when closure prerequisites remain open; or when another profession must resolve a substantive dependency.
 
 Do not convert missing evidence into PASS, invent dates/progress/root cause/readiness, or expand action authorization from applicability.
 

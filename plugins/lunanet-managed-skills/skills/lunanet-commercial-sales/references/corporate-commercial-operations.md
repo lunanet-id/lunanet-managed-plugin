@@ -16,10 +16,10 @@ Out of this lens: customer-facing channels (portal, contact channels, self-servi
 
 ## 1. Service catalog (commercial view)
 
-- Commercial layer over the Solution-owned service specification and catalog: per entry service reference, target segment, positioning statement, packaging and options, price-posture reference (pointer to the Finance-approved price, never a value held here), linked claims, sales motion, commercial status (offered, restricted, retiring, withdrawn) and owner.
+- Commercial layer over the Solution-owned service specification and catalog: per entry service reference, target segment, positioning statement, packaging and options, price-posture reference (pointer to the price record, never a value held here), linked claims, sales motion, commercial status (offered, restricted, retiring, withdrawn) and owner.
 - A commercial entry exists only for a catalog item with current Solution truth; a retired service is withdrawn from every commercial surface.
 - Claims on entries follow `references/segment-partner-claims.md` section 4 and `references/claims-evidence-market-research.md`; bundles follow `references/multi-line-gtm.md`.
-- Interfaces: Business & Solutions (service truth, catalog), Finance & Procurement (approved price), Legal & Compliance (claims), Document & Operations (master data and record control).
+- Interfaces: Business & Solutions (service truth, catalog), Finance & Procurement (price record), Legal & Compliance (claims), Document & Operations (master data and record control).
 
 ## 2. Company profile and sector attributes
 
@@ -42,17 +42,17 @@ Out of this lens: customer-facing channels (portal, contact channels, self-servi
 
 ## 5. Customer contract: commercial inputs
 
-- For the subscription form, subscription contract, activation record and addendum, Commercial provides: agreed commercial terms from the approved offer (service and package reference, period, approved price and discount references, renewal and termination terms), account and contact data from the CRM record, sales owner, and the commercial reason for any addendum. Offer-to-order discipline follows `references/sales-strategy-quote-to-order.md` sections 4 and 6.
+- For the subscription form, subscription contract, activation record and addendum, Commercial provides: agreed commercial terms from the offer (service and package reference, period, price and discount references, renewal and termination terms), account and contact data from the CRM record, sales owner, and the commercial reason for any addendum. Offer-to-order discipline follows `references/sales-strategy-quote-to-order.md` sections 4 and 6.
 - Customer legal-document completeness: a checklist against the Legal-owned requirement list for the customer type. Per item record present or missing, readable, matching the account record, validity date shown. Gaps return to the customer through the account owner and are reported to Legal & Compliance and Document & Operations. Commercial does not assess legal validity, authority to sign or acceptability.
 - Legal & Compliance owns the contract and its validity; Document & Operations produces and registers it; Finance & Procurement owns billing data; Project Management & Delivery and Engineering own activation.
 
 ## 6. Inputs to the annual ISP operator report
 
-- Commercial provides the service contact and reseller parts: field structure, source record pointer, owner and last-verified date. Values stay in the records, not in this skill.
+- Commercial provides the service contact, product and reseller parts: field structure, source record pointer, owner and last-verified date. Values stay in the records, not in this skill.
 - Service contact: published customer contact channels and escalation path, taken from the current customer-channel record.
 - Reseller: per authorized reseller the identity reference, authorized services and areas, agreement reference, subscriber reporting basis and status, taken from the partner register reconciled by Document & Operations.
-- Project Management & Delivery coordinates the report and its deadline; Legal & Compliance confirms validity and content; Document & Operations holds the registers; submission is by the authorized human. The reporting deadline and field definitions are UNVERIFIED in this skill and are read from the current regulator source at the time of reporting.
+- Project Management & Delivery leads the report and its deadline; Legal & Compliance answers the regulation and resale questions; Document & Operations holds the registers; the Director submits. Field definitions are read from the current reporting form.
 
 ## Output and evidence
 
-Return the record structure or proposed content, its source per field, open gaps, peer impacts and the approval needed. A stale, missing or conflicting source holds the affected entry; never fill it from memory or an earlier surface.
+Return the record structure or proposed content, its source per field, open gaps, peer impacts and the approval needed. Leave a missing entry open and name it; never fill it from memory or an earlier surface.

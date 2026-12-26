@@ -25,8 +25,8 @@ Before solution work, the requirement record is complete enough to decide: custo
 
 ## Need test before building
 
-- Establish for whom it is, how they do the work today, the smallest evidence that is enough to decide, and the measure of success.
-- "Do not build" is always one of the options, with its own consequences. Compare it on the same basis as the others.
+- Open the requirement of a requested feature or product, a draft included, with: for whom it is, how they do the work today, the smallest evidence that is enough to decide, and the measure of success. Write what is not known as a question.
+- "Do not build" is always one of the options the answer names, with its own consequences. Compare it on the same basis as the others.
 
 ## Service specification and catalog
 

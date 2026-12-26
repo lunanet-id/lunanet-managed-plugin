@@ -21,7 +21,7 @@ If current internal governance falls below an applicable mandatory requirement, 
 
 ## Evidence and claim boundary
 
-Use official primary standards-body and applicable certification-body sources. Record source identity, publication/currentness state, applicability, effective timing and unresolved conflict. Stale, unavailable, conflicting or insufficient material evidence holds the dependent conclusion.
+Use official primary standards-body and applicable certification-body sources. Record source identity, publication/currentness state, applicability, effective timing and unresolved conflict. With stale, unavailable, conflicting or insufficient material evidence the dependent conclusion stays UNVERIFIED.
 
 Conformance assessment, certification status, transition readiness, public claim, internal baseline status and human approval remain separate. Commercial or document use of an ISO or certification claim requires verified current Legal/Compliance input and must not imply certification, scope or edition beyond evidence.
 

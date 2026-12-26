@@ -1,28 +1,15 @@
 {
  "id": "l2-doc-control-records",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DOC-001.md"
- ],
  "sections": [
   {
-   "row": 264,
-   "doc": "LUN-DOC-001",
-   "lines": "450-453",
    "heading": "16.1 Controlled Metadata",
    "text": "## 16.1 Controlled Metadata\n\nGovernance/formal artifacts include only metadata materially required for control. Typical fields may include Official Title, Document Code/Authority ID, Version/Revision, Status, Owner/PIC, Reviewer/Approver, Effective/Review Date, Classification, Parent/Canonical Resolver, Related Authorities, Canonical Status/Location, and Control Register reference when applicable.\n"
   },
   {
-   "row": 269,
-   "doc": "LUN-DOC-001",
-   "lines": "477-480",
    "heading": "17.2 Registers and Filing",
    "text": "## 17.2 Registers and Filing\n\nCreate or maintain a document register/master list when it materially improves control, retrieval, auditability, handover, or lifecycle clarity. Classify by stable functional role, preserve canonical identity and existing links, distinguish active canonical from derivative/frozen/evidence/archive roles, and avoid broad moves/renames without authorization and impact checks.\n"
   },
   {
-   "row": 279,
-   "doc": "LUN-DOC-001",
-   "lines": "532-535",
    "heading": "19.1 Controlled Change Sequence",
    "text": "## 19.1 Controlled Change Sequence\n\nRESOLVE EXACT CANONICAL IDENTITY → REVALIDATE CURRENT AUTHORITY / REVISION AS REQUIRED → CONFIRM AUTHORIZED SCOPE → IMPORTANT / ESSENTIAL / SUSTAINABILITY PRESERVATION GATE → BOUNDED IN-PLACE CHANGE → READBACK → MATERIALLY AFFECTED REFERENCE SYNC → APPLICABLE REGISTER / CONTROL ENTRY WHERE REQUIRED → APPLICABLE QA → RECORDS / WORKING-AREA DISPOSITION → VERIFIED CLOSEOUT. A Control Register entry is mandatory only when the applicable artifact, governance authority, Project control, document-control system, or current global control plane requires it. Material global-governance change remains subject to current Master Context and LUN-SKG/LUN-SKG-COL requirements, including required Professional Skill assurance, Legal & Compliance conformance, Document QA, Director approval, current control-register evidence, post-write readback, impacted routing/reference synchronization, post-execution QA, required retained-evidence routing, Governance Working Area cleanup where applicable, and verified closeout.\n"
   }

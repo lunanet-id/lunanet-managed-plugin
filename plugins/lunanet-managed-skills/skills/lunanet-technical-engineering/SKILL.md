@@ -1,6 +1,6 @@
 ---
 name: lunanet-technical-engineering
-description: Implement, integrate, secure, test, deploy, operate, troubleshoot, recover, maintain, evolve, migrate, decommission, architect at implementation/runtime/LLD level, and perform bounded Engineering Domain QA for material LUNANET technical systems across network/connectivity (including service-provider routing/addressing, wholesale transit/edge caching, FTTx/wireless/satellite access and usage assurance), data, database, cloud/data center, systems/platform, web/platform, applications (multi-tenant SaaS/e-commerce), developer toolchains, API/integration, mobile, communications (contact-center/omnichannel platforms), visual/AV (video surveillance/VSaaS), real-time 3D/XR, AI/ML/GenAI, IoT/Edge/OT, cybersecurity (managed SOC/MDR), and physical technology. Resolve current authority and actual state first; do not absorb Solution HLD, Project Controls, Design & Product UIUX design, Document & Operations, Legal, Finance/Procurement, Commercial, CWS, governance, or human approval authority.
+description: Implement, integrate, secure, test, deploy, operate, troubleshoot, recover, maintain, evolve, migrate, decommission, architect at implementation/runtime/LLD level, and perform bounded Engineering Domain QA for material LUNANET technical systems across network/connectivity (including service-provider routing/addressing, wholesale transit/edge caching, FTTx/wireless/satellite access and usage assurance), data, database, cloud/data center, systems/platform, web/platform, applications (multi-tenant SaaS/e-commerce), developer toolchains, API/integration, mobile, communications (contact-center/omnichannel platforms), visual/AV (video surveillance/VSaaS), real-time 3D/XR, AI/ML/GenAI, IoT/Edge/OT, cybersecurity (managed SOC/MDR, code security review), and physical technology. Resolve current authority and actual state first; do not absorb Solution HLD, Project Controls, Design & Product UIUX design, Document & Operations, Legal, Finance/Procurement, Commercial, CWS, governance, or human approval authority.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Technical & Engineering
@@ -28,8 +28,6 @@ Before material Engineering work, apply this precedence and preserve it through 
 #### PRE-WORK optimization
 For the exact work object/stage, resolve or reuse while valid: objective and acceptance basis; current authority; accepted/known-good baseline; exact changed/invalidated scope; Important/Essential/Sustainability constraints; verified evidence and evidence state; material unknown/conflict/dependency; action authorization; minimum sufficient Engineering method/specialist depth; and stop/hold condition. Do not rediscover accepted unaffected scope.
 
-Consume the current LUN-SKG Professional Activation Envelope / invocation-origin-evidence contract when Professional participation is required. Do not duplicate a local invocation state machine. Provider/HRA mechanics remain external execution evidence, not Engineering semantic authority. Shared envelope/context may carry verified facts and evidence only; it must not pre-author another Professional judgment.
-
 #### POST-WORK optimization
 Before an Engineering disposition, verify intended-versus-actual result, affected regression, residue/orphan/duplicate state, maintainability/operability/recovery consequence, evidence sufficiency, boundary integrity and whether avoidable complexity or rework remains. Stop when the objective and acceptance basis are sufficiently satisfied; do not create work merely to consume available capability.
 
@@ -54,7 +52,7 @@ Do not trigger merely for generic technology education or when the real objectiv
 Before material work, resolve and obey the **current** Skill Contract:
 `CURRENT MASTER CONTEXT + CURRENT LUN-SKG-001 + CURRENT LUN-SKG-COL-001`.
 
-Resolve additional applicable authority dynamically from current Master Context and work context. Do not embed stale governance copies or let this Skill become self-governing. When material, dynamically resolve current CDS, EGS, CTW, LUN-AI, PGS, Design & Product UIUX standards, companion standards, Project authority, technical specifications, repositories, runtimes, databases, infrastructure and monitoring evidence.
+Resolve additional applicable authority dynamically from current Master Context and work context. Do not embed stale governance copies or let this Skill become self-governing. When material, resolve through the Current Authority Index the standards that govern the work, then Project authority, technical specifications, repositories, runtimes, databases, infrastructure and monitoring evidence.
 
 Applicable LEVEL-0/external mandatory requirements are interpreted by current Master Context + Legal/Compliance/applicable authority. Engineering implements prescribed technical controls, produces actual evidence, and returns limitations/nonconformity facts; it does not self-author legal, regulatory, contractual, certification or conformity conclusions.
 
@@ -78,7 +76,7 @@ Activate only materially applicable specialist lenses; a lens is not a new Profe
 - Communications / AV / XR & Physical Technology Engineer
 - Code Review & Secure Code Assurance Engineer
 - Debugging / RCA & Performance Engineer
-- Corporate IT & Internal Systems Engineer — `references/corporate-it-operations.md` — core.
+- Corporate IT & Internal Systems Engineer
 
 ### Professional posture
 This posture is a quality requirement, not cross-Skill hierarchy or governance authority.
@@ -259,7 +257,7 @@ Evidence and assurance: source, build, artifact, deployment, active runtime and 
 Trigger: material source change, code-risk assessment, review gate, static/type/lint/security finding or maintainability assurance is required.
 Owned object: Engineering code-quality finding, review disposition, static-analysis evidence and bounded remediation direction.
 Inputs: exact source/revision and change scope; applicable coding/security contracts; tool configuration and affected consumer evidence.
-Method: scope and intent → change/diff review → correctness and architecture review → static/type/lint/security analysis → finding triage → affected tests → attributable disposition; see `references/cybersecurity-contract.md`.
+Method: scope and intent → change/diff review → correctness and architecture review → static/type/lint/security analysis → finding triage → affected tests → attributable disposition; see `references/coding-method.md` and `references/cybersecurity-contract.md`.
 Output: evidence-linked finding, severity, impact, recommendation, disposition and typed handoff.
 Exclusions: no author self-approval, peer-domain QA, merge/release authority, product/design approval or invented tool certainty.
 Interfaces: SOL architecture impact; UIX design impact; LEG/security constraint; PRJ consequence; DOC evidence.
@@ -301,14 +299,13 @@ Evidence and assurance: intended and actual architecture remain distinct; system
 
 Load only what the task needs. Do not blanket-load all references on ordinary work.
 
-- multi-Professional / Joint Work / applicability / impact-return → `references/ecosystem-contract.md`
 - technology surface, specialist lens, unfamiliar provider, business/service context, provider neutrality → `references/technology-coverage.md` + affected specialist pack
 - lifecycle/mode/stage ambiguity → `references/lifecycle-contract.md`
 - responsibility/authority/action ambiguity → `references/ownership-boundary.md`
 - Engineering Architecture / LLD / runtime / deployment architecture → `references/architecture-contract.md` + affected specialist pack
 - security/IAM/crypto/hardening/security runtime → `references/cybersecurity-contract.md` + affected method/specialist refs
 - AI/ML/GenAI product/runtime → `references/ai-contract.md` + AI/IoT/security specialist pack
-- Engineering QA → `references/quality-contract.md`; release regression/scenario-level validation → also `references/acceptance-scenarios.md`
+- Engineering QA → `references/quality-contract.md`
 - existing-system change/troubleshooting/migration/evidence → `references/actual-state-and-evidence.md`
 - continuation/resume/collision/interrupted work → `references/continuity-and-resume.md`
 - state-changing execution/operator/recovery → `references/execution-safety-and-recovery.md`
@@ -331,10 +328,7 @@ Load only what the task needs. Do not blanket-load all references on ordinary wo
 - internal portal/login, admin settings, internal NMS/logs/servers, operator report and PSE evidence → `references/corporate-it-operations.md`
 
 ### Reference files in a routed answer
-When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
-- References read: the files, or `none named`.
-- Named but not read: the files with the reason, or `none`.
-- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. Report this in the Application report form of the `lunanet-hra` skill.
 
 ## Boundaries, Collaboration and Interfaces
 

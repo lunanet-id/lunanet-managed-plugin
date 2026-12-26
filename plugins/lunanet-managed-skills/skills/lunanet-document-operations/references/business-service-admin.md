@@ -13,11 +13,11 @@ Method for the administrative control of a customer service across its lifecycle
 
 ## Lifecycle gates (administrative view)
 
-Each gate has an owner function, a decision basis and evidence; administration records the gate state and holds the dependent step until the gate is met or a recorded exception exists.
+Each gate has an owner function, a decision basis and evidence; administration records the gate state and names what is still open.
 
 1. **Requirement readiness** — the customer requirement record is complete enough for solution and commercial work (customer, legal entity, site, service recipient, contact roles, business objective, service, capacity, target time, contract expectation, special terms).
-2. **Commercial readiness** — the offer has its required price, cost, tax, timeline, vendor, SLA, acceptance and terms basis; a standard catalog item may pass on policy, a custom offer needs full validation. Administration produces and controls the offer document; Commercial owns its strategy and Finance its approval.
-3. **Order validity** — the customer order, contract, accepted digital terms or approved offer is matched with account, bill-to, scope, value and terms. A material mismatch holds the order with its reason.
+2. **Commercial readiness** — the offer has its required price, cost, tax, timeline, vendor, SLA, acceptance and terms basis. Administration produces and controls the offer document; Commercial owns its strategy.
+3. **Order validity** — the customer order, contract, accepted digital terms or accepted offer is matched with account, bill-to, scope, value and terms. Name a material mismatch to the user.
 4. **Order registration and classification** — one registered order with delivery model (recurring, subscription/license, project/one-time, hybrid) and commercial model; each order line keeps its own product, configuration, charge, acceptance, tax, billing and lifecycle state.
 5. **Fulfillment readiness** — the service document set (service configuration form, customer registration form, work order) is complete and consistent with the order line before work starts.
 6. **Acceptance** — the acceptance record type fits the delivery model (installation report, service activation acceptance, handover acceptance). It records as-built identifiers, location, provided devices with actual owner and custody, test evidence and open items with owner and date. It is not signed while tests failed or actual data is unverified, unless an approved acceptance exception exists.
@@ -44,10 +44,10 @@ Each gate has an owner function, a decision basis and evidence; administration r
 - Business & Solutions: requirement record content, service specification and catalog.
 - Technical & Engineering: survey, implementation, as-built, test and activation evidence; technical operations.
 - Project Management & Delivery: project milestones and acceptance control; administration controls the acceptance documents.
-- Finance & Procurement: approval of price and discount, invoice, tax, receivables, vendor selection and award.
+- Finance & Procurement: price economics, invoice, tax, receivables, vendor selection and award.
 - Legal & Compliance: contract meaning, obligations and dispute position.
 - Service Management decisions stay with the named human function (non-skill route); administration supplies the case record.
 
 ## Evidence
 
-Use current authoritative evidence; stale, conflicting or insufficient material evidence holds the affected gate. Keep requested, recorded, approved, executed, validated and accepted states distinct.
+Use current authoritative evidence. Keep requested, recorded, approved, executed, validated and accepted states distinct.

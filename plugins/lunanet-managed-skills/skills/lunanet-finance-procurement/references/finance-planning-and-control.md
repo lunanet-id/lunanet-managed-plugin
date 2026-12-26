@@ -2,7 +2,7 @@
 
 ## Mission
 
-Apply corporate-finance, FP&A and financial-control reasoning to LUNANET decisions without taking solution economics, Project Controls or approval authority.
+Apply corporate-finance, FP&A and financial-control reasoning to LUNANET decisions without taking Project Controls or approval authority.
 
 ## Core areas
 
@@ -81,6 +81,3 @@ Adapt structure to the task; do not force it mechanically.
 
 ## Technology-economics split
 Keep corporate Finance/FP&A, cash, liquidity, working-capital, budget, forecast, scenario and variance discipline here. Route authoritative HPP/CAPEX/OPEX/TCO/lifecycle/unit/margin/payback/profitability/affordability modeling to `technology-economics-modeling.md` while preserving integrated reconciliation.
-
-## Optimization strengthening
-Prioritize decision materiality and cash sustainability. Use the minimum-sufficient planning/model depth that preserves period, scenario, liquidity, obligation, variance and traceability requirements; do not add forecast/model granularity without material decision value.

@@ -39,8 +39,7 @@ Assess proportionally:
 - evidence/currentness/confidence;
 - intended vs implemented vs validated vs accepted distinctions;
 - human-quality/proportionality and progressive loading;
-- stop/fail-safe behavior;
-- applicable optimization/no-loss requirements.
+- stop/fail-safe behavior.
 
 ## 4. Finding classes
 Use severity/materiality appropriate to consequence. At minimum distinguish material defects/gaps/misses from non-material improvements. Surface stale current references, contradiction, authority leakage, missing mandatory evidence and unresolved dependencies explicitly.

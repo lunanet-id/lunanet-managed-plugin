@@ -20,7 +20,7 @@ Method for planning and running sales: who to sell to and how, how opportunities
 
 ## 2. Pipeline management and forecast
 
-- Stage model with exit criteria, for example: lead → qualified → requirement captured → solution ready → offer issued → negotiation → order received (valid) → won / lost. Each exit needs evidence (decision maker reached, requirement record, solution basis, approved offer, valid order).
+- Stage model with exit criteria, for example: lead → qualified → requirement captured → solution ready → offer issued → negotiation → order received (valid) → won / lost. Each exit needs evidence (decision maker reached, requirement record, solution basis, issued offer, valid order).
 - Pipeline hygiene: owner, next step and date on every open opportunity; stale opportunities reviewed or closed with reason; duplicates merged without losing history.
 - Metrics with denominator, population, source, window and units: stage conversion, velocity, cycle time, win rate, average value, coverage against target.
 - Weighted forecast by stage and evidence, with forecast accuracy tracked against actual won orders; committed, best case and pipeline kept distinct.
@@ -36,9 +36,9 @@ Method for planning and running sales: who to sell to and how, how opportunities
 
 ## 4. Quote-to-order (commercial)
 
-- Offer strategy: value narrative, option structure, price position and negotiation room, validated against the solution basis and the Finance economics.
-- Commercial readiness before the offer is issued: price, cost basis, tax treatment, timeline, vendor dependency, SLA, acceptance and terms confirmed by their owners; a standard catalog offer may pass on policy, a custom offer needs full validation; an offer with missing evidence stays held.
-- Negotiation: concessions traded for value, each concession inside the approved authority; approval of price and discount by Finance and the authorized human function.
+- Offer strategy: value narrative, option structure, price position and negotiation room, aligned with the solution basis and the Finance economics.
+- Commercial readiness: fill price, cost basis, tax treatment, timeline, vendor dependency, SLA, acceptance and terms from what the user gives; name a missing item and complete the rest of the offer.
+- Negotiation: concessions traded for value.
 - Order follow-up: obtain the customer order, contract or approved acceptance and pass it to administration for order validity; the offer document itself is produced and controlled by Document & Operations.
 
 ## 5. Account planning
@@ -49,7 +49,7 @@ Method for planning and running sales: who to sell to and how, how opportunities
 ## 6. Renewal and termination (commercial)
 
 - Renewal pipeline built from service expiry ahead of time; renewal proposal and customer decision after the technical and Finance reviews are available.
-- Save and win-back: understand the reason for a termination request, offer a remedy only within approved authority, and record the outcome.
+- Save and win-back: understand the reason for a termination request, offer a remedy, and record the outcome.
 - Commercial changes (upgrade, downgrade, price, period, scope) follow the change case; the commercial decision is recorded before administration updates documents.
 
 ## 7. Sales enablement
@@ -59,4 +59,4 @@ Method for planning and running sales: who to sell to and how, how opportunities
 
 ## Interfaces
 
-Business & Solutions (requirements, solution truth, service specification), Finance & Procurement (economics, approval, credit), Legal & Compliance (contracts, claims), Document & Operations (offer and order documents, administrative gates, renewal and termination cases), Technical & Engineering (system implementation, technical review), Design & Product UIUX (sales-facing experience), Project Management & Delivery (project delivery commitments).
+Business & Solutions (requirements, solution truth, service specification), Finance & Procurement (economics, credit), Legal & Compliance (contracts, claims), Document & Operations (offer and order documents, administrative gates, renewal and termination cases), Technical & Engineering (system implementation, technical review), Design & Product UIUX (sales-facing experience), Project Management & Delivery (project delivery commitments).

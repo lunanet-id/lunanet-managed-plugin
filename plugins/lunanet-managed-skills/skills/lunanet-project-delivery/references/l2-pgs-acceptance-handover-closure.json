@@ -1,42 +1,23 @@
 {
  "id": "l2-pgs-acceptance-handover-closure",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
- ],
  "sections": [
   {
-   "row": 1095,
-   "doc": "LUN-PGS-001",
-   "lines": "1697-1700",
    "heading": "24.3A Human-Verifiable Delivery Milestone Translation",
-   "text": "## **24.3A Human-Verifiable Delivery Milestone Translation**\n\nDefinition and assurance: LUN-DPWS-001 §14.6A, rules DPWS-HVC-001 to DPWS-HVC-006, in vault note `kn-dpws-human-verifiable-capability` at the vault commit recorded in `bundle/l2-vault-pointer.json`. This section holds the Project method only.\n"
+   "text": "## **24.3A Human-Verifiable Delivery Milestone Translation**\n\nDefinition and assurance: LUN-DPWS-001 §14.6A, rules DPWS-HVC-001 to DPWS-HVC-006, in vault note `kn-dpws-human-verifiable-capability` at the Level-2 vault commit named in MASTER-CONTEXT §0. This section holds the Project method only.\n"
   },
   {
-   "row": 1096,
-   "doc": "LUN-PGS-001",
-   "lines": "1701-1704",
    "heading": "PGS-HVC-001 — MILESTONE MAPPING",
    "text": "## **PGS-HVC-001 — MILESTONE MAPPING**\n\nMap current DPWS human-verifiable obligations to existing Project deliverables, WBS, milestones, verified dependencies, PIC/capacity, relevant human tester and distinct acceptance authority. Resolve earliest safe eligible checkpoint against real prerequisites or record evidence-backed deferral. PGS owns delivery consequences, not specialist technical/UX readiness truth.\n"
   },
   {
-   "row": 1097,
-   "doc": "LUN-PGS-001",
-   "lines": "1705-1708",
    "heading": "PGS-HVC-002 — ACTUAL / FORECAST SEPARATION",
    "text": "## **PGS-HVC-002 — ACTUAL / FORECAST SEPARATION**\n\nReport technical progress, actually executed/reviewed human-verifiable capability and formal User/Business/Project acceptance separately. A planned demo, mock preview, functioning server, technical PASS or silence is not observed human verification. Project dates, resources, percentages and costs require authoritative actual and forecast evidence.\n"
   },
   {
-   "row": 1098,
-   "doc": "LUN-PGS-001",
-   "lines": "1709-1712",
    "heading": "PGS-HVC-003 — DEPENDENCY-BASED RECOVERY",
    "text": "## **PGS-HVC-003 — DEPENDENCY-BASED RECOVERY**\n\nWhen checkpoint delayed or unproven, document exact predecessor, affected milestone, critical path/float where applicable, owner, resource consequence, independently authorized parallel work, recovery and next decision. No blanket backend halt, unauthorized rebaseline or loss of unrelated accepted work.\n"
   },
   {
-   "row": 1099,
-   "doc": "LUN-PGS-001",
-   "lines": "1713-1716",
    "heading": "PGS-HVC-004 — ACCEPTANCE ROUTING",
    "text": "## **PGS-HVC-004 — ACCEPTANCE ROUTING**\n\nRecord identified authorized human tester, applicable Professional reviewer and separate UAT/Business acceptance authority, build/environment, actual scenario/outcome, evidence, defect/retest and decision. Use DPWS and current CDS §16 (vault note `kn-cds-testing-quality-engineering`) with applicable Project/Product/Security/Release testing authority per CDS §43 (vault note `kn-cds-companion-standards`) unless a separately ACTIVE testing authority is resolved.\n"
   }

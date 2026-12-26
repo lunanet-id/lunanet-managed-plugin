@@ -47,3 +47,15 @@ Before the tests, resolve which database and services they point to. Stop when i
 - A finding names a concrete input or state and the wrong result it gives. Without both it is a question, not a finding.
 - For each limit in the change, check the value just below it, at it and just above it.
 - Receiving a review follows the shared method "Receiving a review" carried by `lunanet-hra`.
+
+## Security review of a change
+
+Do this for a change that handles untrusted input, identity or access, secrets, personal data, files or outbound requests, or that exposes a new surface.
+
+1. **Context.** Find the validation, authorization and encoding patterns that the repository already uses. Compare the change with them. Start where it deviates or exposes something new.
+2. **Trace.** Follow each untrusted value from its entry to every sensitive operation it reaches: database query, system command, file path, template, HTML output, deserialization, dynamic code, outbound request. Check each privilege boundary that the change crosses.
+3. **Cover.** Injection in those operations; authentication and authorization for each object; sessions and tokens; cryptography, randomness and certificate checks; secrets in code; sensitive data in logs, errors and responses; a check that can be overtaken before the value is used; dependencies that the change adds.
+4. **Challenge each finding.** Look for the control that already stops it: output escaped by the framework, a server-side check, a value that the attacker cannot set. Keep the finding when the path from the attacker to the harm is concrete. What stays uncertain is reported as a question.
+5. **Report.** File and line, weakness, attack path, impact level, fix. Report a defect that existed before the change separately. State what was not reviewed.
+
+Missing rate limits, resource exhaustion, outdated dependencies and untrusted text that reaches an AI prompt are in scope when their effect is concrete. An exploit is not run against a system without authorization for that system. A review by the author of the change is not independent.

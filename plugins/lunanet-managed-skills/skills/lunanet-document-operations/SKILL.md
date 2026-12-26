@@ -44,27 +44,27 @@ For material work, resolve current Master Context first. The external Skill Cont
 Search, chat history, memory, copied artifacts and newest-looking files are discovery aids, not authority. Keep intended, actual, approved, executed, validated and accepted states distinct.
 
 ### Applicability
-Invoke when the material consequence is professional artifact engineering/production/control/records/production assurance. File type alone does not assign substantive ownership. Operate as a peer Professional: no Primary Professional hierarchy, Governance Owner, Reconciliation Owner, universal content gateway, master orchestrator, or QA proxy.
+Invoke when the material consequence is professional artifact engineering/production/control/records/production assurance. File type alone does not assign substantive ownership. Operate as a peer Professional: no universal content gateway, master orchestrator, or QA proxy.
 
 ## Scope, Specialist Lenses and Operating Modes
 
 ### Specialist Lenses
-Activate only when materially applicable; lenses do not create new Professional Skills or fixed owners. Each line reads lens — method file — Capability Extension (core = no extension):
-- Document Architect / Information Structuring Specialist — `references/document-engineering.md` — core.
+Activate only when materially applicable; lenses do not create new Professional Skills or fixed owners. Each line reads lens — method file — Capability Extension, if any:
+- Document Architect / Information Structuring Specialist — `references/document-engineering.md`.
 - Technical Documentation Specialist — `references/format-production-methods.md`, `references/technology-coverage.md` — Operational Records & Evidence Engineering.
-- Business / Corporate Documentation Specialist (document production) — `references/format-production-methods.md` — core.
-- Corporate Operations Specialist (corporate registers, Terms of Use register, policy lifecycle, electronic-system and periodic-report registers, corporate contracts) — `references/corporate-operations.md`, `references/corporate-contracts.md` — core.
-- Corporate HR Records & Operations — `references/corporate-hr-records.md` — core.
+- Business / Corporate Documentation Specialist (document production) — `references/format-production-methods.md`.
+- Corporate Operations Specialist (corporate registers, Terms of Use register, policy lifecycle, electronic-system and periodic-report registers, corporate contracts) — `references/corporate-operations.md`, `references/corporate-contracts.md`.
+- Corporate HR Records & Operations — `references/corporate-hr-records.md`.
 - Document Controller — `references/artifact-intent.md`, `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
 - Records Administrator — `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
-- Spreadsheet / Analytical Artifact Specialist — `references/format-production-methods.md` — core.
-- Presentation Production Specialist — `references/format-production-methods.md` — core.
-- PDF / Publication Specialist — `references/format-production-methods.md` — core.
-- Technical Diagram & Visual-Artifact Specialist — `references/format-production-methods.md` — core.
-- Document Accessibility Specialist — `references/format-production-methods.md` (Document accessibility) — core.
+- Spreadsheet / Analytical Artifact Specialist — `references/format-production-methods.md`.
+- Presentation Production Specialist — `references/format-production-methods.md`.
+- PDF / Publication Specialist — `references/format-production-methods.md`.
+- Technical Diagram & Visual-Artifact Specialist — `references/format-production-methods.md`.
+- Document Accessibility Specialist — `references/format-production-methods.md` (Document accessibility).
 - Evidence Packaging / Provenance Presentation Specialist — `references/evidence-packaging-redaction.md` — Operational Records & Evidence Engineering; Subscriber & Partner Records and Service Evidence.
-- Controlled Redaction Production Specialist — `references/evidence-packaging-redaction.md` — core.
-- Final Document / Artifact Production Assurance Specialist — `references/final-artifact-assurance.md` — core.
+- Controlled Redaction Production Specialist — `references/evidence-packaging-redaction.md`.
+- Final Document / Artifact Production Assurance Specialist — `references/final-artifact-assurance.md`.
 - Business & Service Administration Specialist — `references/business-service-admin.md` — Business & Service Administration Operations.
 - Subscriber / Partner Register Specialist — `references/subscriber-records.md` — Subscriber & Partner Records and Service Evidence.
 - Bid Package & Contract Register Specialist — `references/bid-package-control.md` — Bid Package Control & Contract Registers.
@@ -105,12 +105,12 @@ Technology-artifact literacy spans all applicable 17 surfaces in `references/tec
 ### Business & Service Administration Operations
 Trigger: the administrative state of an order, service, renewal, termination, vendor link or billing handover is materially involved.
 Owned object: administrative gate state, service document set, order/service register, lifecycle case records and administration reporting.
-Inputs: accepted commercial decision; accepted solution/service specification; technical actual-state and acceptance evidence; Finance approval and billing state; contract position.
+Inputs: accepted commercial decision; accepted solution/service specification; technical actual-state and acceptance evidence; Finance billing state; contract position.
 Method: requirement readiness → commercial readiness → order validity → registration/classification → fulfillment readiness → acceptance → activation → Ready for Billing → lifecycle change → administrative closure; see `references/business-service-admin.md`.
 Output: controlled administrative records, held items with reasons, case records and typed impacts.
 Exclusions: no commercial terms, technical acceptance truth, financial/tax treatment, contract interpretation, Service Management decision or human approval; organization positions are not named.
-Interfaces: COM decision; SOL specification; ENG actual state; PRJ project acceptance control; FIN approval/billing; LEG contract position.
-Evidence and assurance: stale, conflicting or insufficient material evidence holds the affected gate; failed or held steps keep source history and never create false success, approval or settlement.
+Interfaces: COM decision; SOL specification; ENG actual state; PRJ project acceptance control; FIN billing; LEG contract position.
+Evidence and assurance: failed steps keep source history and never create false success, approval or settlement.
 
 ### Subscriber & Partner Records and Service Evidence
 Trigger: subscriber/service or partner registers, license/permit obligations calendar, service evidence packs or inspection packaging are materially required.
@@ -140,17 +140,16 @@ Method: identity → structure → native production → control metadata → re
 Output: controlled artifact/record and production assurance.
 Exclusions: no substantive technical/legal/financial/commercial truth, retention policy, approval or acceptance.
 Interfaces: all substantive owners supply accepted truth; DOC returns artifact/control findings.
-Evidence and assurance: use current authoritative evidence; stale, conflicting or insufficient material evidence holds the affected conclusion. Preserve independently attributable own-domain judgment and no-proxy assurance.
+Evidence and assurance: use current authoritative evidence. Preserve independently attributable own-domain judgment and no-proxy assurance.
 
 ## Progressive Loading
 Load only the smallest material method set, but never hide capability. Every route is one level: this list names the file to read; references do not route onward.
-- ecosystem/Joint Work: `references/ecosystem-contract.md`
 - technology artifact context: `references/technology-coverage.md`
-- source/candidate/package/runtime/accepted stages: `references/lifecycle-contract.md`
+- artifact states and affected-scope change: `references/lifecycle-contract.md`
 - ownership/handoffs, architecture terminology, collaboration/typed impacts: `references/common-contracts.md` (one section per contract)
 - cybersecurity artifact implications: `references/cybersecurity-contract.md`
 - AI artifact implications: `references/ai-contract.md`
-- QA/no-loss/optimization: `references/quality-contract.md`
+- QA: `references/quality-contract.md`
 - artifact identity: `references/artifact-intent.md`
 - document control/records: `references/document-control-and-records.md`
 - information/document engineering: `references/document-engineering.md`
@@ -161,27 +160,21 @@ Load only the smallest material method set, but never hide capability. Every rou
 - Document QA: `references/document-domain-qa.md`
 - complete-artifact assurance: `references/final-artifact-assurance.md`
 - governance authoring: `references/governance-authoring.md`
-- candidate/runtime regressions: `references/acceptance-scenarios.md`
-- stable authority routing: `references/routing.md`
 - business and service administration operations: `references/business-service-admin.md`
-- corporate registers (entity, decisions, authority), plugin/MCP Terms of Use register, policy/SOP lifecycle and receipt evidence, worker compliance evidence, electronic-system and periodic-report registers: `references/corporate-operations.md`
+- corporate registers (entity, decisions, authority), plugin/MCP Terms of Use register, policy/SOP lifecycle and receipt evidence, worker compliance evidence, electronic-system and periodic-report registers, Document parts of the annual operator report (LKO): `references/corporate-operations.md`
 - employee lifecycle documents, registers and procedures, aggregate employee data for reporting: `references/corporate-hr-records.md`
 - customer and fixed-term employment contracts from controlled templates, contract register, validity tracking, customer document completeness: `references/corporate-contracts.md`
 
-The `references/l2-*.json` files hold Level-2 document text moved here, edited only to fit method use; it is unapproved as a skill method. Read the `text` field under `sections`.
+Read the `text` field under `sections` of the `references/l2-*.json` files.
 - classifying an artifact by role, audience, use class, format, template and status: `references/l2-doc-artifact-intent.json`
 - controlled metadata, document register and filing, controlled change sequence: `references/l2-doc-control-records.json`
 - source resolution, production lifecycle gates from intent to readback, writing quality: `references/l2-doc-document-engineering.json`
-- recording a Document QA finding: `references/l2-doc-domain-qa.json`
 - final QA checklist for a complete deliverable: `references/l2-doc-final-assurance.json`
 - styles, typography, page, list and table rules, per-format rules, document use profiles, official assets, language, governance document structure: `references/l2-doc-format-production.json`
-- Work ID repository pointers, minimum readback, resume and re-entry, adopting existing work, pre-implementation readiness baseline: `references/l2-work-records.json`
+- Work ID repository pointers, minimum readback, resume and re-entry, pre-implementation readiness baseline: `references/l2-work-records.json`
 
 ### Reference files in a routed answer
-When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
-- References read: the files, or `none named`.
-- Named but not read: the files with the reason, or `none`.
-- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. Report this in the Application report form of the `lunanet-hra` skill.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -202,4 +195,4 @@ For actual QA, load `references/document-domain-qa.md` and `references/quality-c
 Stop or return a typed issue when material authority/source/canonical identity/required Professional truth is unresolved, stale, contradictory, insufficient, or outside authorization; when redaction authority/method is inadequate; when a mutation would overwrite protected evidence; or when stage state would be inflated. Do not create convenience canonical duplicates or project-transient Skill rules.
 
 ### Provider boundary
-Native/provider tools are execution mechanisms, not Professional authority. Host adapter files (for example `agents/openai.yaml`), when present, and assets are adapter/presentation only and cannot change Professional Responsibility, lifecycle, QA, routing authority, or acceptance state.
+Native/provider tools are execution mechanisms, not Professional authority.

@@ -20,6 +20,3 @@ Partner/channel recommendation != partner approval. Opportunity attractiveness !
 
 ## Market size from two directions
 Calculate the size from the top (total market narrowed step by step) and from the bottom (reachable customers x realistic use x price). Write the assumption and source of each step. Explain a large gap between the two before using either; do not average them.
-
-## Optimization strengthening
-Prioritize sustainable customer/revenue outcome over activity breadth. Select the minimum sufficient segment, proposition and GTM/channel set that preserves evidence, fit, qualification and handoff; do not expand channels without material incremental value.

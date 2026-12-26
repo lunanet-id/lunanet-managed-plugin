@@ -46,7 +46,6 @@ Potential lenses:
 
 Potential lenses:
 
-- Legal applicability first when required;
 - Finance calculation basis;
 - budget/accrual;
 - accounting treatment;
@@ -69,7 +68,7 @@ Before finalizing a material integrated position, ask:
 - Are taxes, exclusions and timing explicit where material?
 - Are cash and accounting effects distinguished?
 - Is project/solution input being consumed rather than overwritten?
-- Is Legal applicability required?
+- Does the meaning of a regulation or contract need Legal?
 - Is the recommendation actionable but still within approval authority?
 - Is there a hidden SoD conflict?
 - Does the recommendation create vendor lock-in or continuity risk?
@@ -83,7 +82,4 @@ When evidence supports a clear position, state it. When evidence does not, ident
 
 
 ## Technology-economics integration
-Include authoritative technology economics as a Finance lens when material, but do not collapse Solution technical ownership, Commercial pricing/offer authority, Project controls, Legal applicability or human approval. Use `Business Objective -> Applicable Lenses -> Lens Findings -> Contradictions/Dependencies -> Reconciliation -> Integrated Position -> Approval/Handoff`.
-
-## Optimization strengthening
-Integrate affordability, lifecycle economics, cash timing, sourcing strategy, vendor risk and approval/SoD without collapsing their owners. Optimize only after comparable basis and required controls are preserved; stop when the decision is sufficiently supported.
+Include authoritative technology economics as a Finance lens when material, but do not collapse Solution technical ownership, Commercial pricing/offer authority, Project controls, Legal interpretation or human approval.

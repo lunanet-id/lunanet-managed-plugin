@@ -7,7 +7,7 @@ For material positioning/campaign work define objective, audience/segment, buyin
 
 Commercial owns market-facing message strategy within current Brand controls. Do not create new Brand authority.
 
-Position and message are approved by the authorized approver before copy is written. A change to either reopens the copy that depends on it. The promise in an advertisement is the same as on its destination page: offer, condition, scope and price basis.
+State the proposed position and message first; copy written with them is a DRAFT. A change to position or message reopens the copy that depends on it. The promise in an advertisement is the same as on its destination page: offer, condition, scope and price basis.
 
 Prevent unsupported superiority, invented customers/partners/certifications/SLA/coverage, generic technology language without customer value, channel-first plans without commercial objective and message sprawl that obscures the primary proposition.
 

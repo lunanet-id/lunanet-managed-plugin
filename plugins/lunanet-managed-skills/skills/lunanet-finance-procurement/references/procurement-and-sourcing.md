@@ -71,11 +71,6 @@ A useful pattern is:
 ## Procurement routes
 Distinguish materially applicable routes without forcing one: direct vendor purchase; authorized distributor/reseller; local partner/reseller; RFI/RFQ/RFP/tender; framework/blanket arrangement; cloud/platform marketplace; lease/rental; subscription; managed/recurring service.
 
-Normalize quantity, unit, spec/scope, tax, currency/FX, freight, install, exclusions, payment, warranty/support, lead time, validity, recurring/one-time and bundled/optional basis before ranking. Best value, not lowest price, controls the recommendation. Award/PO/commitment remains human authority.
-
-## Optimization strengthening
-Scale sourcing effort to materiality, competition/risk and decision need. Prefer the simplest sufficient acquisition path that preserves SoD, comparable evaluation, supplier continuity, auditability and exit/recovery; avoid procurement complexity without material value.
-
 ## Stock position and replenishment
 For stocked items such as ONT, SFP and spare parts:
 - available position = stock on hand + quantity on order - quantity already promised;

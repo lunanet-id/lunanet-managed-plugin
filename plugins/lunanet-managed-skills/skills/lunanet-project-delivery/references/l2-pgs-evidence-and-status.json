@@ -1,21 +1,11 @@
 {
  "id": "l2-pgs-evidence-and-status",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
- ],
  "sections": [
   {
-   "row": 1116,
-   "doc": "LUN-PGS-001",
-   "lines": "1855-1862",
    "heading": "26.3 Deterministic Recovery Chain",
    "text": "## **26.3 Deterministic Recovery Chain**\n\nAt a material continuation boundary an authorized executor MUST be able to resolve, as applicable:\n\nCURRENT MASTER CONTEXT \\-\\> ENTERPRISE PROJECT REGISTER \\-\\> PROJECT MASTER CONTEXT \\-\\> PROJECT CONTROL INDEX \\-\\> CURRENT UIR RECORD SET \\-\\> CURRENT APPROVED MASTER CONCEPT \\-\\> CURRENT BLUEPRINT / PROJECT ARCHITECTURE \\-\\> CURRENT APPLICABLE DPWS PROFILE / EQUIVALENT MAPPING \\-\\> CURRENT APPLICABLE DPAS PRODUCT ARCHITECTURE PROFILE / EQUIVALENT SPECIALIZATION \\-\\> CURRENT APPLICABLE GLOBAL PRODUCT UI/UX GOVERNANCE / PRODUCT-PLATFORM UI/UX PROFILE OR EQUIVALENT / FOUNDATION OR EQUIVALENT / CANONICAL DESIGN-ROUTING & DESIGN-FREEZE STATE \\-\\> PROJECT TRACKER \\-\\> CURRENT BASELINES / AUTHORITIES \\-\\> MATERIAL ACTUAL-STATE / EVIDENCE SOURCES \\-\\> LAST ACCEPTED CONTROL BOUNDARY \\-\\> OPEN WORK / BLOCKERS \\-\\> EXACT NEXT SAFE / AUTHORIZED ACTION.\n\nDPWS/DPAS steps are conditional on material applicability and MUST carry explicit N/A basis when omitted. Product UI/UX recovery steps are conditional on material applicability and MUST carry explicit N/A basis when omitted; the Project recovery chain resolves authoritative pointers/state and does not reconstruct Product UI/UX substance.\n"
   },
   {
-   "row": 1118,
-   "doc": "LUN-PGS-001",
-   "lines": "1867-1870",
    "heading": "26.5 Planned Pause and Resume",
    "text": "## **26.5 Planned Pause and Resume**\n\nBefore a planned material pause, synchronize Tracker, Project Control Index, Continuity & Work History, PMC where stable routing/context changed, and material checkpoint/evidence pointers. Resume SHOULD reverify only newly changed, stale, conflicting, uncertain or materially invalidated state. A new chat/model/executor does not itself invalidate still-valid authority or evidence.\n"
   }

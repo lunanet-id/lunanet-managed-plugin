@@ -1,14 +1,7 @@
 {
  "id": "l2-pgs-project-delivery-architecture",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
- ],
  "sections": [
   {
-   "row": 1013,
-   "doc": "LUN-PGS-001",
-   "lines": "1054-1059",
    "heading": "15.4 Execution Control Contract",
    "text": "## **15.4 Execution Control Contract**\n\nA material work package MUST proportionally resolve:\n\nWork Package → Expected Outcome → Execution Mode → Execution Owner/PIC/Party → Required Competency/Authorization → Resource/Capacity → Entry/Readiness Conditions → Applicable Authority/Method → Material Dependencies → Execution Window/Schedule → Expected Evidence → Verification/Inspection/Test → Acceptance Authority/Basis → Deviation/Stop/Escalation Condition.\n"
   }

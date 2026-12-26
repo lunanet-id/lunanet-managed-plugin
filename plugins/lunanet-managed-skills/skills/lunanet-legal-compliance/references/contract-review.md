@@ -40,7 +40,7 @@ Check, per contract or template revision:
 2. Apply the checklist; cite the article and the primary source.
 3. Write each finding: article, issue, exposure, corrective direction, owner, decision owner.
 4. Return Finance, Commercial and Document & Operations impacts as typed impacts.
-5. Escalate content decisions to the decision owner. A contract within the approved standard position needs no Director approval; a deviation or RED LINE does.
+5. Escalate content decisions to the decision owner. Complete the review and name each deviation or RED LINE.
 
 ## Boundaries
 

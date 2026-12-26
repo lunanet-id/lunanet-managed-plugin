@@ -55,6 +55,6 @@ NONE - EVIDENCE ONLY
 
 
 ## Target boundary
-Visible, human-experience implementation in an affected Design & Product UIUX scope does not start until Design & Product UIUX reports a recorded explicit artifact approval with every stated condition met and an active Design Freeze, or a recorded valid exception, from the approver named in LUN-APV-001 §9; unrelated non-visible engineering whose own requirements, architecture, readiness and action authorization are met is not held by this gate.
+Visible, human-experience implementation in an affected Design & Product UIUX scope does not start until Design & Product UIUX reports a recorded explicit artifact approval with every stated condition met and an active Design Freeze, or a recorded valid exception, from the approver named in LUN-APV-001 §9.1, where the user's request to build the design is that approval; unrelated non-visible engineering whose own requirements, architecture, readiness and action authorization are met is not held by this gate.
 
 Engineering implements the current approved design and verifies Design-vs-Actual. Design & Product UIUX retains Experience Architecture, design authority, visual approval and Design Freeze. Device/browser/runtime/accessibility feasibility is an Engineering impact return, not design ownership. Never silently redesign in code.

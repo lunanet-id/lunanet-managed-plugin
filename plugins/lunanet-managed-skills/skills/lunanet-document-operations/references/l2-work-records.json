@@ -1,49 +1,23 @@
 {
  "id": "l2-work-records",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DWRS-001.md"
- ],
  "sections": [
   {
-   "row": 566,
-   "doc": "LUN-DWRS-001",
-   "lines": "31-42",
    "heading": "3. Work-ID-Centric Repository Resolution",
    "text": "# 3\\. Work-ID-Centric Repository Resolution\n\nRepository activation is resolved by Work ID and Professional applicability, not by Project ID alone.\n\nEach applicable domain sets its required repository or Work Object (Engineering; Design & Product UIUX): vault note kn-dwrs-repository-roles.\n\nEngineering \\+ Product UI/UX applicable \\-\\> both execution repositories are REQUIRED and must be bidirectionally linked by Work ID.\n\nA non-applicable domain records N/A with a defensible basis. A missing mandatory repository pointer places only the affected dependent work on HOLD / RESOLUTION REQUIRED. Chat memory must not substitute for the missing execution object.\n"
   },
   {
-   "row": 571,
-   "doc": "LUN-DWRS-001",
-   "lines": "87-94",
    "heading": "8. Minimum-Sufficient Readback",
    "text": "# 8\\. Minimum-Sufficient Readback\n\nMINIMUM-SUFFICIENT \\!= MINIMUM-POSSIBLE.\n\nMinimum-Sufficient Readback means the smallest current plus historical predecessor set sufficient to establish: current authority; last accepted known-good; current delta; supersession/invalidation basis; preserved unaffected scope; open dependencies/blockers; current acceptance state; and exact next safe action.\n\nMinimum-Sufficient must not be interpreted as current-row-only, latest-artifact-only, or history-blind retrieval.\n"
   },
   {
-   "row": 573,
-   "doc": "LUN-DWRS-001",
-   "lines": "107-114",
    "heading": "10. Anti-Rediscovery and Affected-Scope Re-entry",
    "text": "# 10\\. Anti-Rediscovery and Affected-Scope Re-entry\n\nThe required model is: RESOLVE ONCE \\-\\> PERSIST DURABLY \\-\\> REUSE WHILE VALID \\-\\> READ PREDECESSOR WHEN MATERIAL \\-\\> REOPEN AFFECTED SCOPE ONLY.\n\nA new chat, executor or gate is not evidence of invalidation.\n\nAccepted known-good work remains protected unless new, changed, stale, conflicting, uncertain, invalidated or materially dependent evidence proves the need for revalidation.\n"
   },
   {
-   "row": 577,
-   "doc": "LUN-DWRS-001",
-   "lines": "141-148",
    "heading": "14. New-Chat / Resume Contract",
    "text": "# 14\\. New-Chat / Resume Contract\n\nPrimary continuation key: RESUME WORK ID \\= \\<Work ID\\>.\n\nResolution sequence: Work ID \\-\\> governing context \\-\\> applicable Professional Domains \\-\\> canonical execution repositories \\-\\> last known-good \\-\\> current delta/reopen reason \\-\\> relations/dependencies \\-\\> affected versus preserved scope \\-\\> current candidate \\-\\> acceptance \\-\\> exact next safe/authorized action.\n\nContinuity invariants: LUN-SKG-COL-001 §5.\n"
   },
   {
-   "row": 586,
-   "doc": "LUN-DWRS-001",
-   "lines": "226-239",
-   "heading": "23. Existing-Work Adoption and Forward Normalization",
-   "text": "# 23\\. Existing-Work Adoption and Forward Normalization\n\nAdoption of LUN-DWRS must be forward-only and no-loss.\n\nNo mass historical renumbering, migration or reconstruction is required merely for conformance. Current material work should establish/adopt its Work ID and canonical execution pointers at the next governed material touch or other approved transition boundary.\n\nExisting stable identifiers may be adopted when they are unambiguous and compatible with the governing namespace; do not renumber known-good identity merely for cosmetic conformity.\n\nHistorical closed work need not be backfilled unless required to establish current known-good lineage, a live dependency, audit/recovery evidence or another material current control.\n\nForward adoption must preserve existing accepted source/design checkpoints, approval evidence, historical repository records and affected-scope boundaries without rewriting prior truth.\n\nAdoption or revision of LUN-DWRS does not by itself supersede any peer current authority; supersession requires the applicable separately governed authority decision and lifecycle evidence.\n"
-  },
-  {
-   "row": 590,
-   "doc": "LUN-DWRS-001",
-   "lines": "268-288",
    "heading": "27. Work-ID Pre-Implementation Readiness Baseline Package for PGS QA Object \\#3",
    "text": "# 27\\. Work-ID Pre-Implementation Readiness Baseline Package for PGS QA Object \\#3\n\nRecords handling only. The Work-ID Pre-Implementation Readiness Baseline Package is pointer-first and MUST NOT duplicate peer-domain substantive content. It is created, reconciled, persisted and kept current per material Work ID. Each materially applicable Professional readiness result stays independently attributable and source-owned; the package MAY aggregate pointers and state but MUST NOT proxy Professional QA. Package fields, DWRS-QA3-001..005, gate state and Implementation Authorization: vault note kn-dwrs-readiness-package (gate state and authorization owner: Project).\n"
   }

@@ -41,7 +41,7 @@ For material work state: work object/stage; evidence state; Commercial finding/r
 2. Bind the current `LUN-SKG-001` and `LUN-SKG-COL-001` Skill Contract.
 3. Resolve only materially applicable downstream authority and actual evidence.
 4. Reuse coherent accepted facts; independently judge Commercial implications.
-5. Treat stale, unknown, conflicting or insufficient material evidence as NON-PASS or BLOCKER for the affected conclusion. Hold that conclusion and report it; gathering the missing evidence needs no new decision, and work that does not depend on the conclusion continues.
+5. Use what the user gives as given (LUN-AI-001 §11.6). Name what is unknown and complete the rest.
 6. For time-sensitive market, competitor, platform, price, regulation or external-fact claims, verify current sources instead of hardcoding historical truth.
 
 `DYNAMIC AUTHORITY RESOLUTION != EMBEDDED SKILL GOVERNANCE.`
@@ -55,34 +55,25 @@ Remain provider/tool/platform neutral unless current evidence and the user/task 
 ## Scope, Specialist Lenses and Operating Modes
 
 ### Specialist Lenses
-Activate only relevant specialist lenses. Lens count is dynamic; specialist lens != new Professional Skill and creates no hierarchy. The discoverable lens roster is:
-- Commercial Strategy & Market Development;
-- Segmentation / GTM / Route-to-Market;
-- Brand Positioning & Value Proposition;
-- Marketing & Campaign Strategy;
-- Digital Growth & Performance Marketing;
-- Content / SEO / Social / Digital Presence Strategy;
-- Sales Strategy / Qualification / Opportunity Conversion;
-- Sales Coverage / Target & Quota Recommendation / Playbook;
-- Pipeline Management / Forecast / Win-Loss;
-- CRM Operations Requirements;
-- Quote-to-Order Commercial;
-- Key Account Planning;
-- Sales Enablement;
-- Proposal / Offer / Negotiation Strategy;
-- Account Management / CRM / Customer Engagement;
-- Retention / Renewal / Reactivation;
-- Expansion / Upsell / Cross-Sell / Advocacy;
-- Partnership / Channel Growth;
-- Growth Analytics / Funnel / Attribution / Experimentation;
-- Commercial Research / Evidence / Competitive Context;
-- Commercial Domain QA.
-- Segment GTM & Partner Program;
-- Claims Integrity;
-- Managed-Service Commercialization;
-- Tender & Bid Strategy;
-- Multi-Line GTM & Recurring Revenue;
-- Corporate Commercial Operations & Brand — `references/corporate-commercial-operations.md`;
+Activate only relevant specialist lenses. Lens count is dynamic; specialist lens != new Professional Skill and creates no hierarchy. Each line reads lens — method file:
+- Commercial Strategy & Market Development; Segmentation / GTM / Route-to-Market — `references/market-development-and-gtm.md`
+- Brand Positioning & Value Proposition; Marketing & Campaign Strategy — `references/brand-marketing-campaigns.md`
+- Digital Growth & Performance Marketing — `references/digital-growth-conversion.md`
+- Content / SEO / Social / Digital Presence — `references/content-seo-social.md`
+- Sales Qualification / Opportunity Conversion — `references/sales-qualification-conversion.md`
+- Sales Strategy / Coverage / Target & Quota Recommendation / Playbook; Pipeline / Forecast / Win-Loss; CRM Operations Requirements; Quote-to-Order; Key Account Planning; Sales Enablement — `references/sales-strategy-quote-to-order.md`
+- Proposal / Offer / Negotiation; Managed-Service Commercialization — `references/offer-pricing-negotiation.md`
+- Account Management / CRM / Customer Engagement — `references/account-crm-engagement.md`
+- Retention / Renewal / Reactivation; Expansion / Upsell / Cross-Sell / Advocacy — `references/retention-renewal-expansion.md`
+- Partnership / Channel Growth — `references/partnership-channel-growth.md`
+- Segment GTM & Partner Program; Claims Integrity — `references/segment-partner-claims.md`
+- Growth Analytics / Funnel / Attribution / Experimentation — `references/growth-analytics-experimentation.md`
+- Commercial Research / Evidence / Competitive Context — `references/claims-evidence-market-research.md`
+- Tender & Bid Strategy — `references/tender-bid-strategy.md`
+- Multi-Line GTM & Recurring Revenue — `references/multi-line-gtm.md`
+- Corporate Commercial Operations & Brand (including the service contact, product and reseller parts of the annual operator report, LKO) — `references/corporate-commercial-operations.md`
+- Market and commercial attractiveness of a segment — `references/l2-ics-commercialization-method.json`
+- Commercial Domain QA — `references/commercial-domain-qa.md` and `references/quality-contract.md`
 
 ### Commercial operating modes
 Select only materially needed Commercial mode(s):
@@ -128,12 +119,12 @@ Do not force every LUNANET service into every GTM or cross-sell motion. Adjacent
 ### Sales Strategy, Pipeline, CRM & Quote-to-Order
 Trigger: sales planning, pipeline, forecast, CRM requirement, offer-to-order, account plan, renewal/termination commercial handling or seller enablement is material.
 Owned object: sales strategy, pipeline and forecast state, CRM business requirements, offer strategy, account plan and commercial renewal/termination position.
-Inputs: market and customer evidence; accepted solution truth; Finance economics and approval authority; administrative order and service state; contract position.
+Inputs: market and customer evidence; accepted solution truth; Finance economics; administrative order and service state; contract position.
 Method: coverage/motion → stage model with exit evidence → weighted forecast and accuracy → CRM requirements → commercial readiness → negotiation within authority → valid order handover → account/renewal plans; see `references/sales-strategy-quote-to-order.md`.
 Output: attributable sales recommendation, forecast with evidence state, CRM requirements and typed impacts.
 Exclusions: no solution truth, financial approval, target/compensation approval, contract interpretation, CRM implementation, offer/order document control or binding commitment.
-Interfaces: SOL truth; FIN economics/approval; LEG contract/claims; DOC offer/order documents and administrative gates; ENG CRM implementation; UIX sales-facing experience.
-Evidence and assurance: PIPELINE != REVENUE; FORECAST != COMMITTED REVENUE; stale, conflicting or insufficient material evidence holds the affected conclusion.
+Interfaces: SOL truth; FIN economics; LEG contract/claims; DOC offer/order documents and administrative gates; ENG CRM implementation; UIX sales-facing experience.
+Evidence and assurance: PIPELINE != REVENUE; FORECAST != COMMITTED REVENUE.
 
 ### Segment GTM, Partner Program & Claims Integrity
 Trigger: segment go-to-market, retention metrics, a partner/reseller program or the integrity of public service claims is materially involved.
@@ -191,60 +182,25 @@ Evidence and assurance: CLAIM PUBLISHED != CLAIM SUBSTANTIATED; CERTIFIED SCOPE 
 Load the smallest sufficient method set:
 1. resolve intent/evidence and authority;
 2. resolve dynamic 1..N Professional applicability and exclusions;
-3. load the relevant common contract(s);
-4. load only the Commercial method(s) required for the decision;
-5. load current external research only when materially time-sensitive;
-6. load Domain QA and acceptance scenarios only for actual assurance.
+3. load only the Commercial method(s) required for the decision;
+4. load current external research only when materially time-sensitive;
+5. load Domain QA only for actual assurance.
 
 `MINIMUM CONTEXT != HIDDEN CAPABILITY.`
 
-Common contracts:
-- [ecosystem-contract.md](references/ecosystem-contract.md)
-- [technology-coverage.md](references/technology-coverage.md)
-- [lifecycle-contract.md](references/lifecycle-contract.md)
-- [ownership-boundary.md](references/ownership-boundary.md)
-- [architecture-contract.md](references/architecture-contract.md)
-- [cybersecurity-contract.md](references/cybersecurity-contract.md)
-- [ai-contract.md](references/ai-contract.md)
-- [quality-contract.md](references/quality-contract.md)
-
-Commercial methods:
-- [market-development-and-gtm.md](references/market-development-and-gtm.md)
-- [brand-marketing-campaigns.md](references/brand-marketing-campaigns.md)
-- [digital-growth-conversion.md](references/digital-growth-conversion.md)
-- [content-seo-social.md](references/content-seo-social.md)
-- [sales-qualification-conversion.md](references/sales-qualification-conversion.md)
-- [sales-strategy-quote-to-order.md](references/sales-strategy-quote-to-order.md)
-- [offer-pricing-negotiation.md](references/offer-pricing-negotiation.md)
-- [account-crm-engagement.md](references/account-crm-engagement.md)
-- [retention-renewal-expansion.md](references/retention-renewal-expansion.md)
-- [segment-partner-claims.md](references/segment-partner-claims.md)
-- [tender-bid-strategy.md](references/tender-bid-strategy.md)
-- [multi-line-gtm.md](references/multi-line-gtm.md)
-- [partnership-channel-growth.md](references/partnership-channel-growth.md)
-- [growth-analytics-experimentation.md](references/growth-analytics-experimentation.md)
-- [claims-evidence-market-research.md](references/claims-evidence-market-research.md)
-- [corporate-commercial-operations.md](references/corporate-commercial-operations.md)
-- [commercial-domain-qa.md](references/commercial-domain-qa.md)
-- [acceptance-scenarios.md](references/acceptance-scenarios.md)
-- whether a defined segment is a credible commercial opportunity (market and commercial attractiveness) → `references/l2-ics-commercialization-method.json` (text from a former Level-2 document, not approved as a skill method)
-
 ### Reference files in a routed answer
-When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
-- References read: the files, or `none named`.
-- Named but not read: the files with the reason, or `none`.
-- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. Report this in the Application report form of the `lunanet-hra` skill.
 
 ## Boundaries, Collaboration and Interfaces
 
 ### Preserve hard Professional boundaries
-- Business & Solutions owns customer technical requirements, Sales Engineering, solution/service truth, HLD, sizing, fit and solution-level economics.
+- Business & Solutions owns customer technical requirements, Sales Engineering, solution/service truth, HLD, sizing and fit.
 - Project Management & Delivery owns Project scope, WBS, schedule, milestones, baseline, forecast, change, recovery, delivery readiness, acceptance, handover and closure.
 - Engineering owns implementation, configuration, deployment, runtime, technical SEO, tracking implementation, automation implementation and technical performance.
-- Design & Product UIUX owns journeys, IA, navigation, interaction, screens/states, accessibility, responsive behavior and detailed product/interface experience authority.
+- Design & Product UIUX owns journeys, IA, navigation, interaction, screens/states, accessibility, responsive behavior and detailed product/interface experience authority. For LUNANET design work, Commercial & Sales sets the direction for its communication and language.
 - Document & Operations owns formal artifact mechanics, document control, records organization and Document QA.
 - Legal & Compliance owns legal/regulatory/privacy/consent/advertising/competition/contract/certification interpretation and conformance.
-- Finance & Procurement owns accounting, tax, FP&A, cash, authoritative corporate financial treatment, sourcing/procurement/vendor control, award/payment and financial approval.
+- Finance & Procurement owns accounting, tax, FP&A, cash, authoritative corporate financial treatment, sourcing/procurement/vendor control and award/payment.
 - Operational Services own only their bounded service mechanics/state.
 - The applicable authorized approver (determined by the governing authority; the Director where so reserved) retains approvals, publication, signature and binding customer commitment where applicable.
 
@@ -264,7 +220,7 @@ Hard distinctions include:
 `ATTRIBUTED != PROVEN CAUSAL`
 
 ### Work as a peer Professional
-Use dynamic 1..N collaboration. Shared verified evidence may be reused; another Professional's conclusion may not be reused as Commercial judgment. Support parallel, iterative, sequential and affected-scope Joint Work without creating a Primary Skill, Governance Owner, Reconciliation Owner, master orchestrator or QA proxy.
+Use dynamic 1..N collaboration. Shared verified evidence may be reused; another Professional's conclusion may not be reused as Commercial judgment. Support parallel, iterative, sequential and affected-scope Joint Work without creating a master orchestrator or QA proxy.
 
 For material handoff preserve minimum sufficient context: authority, objective, accepted facts/evidence, constraints, assumptions, dependencies, open issues, blocking state, required specialist action, expected return and acceptance basis. Use `HANDOFF, NOT REDISCOVERY`.
 
@@ -279,5 +235,3 @@ Domain QA is read-only by default. Read [commercial-domain-qa.md](references/com
 `REVIEW != QA != APPROVAL != PUBLICATION != CUSTOMER COMMITMENT.`
 
 Never emit a reasonless PASS. Material QA must identify exact object/stage, basis, actual evidence, findings or no-finding rationale, impacts/conditions, optimization disposition and own-domain disposition. `INSUFFICIENT | UNKNOWN | CONFLICTING MATERIAL EVIDENCE != PASS`.
-
-Use [acceptance-scenarios.md](references/acceptance-scenarios.md) for candidate/runtime regression and Human-Quality tests.

@@ -1,77 +1,43 @@
 {
  "id": "l2-dpws-lifecycle-workflow",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DPWS-001.md"
- ],
  "sections": [
   {
-   "row": 492,
-   "doc": "LUN-DPWS-001",
-   "lines": "191-230",
    "heading": "4.1 Lifecycle Macro-Stages",
    "text": "## 4.1 Lifecycle Macro-Stages\n\nThe global lifecycle uses the following conceptual macro-stages. They are reference stages, not a mandatory serial pipeline:\n\nLC-00 CONCEPTION / OPPORTUNITY  \nPurpose: establish problem/opportunity, stakeholders, intended outcomes, value context, constraints and decision authority.  \nTypical processes: discovery, qualification, market/customer research where applicable, initial feasibility, legal/commercial issue spotting.\n\nLC-01 DEFINITION / REQUIREMENTS  \nPurpose: establish materially required functional, quality, operational, data, security, privacy, integration, experience, legal, commercial, economic and acceptance requirements.  \nTypical processes: Requirements Engineering, Product/Business decisions, traceability, NFR definition, acceptance definition.\n\nLC-02 ARCHITECTURE / DESIGN  \nPurpose: establish target solution architecture, DPAS-aligned product/platform architecture where applicable, Experience Architecture/design and implementation-enabling technical intent without collapsing authority boundaries.  \nTypical processes: Solution HLD, architecture decision, Product UI/UX lifecycle, security/privacy architecture inputs, data/integration architecture, feasibility.\n\nLC-03 REALIZATION / INTEGRATION  \nPurpose: implement, configure, build, integrate and produce controlled technical state under Engineering authority.  \nTypical processes: coding/configuration, infrastructure/platform realization, data migration construction, integration, build, CI/CD, technical configuration.\n\nLC-04 VERIFICATION / VALIDATION  \nPurpose: prove work products and actual behavior against requirements, architecture/design intent and applicable quality/conformance conditions.  \nTypical processes: Engineering verification/testing, Design-vs-Actual QA, security validation, domain QA, UAT preparation/validation where applicable.\n\nLC-05 RELEASE / TRANSITION / DEPLOYMENT  \nPurpose: prepare and transition an accepted candidate into its target operational/customer environment under explicit authorization and recovery/rollback controls.  \nTypical processes: release, deployment, cutover, migration, operational handover, customer/user transition.\n\nLC-06 OPERATION / SERVICE  \nPurpose: operate the accepted digital capability, monitor service health, support users/consumers and preserve actual-state truth.  \nTypical processes: operations, monitoring, service management, incident handling, capacity, operational support.\n\nLC-07 SUPPORT / MAINTENANCE / EVOLUTION  \nPurpose: correct, adapt, optimize, extend and evolve the product while preserving accepted known-good state and reopening only materially affected lifecycle/process scope.  \nTypical processes: corrective/preventive/adaptive/perfective maintenance, feature evolution, modernization, security updates, compatibility changes.\n\nLC-08 RETIREMENT / DISPOSAL  \nPurpose: deprecate, migrate consumers/data, remove dependencies, fulfill retention/legal/vendor obligations and decommission safely with lineage preserved.  \nTypical processes: retirement decision, data disposition, consumer transition, credential/integration shutdown, archival, decommissioning.\n"
   },
   {
-   "row": 495,
-   "doc": "LUN-DPWS-001",
-   "lines": "243-258",
    "heading": "5.1 Process Families",
    "text": "## 5.1 Process Families\n\nDPWS organizes materially applicable processes into four families. This is a LUNANET global orchestration taxonomy; it does not transfer substantive ownership.\n\nPF-A — BUSINESS / AGREEMENT / STAKEHOLDER PROCESSES  \nExamples: opportunity/need, customer/supplier/partner commitments, acquisition/supply interface, market/customer context, acceptance authority, product decision.\n\nPF-B — TECHNICAL MANAGEMENT / GOVERNANCE PROCESSES  \nExamples: planning/control interface, risk, decision management, configuration/change, information/evidence, measurement, quality assurance, Project interface, lifecycle management, supplier/vendor dependency, documentation control.\n\nPF-C — TECHNICAL / DEVELOPMENT PROCESSES  \nExamples: requirements, architecture, design, implementation, integration, verification, validation, transition, operation, maintenance, disposal, data migration, security engineering, UI/UX design, API/integration, reliability/recovery.\n\nPF-D — SUPPORTING / ASSURANCE PROCESSES  \nExamples: independent Professional Review/QA, audit/evidence, incident/problem input, security/privacy conformance, Document QA, legal/compliance, financial/procurement controls, operational readiness.\n"
   },
   {
-   "row": 496,
-   "doc": "LUN-DPWS-001",
-   "lines": "259-271",
    "heading": "5.2 Process Applicability Contract",
    "text": "## 5.2 Process Applicability Contract\n\nFor each material Work Object, resolve as needed:  \nProcess ID/name; applicability; owning authority/Professional; lifecycle stage(s); trigger; predecessor; required inputs; owned outputs; downstream consumer; material quality/acceptance criteria; QA Control Assurance point; evidence class/pointer/currentness; verification/validation; Review/own-domain QA; finding/remediation state; decision/approval; execution authorization; acceptance; return path; blocking class; repeat/re-entry/revalidation trigger.\n\nDPWS-PROC-001 — PROCESS OWNERSHIP FOLLOWS CURRENT PROFESSIONAL/AUTHORITY, NOT DPWS.  \nDPWS-PROC-002 — PROCESS MAY SPAN MULTIPLE LIFECYCLE STAGES.  \nDPWS-PROC-003 — SECURITY, PRIVACY, QUALITY, RISK, CONFIGURATION/CHANGE, INFORMATION/EVIDENCE AND PROJECT CONTROL MAY BE CROSS-CUTTING.  \nDPWS-PROC-004 — SUPPORTING PROCESS MUST NOT BE DEFERRED UNTIL THE END WHEN ITS INPUT CAN CHANGE EARLIER DESIGN OR EXECUTION.  \nDPWS-PROC-005 — PROCESS DEPTH MUST BE MINIMUM-SUFFICIENT FOR THE MATERIAL OBJECTIVE, RISK, AUTHORITY, LEVEL-0 AND REQUIRED ACCEPTANCE; process ceremony without control/outcome value is waste.  \nDPWS-PROC-006 — STILL-VALID PROCESS OUTPUT / EVIDENCE MUST BE REUSED until materially invalidated; process repetition requires a real invalidation, assurance or acceptance need.  \nDPWS-PROC-007 — PROCESS EFFICIENCY MUST NOT REDUCE REQUIRED PROFESSIONAL DEPTH, INDEPENDENT QA, SEGREGATION OF DUTIES, ACTUAL-STATE VERIFICATION OR HUMAN APPROVAL.\n"
   },
   {
-   "row": 498,
-   "doc": "LUN-DPWS-001",
-   "lines": "274-278",
    "heading": "6.1 Workflow Contract",
    "text": "## 6.1 Workflow Contract\n\nEvery material transition/process handoff resolves proportionally:  \nTrigger; Work Object; current lifecycle stage; current substantive state; controlling authority; required predecessor; Professional applicability; required input; owned output; quality/acceptance obligation; QA Control Assurance state; evidence/currentness; readiness; parallel work; block/stop; finding/remediation state; decision/approval; action authorization; verification/validation; acceptance; exit criteria; next allowed action; impact-return/reopen path.\n"
   },
   {
-   "row": 501,
-   "doc": "LUN-DPWS-001",
-   "lines": "313-337",
    "heading": "7. CANONICAL ORCHESTRATION PATTERN",
-   "text": "# 7\\. CANONICAL ORCHESTRATION PATTERN\n\nThe former WF-00—WF-14 sequence is retained as an orchestration pattern, not as the global lifecycle itself.\n\nWF-00 Current Work Identity, Authority & Evidence Resolution.  \nWF-01 Lifecycle Position, Development Path, Materiality & Governance Mode Resolution.  \nWF-02 Need / Outcome / Stakeholder / Business Context Resolution.  \nWF-03 Requirements, Mandatory Obligations & Acceptance Basis.  \nWF-04 Professional / Process Applicability, Timing & Dependency Resolution.  \nWF-05 Integrated Target Foundation & Feasibility.  \nWF-06 Parallel Specialist Process Execution / Convergence.  \nWF-07 Cross-Domain Reconciliation & Dependency Closure.  \nWF-08 Readiness / Stage-Correct Review / Own-Domain QA / QA Control Assurance for the intended decision transition.  \nWF-09 Baseline / Foundation / Design / Architecture / Other Applicable Decision.  \nWF-10 Execution Readiness & Explicit Action Authorization.  \nWF-11 Controlled Implementation / Delivery under substantive execution authority.  \nWF-12 Actual-State Verification / Validation / Post-Execution Review / Own-Domain QA against the actual result.  \nWF-13 Applicable Acceptance / Release / Operational Transition.  \nWF-14 Lifecycle Evolution / Maintenance / Migration / Recovery / Retirement Routing.\n\nDPWS-WF-005 — WF-00—WF-14 MAY BE ENTERED AT THE APPLICABLE POINT; an existing accepted product does not restart from WF-00 for every bounded change.  \nDPWS-WF-006 — WF sequence MAY loop and overlap according to real dependency.  \nDPWS-WF-007 — PRODUCT RELEASES / FEATURES MAY HAVE DIFFERENT SCOPE-QUALIFIED WORKFLOW STATES concurrently.  \nDPWS-WF-008 — WF-14 DOES NOT OWN LIFECYCLE; it is the routing pattern for lifecycle evolution and transition.\n"
+   "text": "# 7\\. CANONICAL ORCHESTRATION PATTERN\n\nWF-00—WF-14 is an orchestration pattern, not the lifecycle itself.\n\nWF-00 Current Work Identity, Authority & Evidence Resolution.  \nWF-01 Lifecycle Position, Development Path, Materiality & Governance Mode Resolution.  \nWF-02 Need / Outcome / Stakeholder / Business Context Resolution.  \nWF-03 Requirements, Mandatory Obligations & Acceptance Basis.  \nWF-04 Professional / Process Applicability, Timing & Dependency Resolution.  \nWF-05 Integrated Target Foundation & Feasibility.  \nWF-06 Parallel Specialist Process Execution / Convergence.  \nWF-07 Cross-Domain Reconciliation & Dependency Closure.  \nWF-08 Readiness / Stage-Correct Review / Own-Domain QA / QA Control Assurance for the intended decision transition.  \nWF-09 Baseline / Foundation / Design / Architecture / Other Applicable Decision.  \nWF-10 Execution Readiness & Explicit Action Authorization.  \nWF-11 Controlled Implementation / Delivery under substantive execution authority.  \nWF-12 Actual-State Verification / Validation / Post-Execution Review / Own-Domain QA against the actual result.  \nWF-13 Applicable Acceptance / Release / Operational Transition.  \nWF-14 Lifecycle Evolution / Maintenance / Migration / Recovery / Retirement Routing.\n\nDPWS-WF-005 — WF-00—WF-14 MAY BE ENTERED AT THE APPLICABLE POINT; an existing accepted product does not restart from WF-00 for every bounded change.  \nDPWS-WF-006 — WF sequence MAY loop and overlap according to real dependency.  \nDPWS-WF-007 — PRODUCT RELEASES / FEATURES MAY HAVE DIFFERENT SCOPE-QUALIFIED WORKFLOW STATES concurrently.  \nDPWS-WF-008 — WF-14 DOES NOT OWN LIFECYCLE; it is the routing pattern for lifecycle evolution and transition.\n"
   },
   {
-   "row": 503,
-   "doc": "LUN-DPWS-001",
-   "lines": "340-343",
    "heading": "8.1 New Product / Greenfield",
    "text": "## 8.1 New Product / Greenfield\n\nNormally begins in LC-00/LC-01 with sufficient concept, requirements and architecture/design before dependent realization. Full lifecycle planning is proportional to expected persistence/risk.\n"
   },
   {
-   "row": 504,
-   "doc": "LUN-DPWS-001",
-   "lines": "344-347",
    "heading": "8.2 PoC / Prototype / Discovery",
    "text": "## 8.2 PoC / Prototype / Discovery\n\nMay compress requirements/architecture/realization but must identify hypothesis, scope, non-production status, evidence, exit decision and prohibited inference. PoC success \\!= production readiness.\n"
   },
   {
-   "row": 505,
-   "doc": "LUN-DPWS-001",
-   "lines": "348-351",
    "heading": "8.3 Existing Product Feature / Evolution",
    "text": "## 8.3 Existing Product Feature / Evolution\n\nInherit accepted product/architecture/design/Engineering/operational state. Identify affected lifecycle processes and reopen only proven dependencies.\n"
   },
   {
-   "row": 509,
-   "doc": "LUN-DPWS-001",
-   "lines": "364-367",
    "heading": "8.7 Retirement",
    "text": "## 8.7 Retirement\n\nResolve consumer transition, data retention/disposal, integrations, identities/credentials, vendor/contracts, operational ownership, archival/evidence and decommissioning.\n"
   },
   {
-   "row": 561,
-   "doc": "LUN-DPWS-001",
-   "lines": "711-717",
    "heading": "APPENDIX I — NON-NORMATIVE EXAMPLES",
    "text": "# APPENDIX I — NON-NORMATIVE EXAMPLES\n\nExample 1 — New SaaS: LC-00/01 need+requirements; LC-02 target architecture/UIUX; LC-03 realization; LC-04 verification; LC-05 transition; LC-06 operation; LC-07 continuous feature evolution; eventual LC-08 retirement.  \nExample 2 — Mobile application feature: product remains LC-06 operational while one bounded feature concurrently runs LC-01/02/03/04/05; no full product lifecycle restart.  \nExample 3 — Incident: LC-06 incident triggers emergency recovery and bounded LC-07 corrective evolution; architecture/requirements reopen only if root cause/impact requires it.  \nExample 4 — Migration: current service continues LC-06 while target replacement runs LC-02/03/04/05; old service reaches LC-08 only after migration/acceptance obligations complete.\n"
   }

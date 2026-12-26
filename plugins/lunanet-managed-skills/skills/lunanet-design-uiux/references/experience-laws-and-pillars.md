@@ -19,15 +19,17 @@ Keep principle, normative rule, implementation mapping and acceptance criterion 
 
 Every material experience jointly expresses five pillars. No single pillar justifies breaking usability, accessibility, product truth or higher authority, and none may be traded away to maximize another.
 
+Depth, light, shadow, gradient, texture, realistic imagery and strong type are legitimate means in every context, used in proportion; the brand's Design System sets how much each context carries. A flat, stiff or template-like result is a defect even when every rule below is met. The pillars and the design laws direct expression; they are never a reason to remove it.
+
 ### Super High Modern
 A modern experience feels current and refined: it adapts and responds to its context, shows its state, scales through a system and still works the way users already expect.
 - Must show: current interaction patterns, responsive recomposition, clear state behavior, refined hierarchy, systematic reuse and purposeful interaction.
-- Must not be read as: futurism, cyber or neon styling, novelty navigation, trend-chasing, glass effects, excessive motion or unusual layout used only to look different.
+- Must not be read as: futurism, cyber or neon styling, novelty navigation, trend-chasing, excessive motion or unusual layout used only to look different.
 
 ### Super High Premium
-Premium is the quality people perceive when precision and restraint show in typography, spacing, hierarchy, tonal balance, micro-detail, consistency and the quality of interaction.
-- Must show: disciplined spacing and alignment, polished states, controlled elevation and borders, tonal depth, complete responsive and accessibility behavior, refined content and micro-interaction.
-- Must not be read as: dark by default, muted everything, giant typography, luxury decoration, glassmorphism, low information density or heavy animation.
+Premium is the quality people perceive when precision, depth and craft show in imagery, light, material, typography, spacing, hierarchy, tonal balance, micro-detail, consistency and the quality of interaction.
+- Must show: visible depth through elevation, light and layering, quality imagery, disciplined spacing and alignment, polished states, tonal depth, complete responsive and accessibility behavior, refined content and micro-interaction.
+- Must not be read as: flat and empty surfaces, muted everything, stacked effects without a consistent light, low information density or heavy animation.
 
 ### Super High Professional
 A professional experience is one users can understand, predict and trust: it is accurate and dependable, lets them work efficiently and is easy to learn.
@@ -37,7 +39,7 @@ A professional experience is one users can understand, predict and trust: it is 
 ### Meaningfully Interactive
 Meaningful interaction is perceptible before action, responsive during interaction and clear after the state changes.
 - Must show: discoverable actionable regions, modality-appropriate hover, focus, pressed and selected behavior, acknowledgement, visible processing or state transition, outcome and recovery.
-- Must not be read as: animating everything, cursor effects, bounce or glow, decorative motion, hover-only essential controls, or animation density offered as proof of interactivity.
+- Must not be read as: animating everything, motion that competes with the task, hover-only essential controls, or animation density offered as proof of interactivity.
 
 ### Visually Informative
 Visual information presents the right information at the right hierarchy, context and moment of interaction.

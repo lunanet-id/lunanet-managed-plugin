@@ -24,6 +24,7 @@ Do not assume the documented schema equals the actual database state.
 - Modifying an unapplied/local-only migration is permissible only when evidence proves it is not shared accepted history and current authority allows it.
 - Identify destructive/irreversible steps before execution.
 - Consider expand-migrate-contract or equivalent compatibility strategy when rolling/compatible transition is required.
+- Validate backfills and backup/restore before relying on them.
 
 ## Post-migration reconciliation
 A migration tool exit code is not sufficient acceptance.
@@ -50,14 +51,11 @@ Use actual evidence for targeted query/index/schema optimization. Do not denorma
 Application rollback and database recovery are separate concerns. Before irreversible work, understand which state can be rolled back, restored, forward-fixed, or must be recovered from backup.
 
 
-## Expanded Data Engineering
+## Data Engineering
 Include ingestion, pipelines, ETL/ELT, transformations, streaming, validation, lineage implementation, quality mechanisms, orchestration and analytics processing.
 
-## Expanded Database Engineering
+## Database Engineering
 Include physical architecture, schemas/tables/collections, indexes/query behavior, transactions, isolation, locking, concurrency, consistency, replication, partitioning, sharding, clustering, HA/failover, security, tuning, observability, upgrades, recovery and decommissioning.
-
-## Migration safety
-Applied history is evidence; do not rewrite it casually. Prefer forward corrective migration and expand-migrate-contract where applicable. Validate backfills, application paths, compatibility, backup/restore and post-migration actual state. Application rollback != database recovery.
 
 ## Knowledge graph and rule engine implementation
 
@@ -77,5 +75,5 @@ Return implementation decisions, observed results, unresolved semantic/policy qu
 4. Rehearse on a data size and distribution close to production. Timing from an almost empty table is not evidence.
 5. Remove the old structure only after readers and writers are proven to use the new one.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-eng-data-migration.json` when database migration safety or query optimization is material.

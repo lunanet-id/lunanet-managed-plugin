@@ -42,17 +42,6 @@ Project controls migration/cutover delivery architecture: waves, prerequisites, 
 ## Multi-vendor delivery
 Make interfaces, lead times, ownership, acceptance, dependencies, evidence and escalation explicit. Do not use Project coordination to hide unresolved vendor/technical/commercial accountability.
 
-## Minimum-sufficient delivery architecture gate
-Before adding Project architecture objects, apply `IMPORTANT + ESSENTIAL + SUSTAINABILITY -> EFFECTIVE -> EFFICIENT`.
-
-- Preserve the accepted outcome, scope, acceptance and authoritative readiness first.
-- Preserve required ownership, dependencies, milestones, evidence and approval/authorization paths.
-- Prefer maintainable/recoverable structures that preserve continuity and known-good controls.
-- Add only the decomposition/control needed to make delivery and acceptance sufficiently controllable.
-- Do not create an extra governance layer, work package, gate, register, meeting or reporting artifact merely for completeness.
-
-Stop architectural decomposition when accountability, dependency, acceptance and recovery are sufficiently controlled. More boxes are not automatically better Project architecture.
-
 ## Adaptive and hybrid delivery flow
 
 Select predictive, adaptive or hybrid delivery according to the accepted outcome, uncertainty, dependency structure and controlling baseline. For incremental work, connect backlog items to deliverables/work packages and accountable owners; distinguish product-value priority, delivery sequencing, readiness, completion and acceptance. Business/Product owners retain value and priority decisions; technical/design owners supply their own readiness.

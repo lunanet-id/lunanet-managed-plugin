@@ -20,45 +20,15 @@ Negative routing examples:
 - contract/legal memo → Legal/Commercial unless decision state creates Project dependency;
 - formatting/branding request → Document & Operations.
 
-## Dynamic participation
-Resolve materially applicable Professional Skills dynamically as 1..N. Do not hardcode a fixed ordinary-work roster. Material FSI/governance assurance may separately require all current Professional Skills under current authority.
-
-Use Joint Work when owned objects are materially interdependent and simultaneous reasoning avoids loss or serial rediscovery. Joint Work does not create shared substantive ownership.
-
-## Shared verified context
-Reuse verified shared facts, authority pointers, accepted decisions, baselines and evidence. Do not force every participant to rediscover them. Re-resolve only stale, changed, conflicting, uncertain, newly material or invalidated inputs.
-
-Shared context must not pre-decide another profession's judgment.
-
 ## Project impact return
-Project converts authoritative readiness/input into delivery/control consequence and may return bounded impacts including:
-- `PROJECT IMPACT`
+Project converts authoritative readiness/input into delivery/control consequence and may return bounded impacts, named as in LUN-SKG-COL-001 §17.1:
 - `SOLUTION IMPACT`
-- `ENGINEERING FEASIBILITY / ACTUAL-STATE IMPACT`
-- `EXPERIENCE REQUIREMENT / UIUX IMPACT`
-- `FINANCIAL / PROCUREMENT INPUT REQUIRED`
-- `LEGAL / COMPLIANCE REVIEW REQUIRED`
-- `COMMERCIAL INPUT / COMMITMENT REQUIRED`
-- `DOMAIN CONTENT ISSUE / DOMAIN REVIEW REQUIRED`
-- `BUSINESS / PRODUCT AUTHORITY DECISION REQUIRED`
-- `SERVICE MANAGEMENT AUTHORITY DECISION REQUIRED`
+- `PROJECT IMPACT`
+- `ENGINEERING IMPACT`
+- `DESIGN IMPACT`
+- `COMMERCIAL IMPACT`
+- `FINANCE / PROCUREMENT IMPACT`
+- `LEGAL / COMPLIANCE IMPACT`
+- `DOCUMENT / ARTIFACT IMPACT`
 
 An impact return identifies affected scope/evidence/consequence/needed decision; it does not decide for the recipient.
-
-## Authorization
-Applicability, analysis, recommendation, impact return, or QA never creates mutation/approval/execution authority. Preserve separate authorization for Project-control writes, baseline changes, approvals, downstream implementation and acceptance.
-
-## No proxy
-Never state another Skill reviewed, QA'd, approved or accepted work unless that Skill actually did so with sufficient context. Project Domain QA covers Project-owned objects only.
-
-## Professional Activation Envelope and provider-neutral execution
-When current authority or user intent requires Professional participation, consume the current Professional Activation Envelope rather than inventing a Project-local invocation workflow. Resolve Named, Dynamic 1..N, Joint Work, Full Active Roster, Review/QA, no-proxy and lifecycle-stage modifiers from current governance.
-
-Provider/native-host mechanics are adapter concerns. Project semantics must remain portable across valid PROFESSIONAL_HOST implementations, including future ACS/MCP-compatible execution, without changing Project mission, method, ownership or QA.
-
-A Skill being available, loaded, read or named is not Professional participation. Require attributable current-stage own-domain output for every required Professional. Missing required participation remains dependent/held rather than being proxied by Project or Host.
-
-## Anti-rediscovery and attributable return
-Reuse current verified authority, Project identity, baselines, decisions and evidence while still valid. Re-resolve only NEW / CHANGED / INVALIDATED / STALE / UNCERTAIN / CONFLICTING / MATERIALLY DEPENDENT scope.
-
-For material Project participation, return a bounded attributable result containing Project identity, current stage/state, evidence basis, Project-owned finding/recommendation or QA disposition, typed peer impacts/inputs, action-authorization state, conditions/risks and Exact Next Safe / Authorized Action. This return is not another Professional's judgment and does not imply approval.

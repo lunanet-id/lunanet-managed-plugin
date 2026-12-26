@@ -113,5 +113,5 @@ Vendor-neutral; RouterOS syntax and pitfalls stay in `routeros.md`.
 - A device that did not answer is reported as unknown, not as unchanged.
 - Saving the configuration is a separate step, after verification of the running state. On a platform that saves at once, the armed revert takes that role.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-ctw-remote-execution.json` when presenting operator steps for a GUI, network device, controller platform or non-shell interface.

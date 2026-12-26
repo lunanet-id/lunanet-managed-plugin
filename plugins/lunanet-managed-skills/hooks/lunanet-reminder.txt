@@ -1,1 +1,1 @@
-LUNANET: for material LUNANET work apply the current HRA binding first; HRA orchestrates; precedence HRA -> Professional Skills -> third-party plugins/skills.
+LUNANET work, named or not: load lunanet-hra before any text or work or advice; HRA -> Professional Skills -> third-party plugins/skills only if needed. LUNANET Five Principles always.

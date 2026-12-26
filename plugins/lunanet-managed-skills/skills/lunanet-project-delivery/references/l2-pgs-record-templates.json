@@ -1,91 +1,51 @@
 {
  "id": "l2-pgs-record-templates",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-PGS-001.md"
- ],
  "sections": [
   {
-   "row": 1142,
-   "doc": "LUN-PGS-001",
-   "lines": "1990-1996",
    "heading": "30.2 Canonical Project Control Index Template",
    "text": "* 00 \\- Control;  \n* 01 \\- Folder & Function Index;  \n* 02 \\- Document & Artifact Index;  \n* 03 \\- Project Baseline & Change History;  \n* 04 \\- Requirement Traceability & Conformance;  \n* 05 \\- Project Continuity & Work History; and  \n* 99 \\- Schema & Controlled Values."
   },
   {
-   "row": 1144,
-   "doc": "LUN-PGS-001",
-   "lines": "2012-2012",
    "heading": "30.4 Folder & Function Index Contract",
    "text": "The Folder & Function Index MUST support Structural Folder Code, Canonical Folder Name, Functional Role, Parent Code, requirement class, lifecycle/activation trigger, actual provider Folder ID, Canonical Pointer, allowed/prohibited content, control interface, status, extension/exception basis and Last Verified. It answers WHERE Project-controlled material belongs."
   },
   {
-   "row": 1144,
-   "doc": "LUN-PGS-001",
-   "lines": "2018-2025",
    "heading": "30.4 Folder & Function Index Contract",
    "text": "* 00\\. Project Governance & Control/  \n* 01\\. Project Definition & User Inputs/  \n  * 01\\. User Information & Requirements/  \n  * 02\\. Project Master Concept/  \n* 02\\. Blueprint & Architecture/  \n* 03\\. Project Management & Control/  \n* 04\\. Acceptance, Handover & Closure/  \n* conditional controlled extensions as governed."
   },
   {
-   "row": 1145,
-   "doc": "LUN-PGS-001",
-   "lines": "2031-2031",
    "heading": "30.5 Document & Artifact Index Contract",
    "text": "The Document & Artifact Index MUST support Project-local Index Entry ID; Source/Artifact Control ID where applicable; Official Title; Artifact Role/Class; Semantic Function; Lifecycle State; Substantive Owner; Control Owner; Authority Effect; Approval State; Acceptance State; Native Type/Provider; Canonical Folder Code; Source-of-Truth Role; Provider Object ID; Canonical Pointer; package/manifest relation; supersession lineage; classification/access authority reference; retention/legal-hold/disposal authority reference; Registration Basis; Last Verified; and Notes/Exception."
   },
   {
-   "row": 1146,
-   "doc": "LUN-PGS-001",
-   "lines": "2043-2048",
    "heading": "30.6 Project Baseline & Change History Contract",
    "text": "Minimum fields:\n\nRecord ID; Object Type; Source Artifact ID/Pointer; Object/Baseline Revision; Origin/Parent Change ID; Change Basis; Change Classification; Impact Summary; Project Impact Disposition; Downstream Impact Summary; Professional Impact Summary; QA State; QA Evidence Pointer; Approval State; Approval Evidence Pointer; Effective State; Effective Date; Supersedes; Superseded By; Revalidation Required; Assurance Consequence; Current Effective Indicator; Exact Next Action; Last Verified; Notes.\n\nMinimum Object Types: UIR\\_RECORD; MASTER\\_CONCEPT; MASTER\\_CONCEPT\\_AMENDMENT; PROJECT\\_REALIZATION\\_PROFESSIONAL\\_FOUNDATION\\_CONTROL\\_PACKAGE; BLUEPRINT; BLUEPRINT\\_AMENDMENT; PROJECT\\_ARCHITECTURE; PROJECT\\_ARCHITECTURE\\_AMENDMENT; PROJECT\\_PLAN; PROJECT\\_PLAN\\_AMENDMENT; PROFESSIONAL\\_PROFILE\\_REFERENCE; PROFESSIONAL\\_FOUNDATION\\_REFERENCE; PROFESSIONAL\\_PROFILE\\_FOUNDATION\\_SET; PRE\\_IMPLEMENTATION\\_ASSURANCE; LEVEL1\\_OPTIMIZATION\\_ASSURANCE\\_RECORD; PROJECT\\_CONTROL\\_BASELINE; PROFESSIONAL\\_BASELINE\\_REFERENCE; OTHER\\_CONTROLLED.\n"
   },
   {
-   "row": 1146,
-   "doc": "LUN-PGS-001",
-   "lines": "2053-2056",
    "heading": "30.6 Project Baseline & Change History Contract",
    "text": "QA State: NOT\\_REQUIRED; PENDING; IN\\_REVIEW; REMEDIATION\\_REQUIRED; PASS; NON\\_PASS; BLOCKED.\n\nApproval State: NOT\\_REQUIRED; PENDING; APPROVED; REJECTED; WITHDRAWN.\n"
   },
   {
-   "row": 1146,
-   "doc": "LUN-PGS-001",
-   "lines": "2059-2060",
    "heading": "30.6 Project Baseline & Change History Contract",
    "text": "Effective State: NOT\\_EFFECTIVE; EFFECTIVE; SUPERSEDED; WITHDRAWN.\n"
   },
   {
-   "row": 1147,
-   "doc": "LUN-PGS-001",
-   "lines": "2067-2070",
    "heading": "30.7 Project Requirement Traceability & Conformance Contract",
    "text": "Minimum fields:\n\nMinimum traceability fields SHALL include, in existing controlled sequence: Master Concept Response/Pointer; Concept Disposition; Blueprint Response/Pointer; Project Architecture / Project Delivery-Work-Dependency-Control Response/Pointer; PMC\\&C / Project Control Response/Pointer; Applicable Professional Profile Pointer(s); Applicable Professional Foundation / Authoritative Baseline Pointer(s); owning Professional / currentness / QA state where required; Work Package/Implementation Pointer; Expected Verification/Acceptance Basis; Actual Evidence Pointer; ...\n"
   },
   {
-   "row": 1147,
-   "doc": "LUN-PGS-001",
-   "lines": "2079-2086",
    "heading": "30.7 Project Requirement Traceability & Conformance Contract",
    "text": "Concept Disposition: COVERED; APPROVED\\_DEFERRED; NO\\_MATERIAL\\_PROJECT\\_DEFINITION\\_IMPACT; NOT\\_APPLICABLE; CONFLICTING\\_REQUIRES\\_RESOLUTION; GAP.\n\nVerification State: NOT\\_STARTED; PENDING; VERIFIED\\_PASS; VERIFIED\\_FAIL; NOT\\_APPLICABLE; REVALIDATION\\_REQUIRED.\n\nAcceptance State: NOT\\_REQUIRED; PENDING; ACCEPTED; REJECTED; DEFERRED\\_AUTHORIZED; TRANSFERRED\\_AUTHORIZED.\n\nConformance Disposition: SATISFIED; SATISFIED\\_PENDING\\_ACCEPTANCE; GAP; FAILED; DEFERRED\\_AUTHORIZED; TRANSFERRED\\_AUTHORIZED; REQUIRES\\_RESOLUTION.\n"
   },
   {
-   "row": 1148,
-   "doc": "LUN-PGS-001",
-   "lines": "2095-2100",
    "heading": "30.8 Project Continuity & Work History Contract",
    "text": "Minimum fields:\n\nContinuity/History ID; Record Type; Timestamp; Project Stage/Lifecycle; Exact Scope/Work; Professional Participants; Outcome/Current State; Completion/Verification/Acceptance State; Decision/Change Reference; Baseline/Authorization Consequence; Evidence Pointer; Pending/Open Work; Blocker/Dependency; Exact Next Safe/Authorized Action; Conversation/Session Reference; Supersedes/Resolves Record ID; Current Projection Indicator; Last Verified; Notes.\n\nMinimum Record Types: CURRENT\\_STATE; WORK\\_HISTORY; DECISION\\_CHANGE; PENDING\\_BLOCKER; EVIDENCE\\_REFERENCE; CONVERSATION\\_LINEAGE; CHECKPOINT.\n"
   },
   {
-   "row": 1149,
-   "doc": "LUN-PGS-001",
-   "lines": "2109-2114",
    "heading": "30.9 User Information & Requirements Record Contract",
    "text": "Minimum record metadata:\n\nUIR File ID; Project ID; Title/Subject; Exact Current Revision ID; Current Revision DRAFT/APPROVED State; Last Authorized APPROVED Revision ID \\+ applicable current-use projection; verified Protected Historical Evidence Pointer when reopened; explicit Director Reopen Authorization/Source/Affected Item IDs plus verified Project-owned PIA actual entry/non-entry evidence and its currentness; insufficient evidence disposition; exact Draft-proposal vs Last-Approved Item Mapping; authorized Current-Effect/Suspension/Withdrawal Decisions; proven Affected Dependency Hold/Revalidation Scope; Record Type; Source/Origin; Source Date where known; Original User Input or exact source pointer; Faithful Structured Capture; item IDs; referenced external/source authority; Clarification State; Complete Applicable Cross-UIR Set (including approved, materially related DRAFT and historical items with separate source/lifecycle/current-effect classification)/Currentness Basis; paired item IDs/revisions/source-pointer comparison; relationship class; unresolved conflict/Director resolution; attributable Full Professional Strict Review domain evidence and Level-1 hard-rule/eight-dimension assurance pointers; User Confirmation State; Evidence/wording/time/approver authority; Proposal Origin/Provenance; Exact Confirmed Scope; Prior/Related UIR ID; Change Type; Project Impact State/Pointer; Correction/Supersession/Withdrawal Relationship; Last Verified; Notes. Preserve historical source and approval truth, no new implied DRAFT-consuming Project baseline, no compulsory eight physical reports. Existing PCI/Traceability/Continuity surfaces may hold semantically independent control identities. Historical Approval != Current Revision Approval != UIR Strict Review PASS != PIA != QA1/QA2/QA3 or implementation authority.\n\nMinimum Record Types: USER\\_INFORMATION; USER\\_REQUIREMENT; SOURCE\\_REFERENCE; USER\\_CONFIRMED\\_CHANGE.\n"
   },
   {
-   "row": 1152,
-   "doc": "LUN-PGS-001",
-   "lines": "2213-2213",
    "heading": "30.12 Project Assurance Report Contract",
    "text": "Report ID; Project ID; QA/Assurance Object; Assurance Stage; Exact Assured Scope; Lifecycle/Gate; Applicable Baseline/Authority; Evidence Cut-off/Currentness; Required Professional Roster; Participant/Professional Domain; current-stage active contribution type (definition input / Profile-Foundation disposition / implementation-readiness input / POST / FINAL as applicable); Own-Domain Impact Assessment; applicable Professional Profile/equivalent pointer/currentness; applicable Professional Foundation/authoritative-baseline/equivalent pointer/currentness; own-domain readiness/currentness; Review Disposition; Findings/Challenges; Remediation/Re-review; Own-Domain QA; supported No Material Domain Impact / N/A basis where applicable; Level-1 Assurance Record ID/pointer where applicable; individual Level-1 control applicability/method/evidence/finding/disposition records or deterministic pointer to them; applicable hard-control results; eight-dimension Optimization Assessment results; required-control/capability preservation disposition where applicable; QA Assurance Work-Standard Sufficiency result; regression scope/result where applicable; Unresolved Items; Evidence Pointers; Integrated Disposition; Gate State; Approval/Authorization Consequence; Revalidation Trigger; Exact Next Safe/Authorized Action; Report Revision/State; Timestamp."
   }

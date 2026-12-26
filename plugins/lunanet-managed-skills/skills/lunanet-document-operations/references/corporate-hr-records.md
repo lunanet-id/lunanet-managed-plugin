@@ -1,6 +1,6 @@
 # Corporate HR Records & Operations
 
-Method for the lens Corporate HR Records & Operations: documents, registers and procedures of the employee lifecycle, kept as controlled records. The HRIS is the system of record for employee data; this method controls the documents, registers and procedure records around it. It does not hold HR substance, HR decisions or HR authority. HR authority is not yet set in the LUNANET ONE platform; this Skill does not set it, and any step that needs that authority holds with the typed return `HR / PEOPLE AUTHORITY DECISION REQUIRED`. AI ceiling: READ ANALYZE DRAFT PROPOSE.
+Method for the lens Corporate HR Records & Operations: documents, registers and procedures of the employee lifecycle, kept as controlled records. The HRIS is the system of record for employee data; this method controls the documents, registers and procedure records around it. It does not hold HR substance, HR decisions or HR authority. An HR decision goes to the authority named in the HR route. AI ceiling: READ ANALYZE DRAFT PROPOSE.
 
 ## Invariants
 

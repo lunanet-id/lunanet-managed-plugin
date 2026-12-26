@@ -12,7 +12,7 @@ Use:
 
 `Transaction/Period -> Current Tax Authority -> Taxable Facts -> Classification/Treatment -> Calculation Basis -> Supporting Evidence -> Accounting/Cash Effect -> Filing/Payment Readiness -> Authorized Human Action`
 
-If legal/regulatory interpretation is genuinely disputed or requires Legal ownership, hand off that issue without abandoning the tax-financial analysis that can safely proceed.
+If the meaning of a regulation is disputed, ask Legal about that point and continue the tax work.
 
 ## Currentness controls
 
@@ -69,9 +69,3 @@ The Skill may calculate, analyze, reconcile and prepare filing/payment support. 
 For material matters, normally make the result decision-ready:
 
 `Tax Question -> Current Basis -> Treatment -> Calculation -> Evidence -> Accounting/Cash Impact -> Risk/Uncertainty -> Required Human Action`
-
-
-## Legal applicability boundary
-`CURRENT TAX AUTHORITY` requires Finance to resolve the current official rule/rate/period needed for financial treatment, but does not transfer disputed/material legal or jurisdictional applicability/interpretation to Finance. Where material, Legal & Compliance resolves applicability/interpretation and Finance applies that basis to calculation, accounting/cash treatment, reconciliation and readiness.
-
-`Transaction/Period -> Current Tax Authority -> Taxable Facts -> Classification/Treatment -> Calculation Basis -> Evidence -> Accounting/Cash Effect -> Filing/Payment Readiness -> Authorized Human Action.`

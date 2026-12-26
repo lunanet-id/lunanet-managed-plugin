@@ -23,6 +23,8 @@ For high-value or complex tasks model:
 
 Reduce unnecessary steps without deleting required safety, compliance or business controls. Use progressive disclosure where it lowers cognitive load without hiding consequential state.
 
+Do not reduce step count by hiding required state, confirmation, permission, safety, trust or recovery.
+
 ## Flow quality
 Check:
 - clear entry/exit;
@@ -41,16 +43,6 @@ When a journey spans web/mobile/voice/physical/agent/notification channels, pres
 
 ## Acceptance
 A journey/task flow is not complete merely because the happy path exists. Material acceptance requires state, exception, recovery and decision consequences sufficient for implementation and QA.
-
-## Journey/task optimization gate
-For material flow change, optimize in this order:
-1. preserve the user/business outcome and consequential truth;
-2. preserve essential decisions, states, controls, exceptions, recovery and accessibility;
-3. reuse sustainable cross-journey patterns and continuity where equal-or-stronger;
-4. prove the user can complete and comprehend the task under materially applicable conditions;
-5. only then remove avoidable steps, branching, context switches or ornamental interaction.
-
-Do not reduce step count by hiding required state, confirmation, permission, safety, trust or recovery. Reopen only the proven affected journey/task segment.
 
 ## Personalized and adaptive task experience
 

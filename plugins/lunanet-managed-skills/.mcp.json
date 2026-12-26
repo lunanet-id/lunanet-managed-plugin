@@ -2,5 +2,9 @@
   "lunanet-msp-governance": {
     "type": "http",
     "url": "https://msp.luna.net.id/mcp"
+  },
+  "iconpack": {
+    "type": "http",
+    "url": "https://icon-pack.com/api/mcp"
   }
 }

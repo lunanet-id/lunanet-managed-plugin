@@ -19,7 +19,7 @@ Use hierarchy to distinguish:
 - secondary controls;
 - help/explanation.
 
-Premium/modern quality comes from clarity, proportion, rhythm, typography, spacing, coherent motion and restraint—not decoration density.
+Premium/modern quality comes from clarity, proportion, rhythm, depth, light, imagery, typography, spacing and coherent motion. Effects support the content and never crowd it.
 
 ## Productive density
 Use available space where it improves productivity, and constrain width where excessive width hurts comprehension. Dense operational products may be compact while hierarchy and accessibility stay strong. Sparse "clean" layouts that hide required information or force extra navigation do not conform. Whitespace and minimalism are not quality outcomes in themselves: they must not starve the user of information, hide useful task, state, context or action information, force avoidable navigation, or leave operational workspace unused where more visible information would help without clutter. Comfortable is not sparse.
@@ -78,4 +78,4 @@ On narrow contexts tables may become priority-column views, list or record cards
 
 ## Non-interactive visual communication method
 
-Within the governed Visual Communication responsibility, translate an authorized brief and owner-qualified content into a medium-specific visual hierarchy. Check typography, reading order, density, contrast, non-color meaning, brand fidelity and exact numeric/label correspondence to source. Inspect the output at its intended size and medium, including applicable print/display constraints. Use approved assets and distinguish an illustrative mockup from factual evidence. Provide editable design intent and production requirements to Document & Operations; Commercial retains message/claim substance and Legal retains rights/claim conditions. This method does not override an unresolved scope exclusion.
+Within the governed Visual Communication responsibility, translate an authorized brief and owner-qualified content into a medium-specific visual hierarchy. Check typography, reading order, density, contrast, non-color meaning, brand fidelity and exact numeric/label correspondence to source. Inspect the output at its intended size and medium, including applicable print/display constraints. For LUNANET work, look at the rendered result and run the check in `creative-marketing.md` of the LUNANET Design System; a flat, stiff or template-like result is REQUIRES REVISION even when every brand token is correct. Use approved assets and distinguish an illustrative mockup from factual evidence. AI-generated designs and images need no design-licence check. Provide editable design intent and production requirements to Document & Operations; Commercial retains message/claim substance and Legal retains rights/claim conditions. This method does not override an unresolved scope exclusion.

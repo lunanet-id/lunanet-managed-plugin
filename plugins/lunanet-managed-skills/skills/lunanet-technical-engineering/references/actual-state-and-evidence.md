@@ -12,7 +12,7 @@ Use this order where applicable:
 Stop when sufficient evidence exists. Do not collect duplicate proof.
 
 ## Source ownership
-- Git authority repository (authority files pinned at the current Director release tag and recorded in the Current Authority Index, resolved through current Master Context): governance authority. A legacy pointer that the index or a pin records resolves to the Git file recorded for that identity; a pointer that neither the index nor a pin records is unresolved and follows the bounded resolution path of current Master Context, and the dependent scope holds while it stays unresolved. Another copy is never a fallback.
+- Git authority repository (authority files pinned at the current Director release tag and recorded in the Current Authority Index, resolved through current Master Context): governance authority. An identity that the index records resolves to its Git file or its `vault_pointer`; a pointer that the index does not record is unresolved and follows the bounded resolution path of current Master Context, and the dependent scope holds while it stays unresolved. Another copy is never a fallback.
 - Applicable Project Master Context and Project placement routing, or the workspace-placement routing of current Master Context for non-Project work: requirements, architecture, project control and handover.
 - GitHub/designated SCM: remote repository, branch, commit, PR, CI, release, and collaboration state.
 - Git/local repository: local implementation and worktree state when accessible.
@@ -47,10 +47,5 @@ When a human/operator must execute verification or action, first preserve the ev
 After failed/interrupted potentially state-changing execution, apply current side-effect classification and no-blind-rerun controls before another write.
 
 
-## Target strengthening
+## Evidence states
 Explicitly classify material evidence as `VERIFIED`, `INHERITED - STILL VALID`, `REQUIRES VERIFICATION`, `UNKNOWN`, or `CONFLICTING`. Required/intended state, source text, package claims and runtime state remain separate. Reuse accepted evidence unless it is changed, newly in scope, stale, conflicting, uncertain or invalidated. Unknown material state fails closed rather than becoming an assumption.
-
-## Optimization evidence discipline
-At PRE-WORK establish the exact accepted known-good baseline, exact changed/invalidated scope, current action authorization and the minimum evidence needed for the decision. `RESOLVE ONCE -> REUSE WHILE VALID`; do not refresh stable authority or unchanged evidence merely because a chat, gate or executor changed.
-
-At POST-WORK verify the actual changed scope plus proven dependencies, then stop. Evidence collection is REQUIRES REVISION when it is so narrow that a mandatory property is unproven or so broad that it needlessly reopens unrelated known-good state.

@@ -61,5 +61,5 @@ This is a design method for approval flows. It gives no permission to send; send
 - Keep internal reasoning, raw errors and test status out of a channel that outside parties read.
 - Treat an audience that is not identified as an outside party.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-ctw-ai-technical-assistance.json` when choosing the form of AI technical assistance or a domain troubleshooting flow.

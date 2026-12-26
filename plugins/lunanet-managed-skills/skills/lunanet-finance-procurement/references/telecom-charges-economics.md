@@ -1,16 +1,16 @@
 # Telecom Regulatory Charges & Service Unit Economics
 
-Finance methods for an access, hosting and digital-services provider. Legal decides applicability and interpretation of each obligation; Engineering and Business & Solutions supply technical quantities; Commercial supplies price, volume, churn and revenue assumptions.
+Finance methods for an access, hosting and digital-services provider. Finance owns the regulatory charges; Legal holds the regulation; Engineering and Business & Solutions supply technical quantities; Commercial supplies price, volume, churn and revenue assumptions.
 
 ## Invariants
 
-- REVENUE COLLECTED BY A PARTNER != REVENUE OUTSIDE THE CHARGE BASE (follow Legal's determination).
+- REVENUE COLLECTED BY A PARTNER != REVENUE OUTSIDE THE CHARGE BASE (follow the vault guidance and the regulation).
 - ESTIMATED CHARGE != FILED OR PAID CHARGE.
 - AVERAGE COST != COST TO SERVE A SPECIFIC SITE OR SEGMENT.
 
 ## 1. Regulatory charges
 
-- Identify each charge (rate, base, period, due date, deductibles) from the current authority as confirmed by Legal.
+- Identify each charge (rate, base, period, due date, deductibles) from the current official source (see `references/regulatory-financial-obligations.md`).
 - Build the charge base from the general ledger by revenue line, including revenue from services sold through partners where the provider must book it; reconcile with the subscriber/partner register from Document & Operations.
 - Calculate, accrue, review and prepare payment and reporting; keep the calculation and evidence; segregate preparation from approval and payment.
 

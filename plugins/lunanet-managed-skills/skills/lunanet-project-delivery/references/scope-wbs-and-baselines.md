@@ -39,10 +39,3 @@ Each deliverable/work package should have proportionate completion/acceptance ev
 
 ## QA checks
 Check scope completeness, WBS traceability, baseline identity, change authority, history preservation, orphan work, acceptance mapping, cross-professional inputs and current evidence. Missing authoritative scope/baseline identity blocks only claims that depend on it.
-
-## Minimum-sufficient decomposition and anti-inflation
-Apply the five-principle gate before expanding scope/WBS/control detail. Preserve objective, accepted scope, acceptance and baseline truth first; then mandatory ownership/dependencies/evidence; then maintainability/recovery; then sufficient control; only then optimize effort.
-
-Create the minimum sufficient WBS/work-package/control structure required for ownership, estimation, dependency, schedule, resource, risk and acceptance. Do not decompose further when the next layer adds administrative effort without material control value.
-
-Positive stop condition: when each material accepted need is traceable through deliverable/work package/owner/dependency/acceptance/evidence with sufficient control, stop expanding the structure unless new material evidence or authorized change requires it.

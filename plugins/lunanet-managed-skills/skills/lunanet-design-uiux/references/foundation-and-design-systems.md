@@ -59,10 +59,10 @@ The Foundation records the supported-theme strategy and its rationale. With Ligh
 Canvas, structural surface, raised surface, interactive surface, hover and selected states and overlay layers should be distinguishable through controlled luminance, border, elevation, spacing or equivalent cues. Near-black or pure white may be used when justified; neither is a universal default.
 
 ## Typography
-Typography stays readable, information-efficient, scalable and consistent with the approved brand and product mapping. Never use oversized type or tiny body text as a shortcut to hierarchy. Long-reading content should target a comfortable line length. Text scaling and localization expansion must work without loss of content or function. Starting values are in starting defaults below; they are guidance, not universal tokens.
+Typography stays readable, information-efficient, scalable and consistent with the approved brand and product mapping. Heroes, covers and campaign headlines may use a larger, proportionate scale and an alternative face within the brand's type character (for LUNANET work, Inter-style sans-serif only); working interfaces never use oversized type or tiny body text as a shortcut to hierarchy. Long-reading content should target a comfortable line length. Text scaling and localization expansion must work without loss of content or function. Starting values are in starting defaults below; they are guidance, not universal tokens.
 
 ## Spacing, radius, border and elevation
-Use the spacing, radius, border and elevation system of the product foundation; a 4 px-derived spacing scale may be used as a starting baseline where suitable. Exact radius, border and elevation values belong to the foundation unless a universal accessibility or behavior requirement applies. Elevation and shadow express hierarchy or interaction meaning, never decoration.
+Use the spacing, radius, border and elevation system of the product foundation; a 4 px-derived spacing scale may be used as a starting baseline where suitable. Exact radius, border and elevation values belong to the foundation unless a universal accessibility or behavior requirement applies. Elevation, shadow and gradient give surfaces depth and express hierarchy and interaction; keep one light direction and the same elevation for elements of the same level. Borders alone do not replace depth.
 
 Align an asymmetric icon optically, not only by its bounding box, and check it at the size used. For a box inside a box, choose inner and outer corner values from the applicable Design System so that the curves run parallel across the gap.
 
@@ -139,11 +139,6 @@ Consume the current applicable brand authority (for LUNANET work, the LUNANET De
 ## No duplication
 Do not create local near-duplicate components/styles because a new screen/file/chat exists. Prefer existing canonical primitives and extend with governed rationale.
 
-## Sustainable foundation optimization
-Before creating or extending a token, style, component or pattern, verify whether the current accepted foundation already satisfies the need. Prefer `REUSE`, then bounded `EXTEND`, before `CREATE SHARED` or local/scoped creation when equal-or-stronger on task clarity, accessibility, maintainability, theming and lifecycle control.
-
-Efficiency does not justify a near-duplicate local component, premature abstraction or removal of accepted capability. Preserve known-good foundation state outside the exact affected scope and stop foundation expansion when the material experience objective is sufficiently supported.
-
 ## Starting defaults
 Recommended starting points, not universal hard-coded values unless another rule makes them mandatory:
 - Theme: contextual; no universal Light and Dark requirement, but once both are supported both are mandatory scope with parity.
@@ -158,4 +153,6 @@ Recommended starting points, not universal hard-coded values unless another rule
 - Specialized presentation modes (kiosk, wallboard, network operations display, command center, large-distance, embedded) are explicitly supported modes, not width breakpoints.
 
 ## Visual communication method
+Set the expression level from the context first: for LUNANET work, the visual-language section of the LUNANET Design System README, and `creative-marketing.md` for greetings, social media, advertising, posters, promotional flyers, banners and campaigns. A uniform card grid as the default layout is a defect, as are vector shapes delivered in place of the photo or artwork the concept needs. The result gives a realistic impression with depth and light, and still satisfies the design principles and the design laws (`experience-laws-and-pillars.md`).
+
 For non-interactive visual communication, apply the same foundation: brief and owner-qualified content first, then information hierarchy, composition, typography, color, imagery, iconography and diagram treatment, followed by accessibility and brand review and a production specification (see `screen-visual-data-density.md`). For screen output the production specification states asset resolution or density and the crop or art direction for each supported viewport class; responsive image delivery and the asset pipeline are an `ENGINEERING IMPACT`.

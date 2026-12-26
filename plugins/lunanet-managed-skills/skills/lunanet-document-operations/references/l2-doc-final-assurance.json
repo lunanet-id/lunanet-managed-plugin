@@ -1,14 +1,7 @@
 {
  "id": "l2-doc-final-assurance",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DOC-001.md"
- ],
  "sections": [
   {
-   "row": 276,
-   "doc": "LUN-DOC-001",
-   "lines": "512-525",
    "heading": "18.4 Final QA — When Applicable",
    "text": "## 18.4 Final QA — When Applicable\n\n* Requested scope complete and artifact role/status correct.  \n* Correct current authority/source resolved; no fabricated information or hidden material assumption.  \n* No material contradiction, unfinished placeholder, unnecessary duplicate, or stale current-governance pointer.  \n* Accepted requirement/meaning/relationship/formula/decision preserved outside authorized change.  \n* Heading hierarchy, numbering, list semantics, typography, spacing, tables, links, navigation, page structure, and readability are professionally coherent.  \n* Applicable official template/asset rule complied with; no official asset recreation.  \n* Native deliverable integrity/functionality PASS for the requested format.  \n* Post-write readback completed.  \n* Materially affected cross-references and canonical/control relationships remain current.  \n* Applicable Specialist QA findings are resolved or explicitly carried as open conditions; no specialist PASS is inferred by proxy.  \n* Handover status and next action are accurate.\n"
   }

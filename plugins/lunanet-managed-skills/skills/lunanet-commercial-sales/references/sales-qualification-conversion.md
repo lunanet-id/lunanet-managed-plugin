@@ -11,4 +11,4 @@ Keep lead volume, qualified opportunities, pipeline value, weighted forecast, wo
 `PIPELINE != REVENUE.`
 `FORECAST != COMMITTED REVENUE.`
 
-Commercial owns proposal conversion narrative/objection strategy. Solution owns solution truth/economics; Finance owns corporate financial treatment; Legal owns legal/contract interpretation; Document owns formal artifact mechanics.
+Commercial owns proposal conversion narrative/objection strategy. Solution owns solution truth; Finance owns technology economics and financial treatment; Legal owns legal/contract interpretation; Document owns formal artifact mechanics.

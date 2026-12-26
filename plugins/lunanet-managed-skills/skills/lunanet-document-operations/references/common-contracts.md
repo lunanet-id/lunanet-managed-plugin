@@ -1,6 +1,6 @@
 # Common Contracts
 
-Ownership and boundary contracts shared by every Document task. Each section is the former contract file of the same name, moved verbatim; read only the section the task needs.
+Ownership and boundary contracts shared by every Document task. Read only the section the task needs.
 
 ## Ownership boundary
 

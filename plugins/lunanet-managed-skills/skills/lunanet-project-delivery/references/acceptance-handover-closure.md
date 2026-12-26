@@ -18,6 +18,8 @@ For each material deliverable define: acceptance authority/owner, criteria, requ
 
 Project tracks and controls acceptance workflow but does not manufacture the substantive acceptance judgment of Engineering, UI/UX, Legal, Business/Product or another authority.
 
+After material implementation and before acceptance, each involved Professional compares the actual result with its own baseline or approved design. A plan, source file or Engineering test result does not answer for another domain. Project records each result with its evidence, reopens only the part that differs and what depends on it, and keeps the accepted rest.
+
 ## Transition architecture
 Plan as applicable:
 - cutover/release/commissioning sequence;
@@ -46,13 +48,6 @@ For paused/interrupted work, preserve current Project identity, accepted state, 
 
 ## QA
 Check acceptance authority/evidence, state separation, transition completeness, handover sufficiency, operational ownership, open-item disposition, closure criteria and current-state truth.
-
-## Optimization and positive stop conditions
-Apply `IMPORTANT + ESSENTIAL + SUSTAINABILITY -> EFFECTIVE -> EFFICIENT` to acceptance/transition/handover/closure. Preserve acceptance authority, evidence, ownership, rollback/recovery and open-item truth before simplifying workflow.
-
-Do not create additional handover packs, recurring reviews, approval layers or closure artifacts unless they add material acceptance/operational-control value. A handover/closure package is minimum-sufficient when the receiving owner can operate/support from current truth without rediscovery and all required acceptance/open-item/ownership/records conditions are controlled.
-
-Positive stop condition: once required acceptance, transition, ownership, evidence and open-item dispositions are complete or explicitly N/A under current authority, stop adding Project closure work. Closure efficiency cannot erase required evidence or collapse technical/business/service acceptance distinctions.
 
 ## Managed-service transition evidence
 

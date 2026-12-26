@@ -11,3 +11,5 @@ For material legal research:
 8. Do not imply external-counsel opinion when none exists.
 
 If external verification is unavailable, state the exact unresolved point and consequence rather than inventing certainty.
+
+While a controlling source is UNVERIFIED, or the licence or agreement was not seen, call the route proposed. Do not call it lawful, permitted or supportable, and do not report its QA as PASS or PASS WITH FINDINGS.

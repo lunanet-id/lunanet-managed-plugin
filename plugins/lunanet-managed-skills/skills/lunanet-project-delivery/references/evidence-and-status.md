@@ -38,8 +38,6 @@ Use materially appropriate labels:
 
 `VALIDATED != USER/BUSINESS ACCEPTED`
 
-`PACKAGE PASS != INSTALLED/RUNTIME PASS` when Skill/release lifecycle is material to Project state.
-
 ## Source-of-truth routing
 Use current Project authority for Project identity/routing/decisions and dynamic Project tracker/control for current task/gate/finding state. Use repository/runtime/design/financial/legal/commercial sources for facts owned by those systems/functions. A Project record may point to but must not manufacture actual technical/financial/legal state.
 
@@ -58,4 +56,4 @@ When sources conflict:
 A useful Project status states data date, accepted baseline reference, actual progress/evidence basis, variance, forecast, critical dependencies/risks/issues, decisions/changes, acceptance state and next action proportional to need.
 
 ## No false PASS
-Project/CWS/Registry/package labels cannot prove another lifecycle layer. Missing direct evidence remains missing.
+Project/CWS/package labels cannot prove another lifecycle layer. Missing direct evidence remains missing.

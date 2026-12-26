@@ -6,12 +6,12 @@ Model workforce cost and apply its accounting, tax and social-security treatment
 ## Invariants
 `CONTRACT LABEL != LEGAL CLASSIFICATION.` `PAYROLL CALCULATED != PAYROLL RECONCILED.` `PAYROLL PREPARED != PAYROLL APPROVED / PAID.` `ACCRUED != PAID.` `ESTIMATED WITHHOLDING != FILED LIABILITY.`
 
-Do not embed tax rates, contribution rates, wage floors, caps or filing deadlines; resolve them from the current authority for the period.
+Do not embed tax rates, contribution rates, wage floors, caps or filing deadlines; resolve them from the current authority for the period. For social security (jaminan sosial), read the programs, contribution rates, caps and deadlines in the LUNANET vault first; use the official source where the vault has none.
 
 ## Method
 
 ### 1. Cost components
-Build the cost per person or group and period from authorized HR and contract data: fixed pay, variable pay and allowances, overtime, benefits in cash and in kind, employer social-security and pension contributions, severance or long-service obligations where they accrue, contractor fees, reimbursements and agency or partner margins. State unit, period, headcount basis and source for each component.
+Build the cost per person or group and period from the HR and contract data the user gives: fixed pay, variable pay and allowances, overtime, benefits in cash and in kind, employer social-security and pension contributions, severance or long-service obligations where they accrue, contractor fees, reimbursements and agency or partner margins. State unit, period, headcount basis and source for each component.
 
 ### 2. Classification input from Legal
 The treatment depends on the legal classification of the relationship (employee, fixed-term employee, independent contractor, partner/vendor personnel, outsourced labour). The contract name or label does not decide it; Legal determines the classification under the applicable law. When the facts suggest a mismatch (for example a "mitra" who works fixed hours under company supervision with company tools and fixed monthly pay), request the classification from Legal & Compliance and do not assume either outcome.

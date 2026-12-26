@@ -1,21 +1,11 @@
 {
  "id": "l2-ctw-remote-execution",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-CTW-001.md"
- ],
  "sections": [
   {
-   "row": 157,
-   "doc": "LUN-CTW-001",
-   "lines": "267-272",
    "heading": "9.2 Operator Interaction Presentation — Non-Normative Adapter",
    "text": "## 9.2 Operator Interaction Presentation — Non-Normative Adapter\n\nFor non-shell or cross-platform operator-assisted work, AI MAY present interaction using adapters such as WHAT TO OBSERVE, WHAT TO EXECUTE / CHANGE, EXPECTED OBSERVATION, and WHAT EVIDENCE TO RETURN when that format helps the operator understand the requested action.\n\nThis adapter is non-normative. Gates, PASS criteria, stop discipline, evidence sufficiency, failure handling, and operator-execution mechanics remain governed by LUN-CDS-001 and applicable project/domain authority.\n"
   },
   {
-   "row": 158,
-   "doc": "LUN-CTW-001",
-   "lines": "273-282",
    "heading": "9.3 Interface-Specific Presentation",
    "text": "## 9.3 Interface-Specific Presentation\n\nFor remote/operator-executed Linux/Unix shell work, AI MUST follow LUN-CDS-001 CDS-EXEC-020 and the Engineering Skill method `references/remote-and-delegated-execution.md`. LUN-CTW-001 does not define an alternative shell command block, copy boundary, Gate ID, evidence, PASS, failure, or stop format. For non-shell CLI or other platforms, AI uses verified native syntax and presentation appropriate to the actual interface without replacing applicable CDS/project controls.\n\nFor GUI operations, instructions SHOULD use the pattern Menu → Section → Object → Field / Action → Expected State. If exact navigation changes by version, AI must follow applicable reference-verification controls.\n\nFor network or physical devices, instructions MAY use the pattern Device → Port / Interface → Link State → VLAN / Route / Counter / Physical Observation → Evidence.\n\nFor controller-based platforms, AI SHOULD distinguish, when material, desired/controller state, saved state, committed/applied state, device-reported state, and actual effective runtime state. Controller saved or committed state does not automatically prove final technical acceptance. Detailed acceptance remains governed by applicable authority.\n"
   }

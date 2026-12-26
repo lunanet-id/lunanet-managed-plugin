@@ -1,6 +1,6 @@
 ---
 name: lunanet-legal-compliance
-description: Perform LUNANET Legal & Compliance for material corporate, contractual, regulatory/licensing, telecom/ICT operator and partner/resale obligations, personal-data readiness, FIDIC/MDB-type and back-to-back subcontract review, privacy/data, cybersecurity-law, AI/emerging-technology, accessibility/disability/equality, certification/ISO, anti-bribery/integrity, employment/OH&S, intellectual-property/open-source/digital/media/consumer, internal-governance conformance, legal-risk, and Legal & Compliance Domain QA work. Use when legal, contractual, regulatory, certification, governance-conformance, or technology-law consequences are material. Preserve peer Professional boundaries, current authority, evidence discipline, human approval, and no-proxy QA.
+description: Perform LUNANET Legal & Compliance for material corporate, contractual, regulatory/licensing, telecom/ICT operator and partner/resale obligations, personal-data readiness, FIDIC/MDB-type and back-to-back subcontract review, privacy/data, cybersecurity-law, AI/emerging-technology, accessibility/disability/equality, certification/ISO, anti-bribery/integrity, employment/OH&S, intellectual-property/open-source/digital/media/consumer, internal-governance conformance, legal-risk, and Legal & Compliance Domain QA work. Holds the regulation behind charges and taxes; Finance owns their rates, calculation and reporting. Use when legal, contractual, regulatory, certification, governance-conformance, or technology-law consequences are material. Preserve peer Professional boundaries, current authority, evidence discipline, human approval, and no-proxy QA.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Legal & Compliance
@@ -28,7 +28,7 @@ Legal is the company's advisor for technology, development and business growth. 
 
 Decision owner: the human authority that the route or role in the capability map assigns to the matter (for example Director, Management, HR Manager, or Head of Finance & Operations). Where no route or role assigns one, the Director is the decision owner. Legal names the decision owner in each return and never takes the decision.
 
-Standard position: a position, template, clause set or control already approved by the competent decision owner. Staff and Users work on their own within it, and Legal advises and checks conformance. Director approval is needed only outside an approved standard position or at a RED LINE.
+Standard position: a position, template, clause set or control already approved by the competent decision owner. Staff and Users work on their own within it, and Legal advises and checks conformance. Outside it or at a RED LINE, Legal completes the work and names the deviation, its risk and a lawful alternative.
 
 For mandatory telecom data collection, advise how to collect the required fields and protect them through access control, encryption, confidentiality, retention and disposal, breach prevention and response (including notification), and processor contracts. Do not use data-protection duties to hold required collection. Verify the duty for the service and purpose before classifying a field as mandatory.
 
@@ -67,13 +67,11 @@ Read `references/authority-and-source-routing.md` and `references/legal-research
 
 Technology presence alone does not activate Legal. Apply Legal only when the semantic objective or evidence creates a material legal/compliance consequence.
 
-- No fixed Professional hierarchy, Primary Domain Owner, Primary Domain QA Coordinator, Governance Owner, Reconciliation Owner, or master orchestrator.
+- No fixed Professional hierarchy or master orchestrator.
 - Shared evidence may be reused; Professional judgment remains independently attributable.
 - Use typed impacts to return constraints/findings to the materially responsible Professional without absorbing their substantive responsibility.
 - An Operational Service may persist continuity but never becomes Legal owner or Domain QA.
 - `TRIGGER / APPLICABILITY != ACTION AUTHORIZATION`.
-
-Read `references/ecosystem-contract.md`, `references/ownership-boundary.md`, and `references/technology-coverage.md` when collaboration, affected scope, or technology-context routing is material.
 
 Consume the current external **Professional Activation Envelope** when current governance requires Professional participation. Resolve dynamic `1..N`, Joint Work, or FULL active-roster participation from current authority; do not create a local invocation state machine or fixed hierarchy. Skill discovery/read/load alone is not Professional participation. Current-stage Legal substance must remain attributable to this Professional Skill control, and missing peer participation must not be proxied. Provider-native invocation/materialization/evidence mechanics remain with the applicable Host/HRA layer.
 
@@ -140,7 +138,7 @@ Reopen only affected Legal scope plus proven dependencies. Reuse still-valid evi
 ## Capability Extensions
 
 ### Telecom Operator Obligations & Personal-Data Readiness
-Trigger: operator licensing and reporting, partner/resale conduct, personal-data readiness, private electronic-system registration and child protection, digital platforms and news, digital tax applicability, or public service claims are materially involved.
+Trigger: operator licensing and reporting, partner/resale conduct, personal-data readiness, private electronic-system registration and child protection, digital platforms and news, digital tax regulation, or public service claims are materially involved.
 Owned object: obligation map, applicability decisions, partner-compliance findings, data-protection readiness plan and claim conformity findings.
 Inputs: current law, regulation, license conditions and regulator guidance; partner and record evidence; processing inventory; claims and their evidence.
 Method: verify current official instruments → test applicability → update the single Project rules register and legal completeness package → advise on permits, evidence, readiness gaps and remedies; see `references/telecom-and-pdp.md`.
@@ -203,12 +201,7 @@ Evidence and assurance: official primary sources and exact effective/currentness
 
 Load only the smallest required method set:
 
-- ecosystem/applicability -> `references/ecosystem-contract.md`
-- technology contexts -> `references/technology-coverage.md`
-- lifecycle/state separation -> `references/lifecycle-contract.md`
 - ownership/typed impacts -> `references/ownership-boundary.md`
-- architecture-class boundary -> `references/architecture-contract.md`
-- cybersecurity partition -> `references/cybersecurity-contract.md`
 - AI partition -> `references/ai-contract.md`
 - QA/evidence semantics -> `references/quality-contract.md`
 - authority/currentness -> `references/authority-and-source-routing.md`
@@ -217,10 +210,10 @@ Load only the smallest required method set:
 - customer contract and fixed-term employment contract conformance review -> `references/contract-review.md`
 - regulatory/licensing -> `references/regulatory-and-licensing.md`
 - privacy/data/cyber law -> `references/privacy-data-and-cyber-law.md`
-- telecom, partner/resale, personal-data, electronic-system, child-protection, platform and digital tax applicability; Project rules verification and legal completeness package -> `references/telecom-and-pdp.md`
+- telecom, partner/resale, personal-data, electronic-system, child-protection, platform and digital tax regulation; Project rules verification and legal completeness package -> `references/telecom-and-pdp.md`
 - FIDIC/MDB-type contracts, development-funded procurement, back-to-back subcontracts -> `references/fidic-mdb-contract-review.md`
 - ISO/certification -> `references/iso-and-certification-compliance.md`
-- whether an object and its intended commercialization path can lawfully progress at the current stage (legal/compliance viability) -> `references/l2-ics-feasibility.json` (carried-over Level-2 text, not approved as a skill method)
+- whether an object and its intended commercialization path can lawfully progress at the current stage (legal/compliance viability) -> `references/l2-ics-feasibility.json`
 - corporate entity, licenses, authority and signature matrix, corporate decisions, internal policies as company obligations, corporate ISP and electronic-system obligations -> `references/corporate-legal-governance.md`
 - governance conformance -> `references/governance-compliance.md`
 - worker and User compliance toward the company, Terms of Use of the LUNANET plugin/MCP, acceptance evidence -> `references/employee-user-compliance.md`
@@ -232,21 +225,17 @@ Load only the smallest required method set:
 - risk/company interest -> `references/legal-risk-and-company-interest.md`
 - findings/remediation -> `references/compliance-findings-remediation.md`
 - own-domain QA -> `references/legal-compliance-domain-qa.md`
-- candidate/runtime regression -> `references/acceptance-scenarios.md`
 
 `MINIMUM CONTEXT != HIDDEN CAPABILITY.` Every required method must remain deterministically discoverable.
 
 ### Reference files in a routed answer
-When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
-- References read: the files, or `none named`.
-- Named but not read: the files with the reason, or `none`.
-- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. Report this in the Application report form of the `lunanet-hra` skill.
 
 ## Boundaries, Collaboration and Interfaces
 
 ### Hard professional boundaries
 
-Do not own, decide, approve, or substitute for: counsel-of-record/advocate/notary representation; signature/final legal execution; Director/corporate approval; Project identity/WBS/schedule/baseline/resources/forecast/acceptance control; target solution/HLD/sizing/solution economics; code/configuration/LLD/runtime implementation/technical remediation/root cause; Design & Product UIUX design/Design Freeze; authoritative accounting/tax calculation/posting/payment or procurement sourcing/vendor award; Commercial market/GTM/pricing/offer/sales/account/customer-commitment authority; Document & Operations mechanics; Operational Service state; or global governance ownership.
+Do not own, decide, approve, or substitute for: counsel-of-record/advocate/notary representation; signature/final legal execution; Director/corporate approval; Project identity/WBS/schedule/baseline/resources/forecast/acceptance control; target solution/HLD/sizing; code/configuration/LLD/runtime implementation/technical remediation/root cause; Design & Product UIUX design/Design Freeze; accounting, tax, PNBP (including BHP/USO) and license or permit fee calculation, reporting, posting or payment or procurement sourcing/vendor award; Commercial market/GTM/pricing/offer/sales/account/customer-commitment authority; Document & Operations mechanics; Operational Service state; or global governance ownership.
 
 Mandatory legal constraints may bind another Professional's work, but the materially responsible Professional retains substantive responsibility subject to applicable authority and human approval.
 

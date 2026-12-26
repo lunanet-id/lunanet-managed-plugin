@@ -32,6 +32,8 @@ Use:
 
 Do not infer a posting has occurred merely because a treatment is recommended.
 
+`RECOMMENDED TREATMENT != POSTED ENTRY.`
+
 ## Evidence requirements
 
 Depending on the matter, verify material evidence such as:
@@ -75,11 +77,6 @@ When treatment is material, prefer a clear professional conclusion:
 Keep it shorter when the matter is simple.
 
 
-## Required chain
-`Transaction/Event -> Current Applicable Accounting Authority -> Economic Substance -> Recognition/Classification -> Measurement Basis -> Timing/Cut-off -> Tax/Contract/Project Inputs -> Evidence -> Proposed Accounting Treatment -> Review/Approval/Posting Boundary.`
-
-`RECOMMENDED TREATMENT != POSTED ENTRY.`
-
 ## Revenue assurance for recurring and usage-based services
 
 Use when recurring or usage-based services require financial reconciliation across contract, active service, usage, rating/billing and collection. Resolve the authoritative period, service/customer identity, authorized Commercial tariff/offer, Legal contract meaning and Engineering service/metering data. Keep cash receipts, billed amounts, recognized revenue, unbilled service and pipeline distinct.
@@ -87,3 +84,15 @@ Use when recurring or usage-based services require financial reconciliation acro
 Reconcile comparable populations and periods, including activation, suspension, cancellation, upgrades/downgrades and renewal where material. Identify missing, duplicate or misrated billing, unbilled service, proration, credits and recurring-charge discrepancies; separate timing differences from errors and unresolved evidence. Quantify leakage or adjustments only from valid usage, rates and terms, avoiding double counting and unsupported extrapolation.
 
 Return discrepancy causes to the appropriate commercial, technical or contract owner and assess accounting/cash consequences under current applicable treatment. Credit approval, posting, collection and payment require their own authority; a reconciliation recommendation does not execute them. Select the smallest sufficient reconciliation for the financial question and reuse valid records. Do not invent usage/revenue or require an advanced subscription model for routine transactions.
+
+## Agent and partner commission
+1. Take the commission terms the user or the agreement gives: eligibility, trigger event, basis, rate, clawback.
+2. Reconcile the trigger event (valid order, activation, billed or paid revenue) to the order, billing and partner registers before calculating.
+3. Accrue in the period the trigger event occurs; provide for clawback on early termination or non-payment.
+4. Apply the withholding and invoice treatment of `references/tax.md` for the agent's status; Legal confirms that status.
+5. Test the commission against the contribution of the service line in `references/line-unit-economics.md`.
+6. Preparation, verification and payment release are separate duties (`references/financial-risk-control.md`). COMMISSION CALCULATED != COMMISSION APPROVED OR PAID.
+
+## Annual operator report
+
+Annual operator report (LKO, Laporan Jasa), led by Project: Finance fills the billing figures behind the customer part and the billing-system entry, reconciled with the subscriber register for the same period.

@@ -42,16 +42,10 @@ Do not blind-rerun whole AI-assisted tasks, operator gates, migrations, deployme
 ## Recovery decision
 After failed or uncertain mutation choose, based on verified side effects and current authority: no action, retry only failed read-only layer, resume, forward-fix, rollback, rebuild/redeploy, or escalate. Preserve active known-good runtime whenever possible. Never use rollback as a substitute for proving actual state.
 
-## State separation
-Source != build != artifact != deployment != active process != healthy runtime != accepted runtime. A completed write with failed validation is not equivalent to no side effect.
-
-## Source-control safety
-Classify worktree changes as `CURRENT TASK`, `PRE-EXISTING`, `UNRELATED`, `AMBIGUOUS`; do not reset/clean/stash/overwrite unrelated state merely to obtain a clean tree.
-
 ## Pre-mutation optimization gate
 Before a material mutation, confirm the exact target, accepted known-good/recovery point, smallest safe affected scope, authorization, verification method and stop condition. Prefer fewer moving parts and reuse only after Important, Essential and Sustainability constraints are preserved. A simpler command/path is not acceptable if it weakens safety, auditability, recovery, correctness or evidence.
 
 After execution, verify intended-versus-actual state and affected regression before another write. Do not continue merely because additional authorized capability exists; stop when the authorized objective and acceptance basis are satisfied.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-cds-execution-safety.json` when lifecycle flow, gate authorization, compound gates or source-control checkpoints are material.

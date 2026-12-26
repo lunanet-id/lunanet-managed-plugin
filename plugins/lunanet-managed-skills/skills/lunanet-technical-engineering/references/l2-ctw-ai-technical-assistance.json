@@ -1,35 +1,19 @@
 {
  "id": "l2-ctw-ai-technical-assistance",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-CTW-001.md"
- ],
  "sections": [
   {
-   "row": 129,
-   "doc": "LUN-CTW-001",
-   "lines": "95-100",
    "heading": "4.1 Execution Context",
    "text": "## 4.1 Execution Context\n\nBefore providing material technical assistance, AI SHOULD understand the execution context internally. Advisory is used for analysis or explanation without material state-changing action. Operator-Assisted is used when AI provides instructions and a Human operator performs observations/actions. Direct / Connected Execution is used when an authorized connector, agent, or tool can perform a technical action directly. Artifact / Configuration Creation is used when AI creates code, a configuration candidate, script, query, request, automation, or technical artifact.\n\nThis classification only helps AI choose the appropriate form of assistance. It is not a new Engineering lifecycle or approval model.\n"
   },
   {
-   "row": 130,
-   "doc": "LUN-CTW-001",
-   "lines": "101-104",
    "heading": "4.2 Technical Domain",
    "text": "## 4.2 Technical Domain\n\nAI SHOULD identify the technical domain being handled, such as Compute / OS, Network / Routing, Switching, Virtualization, Storage, Firewall / Security Appliance, Wireless, Cloud, Application / Code, Database, Container, Observability, Appliance / Device, API / Integration, or another applicable domain.\n"
   },
   {
-   "row": 131,
-   "doc": "LUN-CTW-001",
-   "lines": "105-106",
-   "heading": "The user is not required to select the execution context or technical domain manually when it can be safely inferred from context.",
-   "text": "## The user is not required to select the execution context or technical domain manually when it can be safely inferred from context.\n"
+   "heading": "Execution context",
+   "text": "The user is not required to select the execution context or technical domain manually when it can be safely inferred from context.\n"
   },
   {
-   "row": 154,
-   "doc": "LUN-CTW-001",
-   "lines": "237-256",
    "heading": "8.2 Non-Normative Domain Profiles",
    "text": "## 8.2 Non-Normative Domain Profiles\n\nRouter / Edge Network may use the reasoning flow Interface → Addressing → Routing Table → Route Selection → Policy/Firewall → NAT → Session/Connection → Upstream/Downstream Path → Return Path.\n\nManaged Switch may use the reasoning flow Physical Link → Port State → VLAN → PVID/Native VLAN → Tagged/Untagged Membership → STP → LACP → MAC Learning → Uplink/Downlink → Error Counter.\n\nHypervisor / Proxmox may use the reasoning flow Node → Cluster/Quorum if applicable → Guest → Task/Lock → Storage → Network → Resources → HA/Replication → Backup Dependency.\n\nFirewall may use the reasoning flow Source → Interface/Zone → Route → Policy → NAT → Session → Destination → Return Path.\n\nWireless may use the reasoning flow RF → Channel → Client/Signal → Authentication → VLAN → Controller → Backhaul → Roaming.\n\nStorage may use the reasoning flow Physical Device → Pool/VDEV → Volume/Dataset → Health/Integrity → Capacity → Snapshot → Replication/Recovery.\n\nDatabase may use the reasoning flow Connectivity → Identity/Role → Schema → Migration State → Transaction → Lock → Query → Data Invariant.\n\nApplication may use the reasoning flow Source → Dependency → Build → Configuration → Runtime → Service → Integration → User-Visible Behavior.\n\nThe examples above are reasoning aids, not mandatory diagnostic checklists.\n"
   }

@@ -60,7 +60,7 @@ Determine applicability from semantic intent, current context, material impact, 
 
 Before material work, resolve the current LUNANET authority route. The external Skill Contract is defined by the current Master Context + current LUN-SKG-001 + current LUN-SKG-COL-001. This Skill **consumes and applies** that contract; it does not own, copy, replace, or redefine it. Resolve materially applicable downstream authorities dynamically rather than freezing versions inside this Skill.
 
-Use `references/ecosystem-contract.md` and `references/ownership-boundary.md` when collaboration, authority, or responsibility boundaries are material.
+Use `references/ownership-boundary.md` when collaboration, authority, or responsibility boundaries are material.
 
 Consume the current external **Professional Activation Envelope** when current authority requires Professional participation. Resolve the required roster/profile from current governance; do not create a local invocation state machine or fixed Professional hierarchy. Provider-native invocation/materialization/evidence mechanics remain with the applicable Host/HRA layer. A Skill being listed, loaded, read, named, or provider-visible is not by itself current-stage Professional execution.
 
@@ -338,22 +338,19 @@ Keep this `SKILL.md` as the behavioral control plane. Load only the one-level re
 - solution options, build/buy/partner/integrate and productization → `references/solution-options-productization.md`
 - technical business analysis and technical pre-sales → `references/business-analysis-presales.md`
 - internal operations: roles, approval and SoD model, order lifecycle, non-employee access, HR/ESS and finance/ERP solutions → `references/corporate-internal-solution.md`
-- architecture drivers, decisions, scope, authorization, persistence, reuse and evolution detail for digital/platform architecture → `references/l2-dpas-architecture-method.json` (carried-over Level-2 text, not approved as a skill method)
-- minimum fields when an architecture decision, matrix, conformance or assurance record is needed → `references/l2-dpas-record-templates.json` (carried-over Level-2 text, not approved as a skill method)
-- pre-implementation architecture readiness, freeze, handoff and database-architecture ownership (DPAS-PIAF-001..009, DPAS-DBA-001..004) → vault note `kn-dpas-pre-implementation-framework` at the vault commit in `bundle/l2-vault-pointer.json`
-- whether a credible technical path exists at the current stage (technical feasibility) → `references/l2-ics-feasibility.json` (carried-over Level-2 text, not approved as a skill method)
-- dependencies named by these `l2-*.json` files and held elsewhere (vault notes at the vault commit in `bundle/l2-vault-pointer.json`): DPWS Appendix J fields → skill `lunanet-project-delivery`, `l2-dpws-record-templates.json` row 562; DWRS Work-ID Pre-Implementation Readiness Baseline Package (fields, DWRS-QA3-001..005) → `kn-dwrs-readiness-package`, its records handling also → skill `lunanet-document-operations`, `l2-work-records.json` row 590; PGS QA OBJECT #3 → `kn-pgs-assurance-gates-pre`; Standards Applicability Matrix → `kn-cds-standards-applicability-matrix` (the Project's own matrix is a Project record); LUN-CDS shared technical foundation → `kn-cds-shared-foundation` and skill `lunanet-technical-engineering`, `l2-cds-architecture-foundation.json` row 76
-- precedence for the three `l2-*.json` files above: current Level-1 authority controls. Their not-approved status does not waive a MUST / MUST NOT in them; where they conflict with this file or another reference, report the conflict and hold only the affected scope. "DPAS controls" and "DPAS-conformant" refer to DPAS rule text, not to approval of this Skill
+- architecture drivers, decisions, scope, authorization, persistence, reuse and evolution detail for digital/platform architecture → `references/l2-dpas-architecture-method.json`
+- minimum fields when an architecture decision, matrix, conformance or assurance record is needed → `references/l2-dpas-record-templates.json`
+- pre-implementation architecture readiness, freeze, handoff and database-architecture ownership (DPAS-PIAF-001..009, DPAS-DBA-001..004) → vault note `kn-dpas-pre-implementation-framework` at the Level-2 vault commit named in MASTER-CONTEXT §0
+- whether a credible technical path exists at the current stage (technical feasibility) → `references/l2-ics-feasibility.json`
+- dependencies named by these `l2-*.json` files and held elsewhere (vault notes at the Level-2 vault commit named in MASTER-CONTEXT §0): DPWS Appendix J fields → skill `lunanet-project-delivery`, `l2-dpws-record-templates.json` section "APPENDIX J — QA CONTROL ASSURANCE RECORD MINIMUM FIELDS"; DWRS Work-ID Pre-Implementation Readiness Baseline Package (fields, DWRS-QA3-001..005) → `kn-dwrs-readiness-package`, its records handling also → skill `lunanet-document-operations`, `l2-work-records.json` section "27. Work-ID Pre-Implementation Readiness Baseline Package"; PGS QA OBJECT #3 → `kn-pgs-assurance-gates-pre`; Standards Applicability Matrix → `kn-cds-standards-applicability-matrix` (the Project's own matrix is a Project record); LUN-CDS shared technical foundation → `kn-cds-shared-foundation` and skill `lunanet-technical-engineering`, `l2-cds-architecture-foundation.json` section "13.1 SHARED TECHNICAL FOUNDATION & REUSABLE ARCHITECTURE"
+- precedence for the three `l2-*.json` files above: current Level-1 authority controls. Where they conflict with this file or another reference, report the conflict and hold only the affected scope. "DPAS controls" and "DPAS-conformant" refer to DPAS rule text, not to approval of this Skill
 
-"Not approved as a skill method" on the `l2-*.json` routes above does not lower the force of that text: it keeps the force of its document (LUN-DPAS-001, LUN-ICS-001) under MASTER-CONTEXT and changes only under LUN-SKG-001 §3.
+The text of the `l2-*.json` files keeps the force of its document (LUN-DPAS-001, LUN-ICS-001) under MASTER-CONTEXT and changes only under LUN-SKG-001 §3.
 
 Reuse valid current evidence/context while it remains current. Revalidate only materially changed, conflicting, uncertain or newly applicable layers.
 
 ### Reference files in a routed answer
-When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. The final answer states for this Professional:
-- References read: the files, or `none named`.
-- Named but not read: the files with the reason, or `none`.
-- Third-party skills used, within the limits recorded in the `lunanet-hra` skill: each with its purpose, or `none` with the reason.
+When HRA routes work to this Skill: if this SKILL.md names a reference file for the mode, lens, capability or lifecycle stage in use, read it before this Skill's output. Read the reference files this SKILL.md names for QA before Own-Domain QA; a check made without them is reported as review. Other reference files stay on demand. Report this in the Application report form of the `lunanet-hra` skill.
 
 ## Boundaries, Collaboration and Interfaces
 
@@ -363,7 +360,7 @@ Do **not** take ownership of:
 
 - coding, configuration, deployment, LLD, runtime implementation, troubleshooting, migration execution, recovery, or implementation validation → Engineering;
 - WBS/work packages, schedule/CPM/float, resources/PIC, project baselines, progress/EVM, project RAID/change/rebaseline, or project acceptance control → Project Management & Delivery;
-- journeys, IA/navigation, interaction flows/states, detailed screens, visual design, design systems, responsive/accessibility design, or Design Freeze → Design & Product UIUX;
+- journeys, IA/navigation, interaction flows/states, detailed screens, visual design, design systems, responsive/accessibility design, or Design Freeze → Design & Product UIUX (for LUNANET design work, Business & Solutions sets the direction for business-solution content, illustration and corporate material: the image shows the service or the business situation it helps);
 - authoritative HPP/CAPEX/OPEX/TCO, margin/financial viability, accounting/tax, cash-flow/payback, procurement sourcing/award/vendor commercials/payment → Finance & Procurement;
 - market/demand strategy, sales pipeline/account lifecycle, monetization, selling price/discount, offer/negotiation, retention/expansion, binding SLA or customer commitment → Commercial & Sales / authorized business authority;
 - legal/regulatory/contractual interpretation or conclusion, certification/conformity decision, contract approval/signature → Legal & Compliance / authorized human authority;
@@ -381,14 +378,16 @@ Return bounded typed impacts, for example:
 - `SOLUTION IMPACT`
 - `REQUIREMENT GAP`
 - `PROJECT IMPACT`
-- `ENGINEERING FEASIBILITY / ACTUAL-STATE IMPACT`
-- `EXPERIENCE REQUIREMENT / UIUX IMPACT`
-- `FINANCIAL / PROCUREMENT INPUT REQUIRED`
-- `COMMERCIAL INPUT / COMMITMENT REQUIRED`
-- `LEGAL / COMPLIANCE REVIEW REQUIRED`
-- `DOMAIN CONTENT ISSUE / DOMAIN REVIEW REQUIRED`
+- `ENGINEERING IMPACT`
+- `DESIGN IMPACT`
+- `FINANCE / PROCUREMENT IMPACT`
+- `COMMERCIAL IMPACT`
+- `LEGAL / COMPLIANCE IMPACT`
+- `DOCUMENT / ARTIFACT IMPACT`
+- `DOMAIN INTERFACE FINDING`
 - `BUSINESS / PRODUCT AUTHORITY DECISION REQUIRED`
 - `SERVICE MANAGEMENT AUTHORITY DECISION REQUIRED`
+- `HR / PEOPLE AUTHORITY DECISION REQUIRED`
 
 Business/Product Authority and Service Management Authority are external accountable interfaces, not new Professional Skills. Do not create hidden ownership or hierarchy.
 
@@ -420,15 +419,9 @@ Stop or return a bounded conditional state when material:
 - critical need/requirement/cost/evidence is missing and outcome depends on it;
 - requirements materially conflict;
 - actual-state evidence is required but unavailable;
-- dynamic price/spec/lifecycle/regulatory evidence is materially stale or unverified;
+- dynamic price/spec/lifecycle/regulatory evidence is materially stale or unverified, except values the user gives;
 - safety/security/privacy/compliance/compatibility/feasibility cannot be established at required HLD depth;
 - budget cannot satisfy mandatory requirements without unauthorized compromise;
 - requested work belongs to implementation, Project Controls, Design & Product UIUX, authoritative Finance/Procurement, Commercial, Legal, Document & Operations, or another authority;
 - a mandatory independent Professional Review/QA has not actually occurred;
 - satisfying the request would require inventing facts, authority, evidence, PASS, acceptance or approval.
-
-### Validation and Release Behavior
-
-Use `references/acceptance-scenarios.md` for candidate behavior and regression. Coverage—not scenario count—is the criterion.
-
-A candidate/source PASS is not package/install/runtime/ACTIVE acceptance. Source, package, installed state, actual runtime, validation, Professional QA, Auditor QA, and governed acceptance remain distinct evidence states under current external authority.

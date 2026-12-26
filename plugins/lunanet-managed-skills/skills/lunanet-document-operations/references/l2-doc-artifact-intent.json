@@ -1,21 +1,11 @@
 {
  "id": "l2-doc-artifact-intent",
- "source_release": "2.0.0",
- "sources": [
-  "repo:lunanet-id/lunanet-managed-skills@2.0.0:authority/LUN-DOC-001.md"
- ],
  "sections": [
   {
-   "row": 206,
-   "doc": "LUN-DOC-001",
-   "lines": "133-143",
    "heading": "5.1 Independent Classification Dimensions",
    "text": "## 5.1 Independent Classification Dimensions\n\nArtifact classification MUST avoid conflating purpose with format. Resolve the following dimensions independently and only to the depth materially required:\n\n* Artifact Role — canonical authority, working baseline, derivative, frozen/snapshot, evidence, template, register, or other controlled role.  \n* Intended Audience / Business Use — who must understand or act on the artifact and for what purpose.  \n* Document / Use Class — Governance & Controlled, Formal/Administrative, Report/Analysis, Commercial/Transactional, Technical/Project/Operational, Legal/Contractual Supporting, Forms/Records/Evidence, or another justified class.  \n* Format — Google Docs/DOCX, Sheets/XLSX, Slides/PPTX, PDF, diagram/visual, or other approved native format.  \n* Applicable Template — exact approved geometry/fields when required.  \n* Lifecycle / Status — draft, pre-approval, approved, active, superseded, frozen, archived, or another supported state.\n"
   },
   {
-   "row": 207,
-   "doc": "LUN-DOC-001",
-   "lines": "144-147",
    "heading": "5.2 Artifact Intent, Audience & Execution Role",
    "text": "## 5.2 Artifact Intent, Audience & Execution Role\n\nArtifact intent, audience, business use, execution role, and applicable authority are resolved independently. LUN-DOC does not create AI-FACING, HUMAN-FACING, or HUMAN \\+ AI-FACING document/governance classes. HUMAN \\+ AI-FACING is not an independent governance class. A document produced for human use MUST follow the applicable human/business, Legal/contractual, Project, operational, substantive-authority, document-class, template, language, and approval requirements without converting those requirements or the resulting artifact into AI Governance. AI production of an artifact does not transfer human accountability, execution, signature, approval, acceptance, or substantive ownership to the AI-assisted workflow.\n"
   }

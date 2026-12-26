@@ -26,16 +26,33 @@ Method:
 6. Close: open-item disposition, records and pointers handed to the owning function; operational ownership assumed is a separate state.
 Output: internal initiative control state, UAT/cutover plan and readiness gate status, typed impacts.
 
-## 2. Annual LKO report coordination
+## 2. Annual operator report (LKO, Laporan Jasa)
 Trigger: the annual ISP operating report (LKO) to the regulator reporting portal is due.
-Project owns coordination and the deadline schedule only. Part owners: Engineering technical data; Finance billing data; Document & Operations with Corporate HR general and employee data; Legal validity and content; Commercial service contact and reseller data. The authorized human account holder submits; skills never operate the portal.
+This is Joint Work. Project leads: it collects the parts, keeps the deadline and checks completeness. Each Professional fills and checks its own part; no part waits for another Professional's approval. The Director submits in the portal.
+
+| Report part | Filled by | With |
+| --- | --- | --- |
+| Legal entity, contacts, deeds, directors | Document & Operations | Legal: validity |
+| Licenses and shareholders | Legal & Compliance | Document & Operations |
+| Employees and branches | Document & Operations (Corporate HR) | - |
+| PoP, coordinates, service commitment | Technical & Engineering | Project |
+| AS number and IP | Technical & Engineering | - |
+| Devices and support systems | Technical & Engineering | Finance: billing |
+| Traffic and bandwidth | Technical & Engineering | Document & Operations: cooperation agreements |
+| Negative-content filtering | Technical & Engineering | Legal: the regulation |
+| Service contacts and products | Commercial & Sales | Document & Operations |
+| Customer data | Document & Operations | Finance: billing; Engineering |
+| Network media and cooperation agreements | Technical & Engineering | Document & Operations |
+| Reseller partners | Commercial & Sales | Legal |
+
+The current reporting form decides the final field list. A missing figure stays open with its owner while the other parts continue. The report is confidential: its values stay in the records, never in this skill.
 Method:
-1. Deadline: resolve the current submission deadline from the primary regulatory source or regulator notice and record source and check date. Until resolved, mark the deadline UNVERIFIED and plan backward from the earliest plausible date the owner confirms; never state a date from memory.
-2. Breakdown: report part → data item group → part owner → evidence source → internal due date → Legal content check → submission step.
-3. Schedule: data collection, owner check, Legal check and submission as dependent activities with buffer before the regulatory deadline; record basis for every internal due date.
-4. Track: per part status (not started, collected, owner-checked, Legal-checked, ready) from owner evidence only; escalate late parts through RAID.
+1. Deadline: read it in the vault note `kn-org-finance-revenue-control` (yearly reporting) and check the regulator's current rule before planning. If the rule changed, use the current date and propose the change in that note.
+2. Breakdown: report part → data item group → part owner → evidence source → internal due date → submission step.
+3. Schedule: data collection, owner check, completeness check and submission as dependent activities with buffer before the regulatory deadline; record basis for every internal due date.
+4. Track: per part status (not started, collected, owner-checked, ready) from owner evidence only; escalate late parts through RAID.
 5. Close: submission evidence pointer from the submitter, open corrections, lessons for next cycle.
-Exclusions: no data values, no content judgment, no portal operation, no submission.
+Exclusions: no data values, no change to another Professional's data, no portal operation, no submission.
 
 ## 3. PSE registration scheduling at release
 Trigger: an internal or customer-facing electronic system approaches release and may require electronic-system (PSE) registration or registration update.
@@ -45,7 +62,7 @@ Method: Legal determines whether registration applies and its conditions → pla
 ## 4. Internal HR initiatives
 Trigger: an HR initiative with delivery consequence, such as HRIS or employee self-service rollout, attendance system, recruitment-to-onboarding flow or talent/analytics tooling.
 Project controls delivery only: scope, plan, staged rollout by unit or site, training and communication milestones, UAT with the HR process owner, cutover from the old process, hypercare and closure. Use section 1 for system work.
-Exclusions: no HR policy, employment terms, HR decision or authority setting. HR authority that is not yet assigned stays a dependency held for the Director; Project does not set it.
+Exclusions: no HR policy, employment terms, HR decision or authority setting.
 
 ## 5. Project support on other internal capabilities
 Where another Professional owns the capability, Project returns delivery control only:

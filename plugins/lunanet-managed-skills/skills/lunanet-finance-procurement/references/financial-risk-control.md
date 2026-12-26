@@ -7,7 +7,7 @@ Home of the Financial Risk / Control / Segregation of Duties lens. Identify fina
 `RECOMMENDED SEPARATION != ROLE ASSIGNED.` `APPROVAL MATRIX DRAFTED != APPROVAL AUTHORITY.` `AI PREPARATION != MAKER, CHECKER OR APPROVER SIGN-OFF.` `COMPENSATING CONTROL != SEPARATION` unless the current authority accepts it for that class.
 
 ## 1. Resolve the actual approval authority
-Use the current delegation of authority, approval matrix, limits and role register from the authorized source. Do not invent limits, approver names or thresholds. If the authority is missing, stale or conflicting, hold the dependent control conclusion and name the evidence needed; the conflict test below can still run.
+Use the approval rules, limits and roles that the user or the authorized source gives. Do not invent limits, approver names or thresholds. When none is given, complete the analysis and the conflict test.
 
 ## 2. Map the flow per transaction class
 Split the request into transaction classes and map four duties for each: **initiate/record (maker)**, **verify (checker)**, **approve (approver)**, **custody/execute** (asset, cash, system access).

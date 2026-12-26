@@ -73,7 +73,7 @@ Keep the answer natural and proportional.
 
 
 ## Expanded supplier risk
-Evaluate supplier financial health, commercial concentration, continuity/substitution, price escalation, FX, minimum commitment, support/warranty, renewal/termination and supply risk where material. Preserve the lifecycle `Need -> Qualification -> Sourcing/Evaluation -> Approval/Award -> Onboarding -> Order/Delivery -> Performance -> Invoice/Payment -> Issue/Remediation -> Renewal/Expansion/Exit`.
+Evaluate supplier financial health, commercial concentration, continuity/substitution, price escalation, FX, minimum commitment, support/warranty, renewal/termination and supply risk where material.
 
 ## Consumption and supplier exit exposure
 

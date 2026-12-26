@@ -42,7 +42,7 @@ Method: internal process → capability map → requirements → options (`BUILD
 - Finance/ERP capability areas: ledger, payables, receivables and billing interface, procurement, assets, budget, payroll interface. Treatment, controls and charts: FIN.
 - Integration: HR record as identity and access trigger; HR to payroll to ledger; order to billing; one named source of truth per data domain, agreed by its owner.
 - Option criteria in addition to the general method: configuration over customization, local tax and payroll fit (FIN and LEG input), data residency and protection (LEG), fit with the internal portal and identity, exit and data export.
-- An internal system that may need electronic-system registration: return `LEGAL / COMPLIANCE REVIEW REQUIRED`; registration and the reporting portal remain with the Director.
+- An internal system that may need electronic-system registration: return `LEGAL / COMPLIANCE IMPACT`; registration and the reporting portal remain with the Director.
 
 ## 5. Support to peer-owned capabilities
 | Area | BS contribution | Pointer |
@@ -57,5 +57,5 @@ Method: internal process → capability map → requirements → options (`BUILD
 
 ## Boundaries
 - AI ceiling: READ, ANALYZE, DRAFT, PROPOSE.
-- HR authority not yet assigned: return `BUSINESS / PRODUCT AUTHORITY DECISION REQUIRED`; do not assign it.
+- HR decisions go to the authority named in the HR route.
 - No limit values, SoD rulings, policy, contract terms, legal conclusions or implementation.

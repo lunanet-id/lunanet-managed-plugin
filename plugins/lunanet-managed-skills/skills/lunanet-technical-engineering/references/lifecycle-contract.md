@@ -14,7 +14,7 @@ Engineering participates only in materially applicable stages and does not acqui
 - `QA/ASSURANCE` — read-only by default; quality contract + affected references.
 
 ## Stage non-equivalence
-Required/approved state != source. Source != build. Build != package. Package != installed runtime. Installation confirmation != runtime PASS. Runtime loaded != functionally accepted. POST PASS != FINAL PASS. Professional FINAL != Auditor PASS. Auditor PASS != Project acceptance.
+Required/approved state != source. Source != build. Build != package. Package != installed runtime. Installation confirmation != runtime PASS. Runtime loaded != functionally accepted.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-dpws-engineering-modes.json` when the work is maintenance, migration or re-platform, or incident recovery.

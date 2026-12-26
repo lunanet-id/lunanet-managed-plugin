@@ -38,7 +38,7 @@ Per contract: register number, type (customer subscription, addendum, activation
 
 ## 4. Completeness of customer legal documents
 
-- Keep a checklist of the documents the approved contract requires from the customer, mark each as present, missing or expired, and hold the dependent step with the reason. This is a completeness check, not a legal assessment.
+- Keep a checklist of the documents the approved contract requires from the customer, mark each as present, missing or expired, and name what is still needed. This is a completeness check, not a legal assessment.
 
 ## Boundaries
 

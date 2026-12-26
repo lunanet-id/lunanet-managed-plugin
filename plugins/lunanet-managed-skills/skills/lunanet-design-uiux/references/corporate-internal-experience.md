@@ -52,7 +52,7 @@ Document & Operations owns these processes and their records; this lens supplies
 - SOLUTION IMPACT: roles, permissions, approval limits and segregation-of-duties model; settings scope model.
 - PROJECT IMPACT: delivery sequencing, acceptance and cutover of internal tools.
 - FINANCE / PROCUREMENT IMPACT: payroll or payment items surfaced in My Work or self-service.
-- REQUIREMENT GAP: any role, rule, policy or authority not yet set; hold the dependent design, never fill it.
+- REQUIREMENT GAP: any role, rule, policy or authority not yet set; name it, never invent it, and design the rest.
 
 ## 7. Evidence and acceptance
 

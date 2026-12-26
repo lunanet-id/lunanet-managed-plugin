@@ -9,7 +9,7 @@ Actual technical implementation/runtime state; implementation, integration, tech
 - Design & Product UIUX: journeys, IA, interaction/state design, canonical editable design, visual approval, Design Freeze.
 - Document & Operations: artifact formatting, document control, records/publication.
 - Legal/Compliance: legal/regulatory/contractual/privacy/certification/conformity interpretation/ownership.
-- Finance/Procurement: accounting/tax/budget approvals, authoritative economics, sourcing/award/payment.
+- Finance/Procurement: accounting/tax/budget treatment, authoritative economics, sourcing/award/payment.
 - Commercial/Growth: market/GTM/positioning/pricing/offer/negotiation/sales/account/customer commitment/revenue.
 - CWS: Operational Service continuity only.
 - Governance, signature, human approval and business/UAT acceptance remain external.

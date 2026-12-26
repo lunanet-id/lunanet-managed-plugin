@@ -11,7 +11,7 @@ Resolve before persistent material design production:
 - active Design Record/frame/node;
 - current approval/Freeze state.
 
-Provider adapters govern tool mechanics only. Design & Product UIUX governs intended experience, design rationale and canonical routing. For approval and Freeze it prepares the approval package, refers it to the authorized approver, verifies the evidence and holds dependent work until the authorized approver records an explicit approval with every stated condition met; a rejection, a deferral or an approval whose condition is still open keeps the hold. The decision itself stays with the authorized approver.
+Provider adapters govern tool mechanics only. Design & Product UIUX governs intended experience, design rationale and canonical routing.
 
 ## Canonical routing record
 Where a collaborative editable-design provider applies, resolve one canonical design project or container and one canonical master design file for the governed project, the controlled non-project product or an explicitly separate authority track. Persist, as applicable: the designated provider; workspace or team; project or container name and stable ID; the canonical master file and its stable file or key ID; the design register or pointer; the current design record, frame or node reference; approval state and Design Freeze state.

@@ -48,4 +48,4 @@ Before material resume mutation, compare material indicators such as work item, 
 
 
 ## CWS boundary
-CWS may preserve operational continuity when applicable, but Project truth and Professional evidence remain authoritative for substantive continuation. `NEW CHAT != NEW STATE`. `SESSION ATTACHMENT != CURRENT OPERATIONAL TARGET`.
+CWS may preserve operational continuity when applicable, but Project truth and Professional evidence remain authoritative for substantive continuation. `NEW CHAT != NEW STATE`.

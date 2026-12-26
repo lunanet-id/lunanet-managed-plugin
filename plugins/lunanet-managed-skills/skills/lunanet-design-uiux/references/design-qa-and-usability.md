@@ -27,7 +27,7 @@ Apply proportionally to the exact assessed scope:
 8. Interaction / Action Hierarchy / Overlays / Motion / State / Recovery
 9. Screen / Visual Information / Data Experience, sustained use and density
 10. Brand alignment, color and tonality, supported-theme behavior (Light and Dark completeness and parity where both are supported)
-11. Foundation / Design System conformance
+11. Foundation / Design System conformance, including its visual language: depth, light, realistic imagery and composition at the level the context calls for
 12. Responsive / Adaptive / Input Modes
 13. Accessibility / Inclusive Design / Human Factors
 14. Content / Localization / State / Recovery / Trust
@@ -113,8 +113,3 @@ Definition of Done is PASS only when all applicable mandatory criteria are satis
 
 ## Strict PASS
 No unresolved material defect within assessed Design & Product UIUX scope; evidence sufficient for the claims made; no method/capability/specialist loss; no boundary leak; applicable acceptance scenarios pass.
-
-## Level-1 affected-scope assurance
-At PRE/POST/FINAL assurance stages, evaluate only the exact stage-correct object and proven affected scope. Reuse still-valid unaffected evidence. Test the five-principle precedence, known-good preservation, minimum-sufficient design, stop conditions, current-stage attribution/no-proxy and applicable provider/ecosystem no-loss behavior in addition to domain QA.
-
-A material finding reopens only the proven affected design/method/synchronization scope. Re-run only invalidated checks plus required regression. PASS requires Zero Ecosystem Compatibility Loss and No Ecosystem Capability Loss for the assessed stage; QA cannot proxy approval, implementation authority, installation, runtime acceptance or Project closure.

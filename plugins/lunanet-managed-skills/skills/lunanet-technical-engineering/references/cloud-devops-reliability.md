@@ -22,6 +22,19 @@ Prefer building an accepted artifact once and promoting the same immutable artif
 
 Before rollback, identify the exact prior accepted release/artifact/configuration state; `latest`, `final`, or similar mutable labels are not sufficient authority by themselves.
 
+## Git and GitHub delivery
+Procedure and evidence format: `remote-and-delegated-execution.md`; actual-state checks: `actual-state-and-evidence.md`.
+
+- Before a push, review, tests and validation are complete and pass on the LUNANET server, on the exact commit that is pushed. CI after a push or on a pull request is an extra check, not a substitute.
+- GitHub Actions run only on LUNANET-owned runners. A GitHub-hosted runner in a private repository needs a Director approval card for that work.
+- Other features that use quota, Copilot code review included, stay off. Workflows upload no artifact or cache to GitHub.
+- Before the next push to a repository, list its workflows. Move one that uses a GitHub-hosted runner, or disable its triggers; do not trigger or re-run it. Each repository needs action authorization that names it and the change.
+- One release target has one candidate and one review, with frozen content.
+- A handover package carries checksums, a check that it has not already run, and a dry run.
+- Before a tag, check the tagger identity and the tag message, and create the tag from the message file. Write the release note at release preparation.
+- Check a grader against real traces before it gates a release. Report "test wrong" apart from "product wrong".
+- Mark a replaced instruction as not valid at the place where it was given. Clean up merged branches only with DELETE authorization.
+
 ## Reliability and resilience
 For critical paths, reason about timeout, bounded retry/backoff, duplicate side effects, degradation, fail-safe/fail-closed behavior, queue/backlog, concurrency, capacity, storage growth, and dependency failure.
 
@@ -50,19 +63,16 @@ Do not add caching, concurrency, async processing, new infrastructure/dependency
 After material cutover, observe only for the period/depth required by risk and current authority. Reuse prior evidence that remains valid; do not rerun the entire test suite or monitoring discovery ritualistically.
 
 
-## Expanded platform and delivery depth
+## Platform and delivery depth
 Cover VM/compute/storage/cloud networking/IAM/autoscaling/multi-zone/region/colocation/cloud-native services; Linux/Windows/virtualization/containers/Kubernetes/platform engineering; Git/build/dependency/package/CI-CD/artifacts/IaC; software supply-chain signing, SBOM and provenance where material.
 
 ## Reliability / degraded mode
 Reason explicitly about failure domains, degraded behavior, capacity, backlog, concurrency, timeouts, retries, fail-safe/fail-closed behavior, observability and recovery. Define SLI/SLO only where current authority/work objective makes them applicable.
-
-## Performance optimization
-Use `Measure → Bottleneck / Material Waste / Approved Objective → Hypothesis → Smallest Effective Change → Validate → Before/After → Affected Regression → KEEP / REVERT / ITERATE`.
 
 ## Ordered Engineering optimization decision
 For build/release/platform/performance decisions use this order: `smallest safe change -> minimum moving parts -> reuse valid foundation -> maintainability/operability -> lifecycle/recovery -> technical effectiveness -> resource/performance efficiency`, while always preserving Important, Essential and Sustainability requirements first.
 
 Do not choose fewer resources, lower cost, lower latency, shorter code or fewer components when that path weakens correctness, security, observability, recoverability, supportability, evidence or accepted architecture. Conversely, do not add platform/dependency/process complexity when an equal-or-stronger existing foundation is sufficient.
 
-## Former Level-2 text (unapproved as a Skill method)
+## Level-2 method text
 Load `references/l2-eng-cloud-devops-reliability.json` when maintenance type or code, runtime or frontend optimization is material.
