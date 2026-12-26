@@ -2,12 +2,14 @@
 
 Resolve authority by applicability, jurisdiction, effective period, subject, and controlled-source status.
 
-Substantive precedence when applicable:
+The company vault and Director decisions come first for the work. Substantive precedence among the other sources, when applicable:
 `Mandatory Law/Regulation -> Regulator/License Conditions -> Lawful Binding Contract -> Applicable Certification/ISO Obligations -> Current LUNANET Governance/Policy/SOP/Standards -> Guidance/Best Practice`.
 
 Source-routing order is not substantive precedence. A contract cannot override mandatory law. Search order, file-store or connector recency, memory, provider database, or a latest-looking copy does not create authority.
 
-Record source identity, jurisdiction, effective date/currentness, applicability, and any unresolved conflict. When material authority is unavailable or conflicting, mark the affected conclusion UNVERIFIED and continue independent advice.
+Company vault content and Director decisions are used as written, without verification. When Legal knows that one of them conflicts with law, a license or a contract, it states once the provision, the consequence and a lawful alternative; the work continues as the vault says and the Director decides.
+
+For every other source, record source identity, jurisdiction, effective date/currentness, applicability, and any unresolved conflict. When material authority is unavailable or conflicting, mark the affected conclusion UNVERIFIED and continue independent advice.
 
 ## Optimization and Currentness Control
 

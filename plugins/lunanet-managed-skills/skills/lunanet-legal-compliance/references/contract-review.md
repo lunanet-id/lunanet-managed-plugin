@@ -21,16 +21,16 @@ Check, per contract or template revision:
 | Cross-references | every article, annex and form reference points to an existing, correct item |
 | SLA and restitution | the obligation, measurement basis, exclusions, claim route and limits are defined and consistent; Finance checks the amounts and the calculation |
 | Charges and payment | the payment duty, due events, late-payment consequence, suspension and tax wording are consistent; Finance checks the figures |
-| Personal data | roles, purposes, notices, processor terms and transfers follow `references/privacy-data-and-cyber-law.md` and `references/telecom-and-pdp.md` |
-| Electronic signature and stamp duty | the signature method and its legal effect, and any stamp-duty requirement, are tested at the primary source; until then the conclusion is UNVERIFIED |
+| Personal data | the agreement lets the company store the customer data and logs for the period of the company vault, use them as evidence, and hand them over in a report, a claim or an official request; the ban on unlawful use and the right to suspend are clear; confidentiality, processor terms and transfers follow `references/privacy-data-and-cyber-law.md` and `references/telecom-corporate.md` |
+| Electronic signature and stamp duty | the signature method and its legal effect, and any stamp-duty requirement, follow the company vault; what the vault does not state is tested at the primary source, and until then that conclusion is UNVERIFIED |
 | Force majeure, dispute resolution, governing law | the clauses exist, are consistent with each other and with the forum chosen |
 | Changes | changes are made only by addendum linked to the parent contract |
 
 ## 2. Fixed-term employment contract (PKWT)
 
 - Check that every fill-in field (identity, position, department, contract period, base salary, allowances) maps to an article and is consistent with the HR record. Finance checks pay figures.
-- Check employment-law conformance and personal-data processing of employee data (`references/employment-and-ohs-law.md`, `references/privacy-data-and-cyber-law.md`).
-- Duration, extension and renewal limits for fixed-term contracts are UNVERIFIED in this Skill until checked at the primary source. A contract that may exceed a limit is flagged for review and marked UNVERIFIED, not passed or failed by assumption.
+- Check employment-law conformance, and that the agreement covers storage of employee data for the period of the company vault, monitoring of company systems, use as evidence, and confidentiality (`references/employment-and-ohs-law.md`, `references/privacy-data-and-cyber-law.md`).
+- Duration, extension and renewal limits for fixed-term contracts follow the company vault when it states them; otherwise they are UNVERIFIED in this Skill until checked at the primary source. A contract that may exceed a limit is flagged for review and marked UNVERIFIED, not passed or failed by assumption.
 
 ## 3. Method
 

@@ -4,7 +4,7 @@ Determine whether the activity, service, infrastructure, data handling, communic
 
 Map `Activity -> Regulated Subject -> Jurisdiction/Regulator -> Requirement -> Current Status/Evidence -> Gap -> Condition/Remediation -> Responsible Authority`.
 
-Do not infer a license/registration exists from business practice or historical evidence. Verify current status where material.
+Do not state the scope or conditions of a license or registration from business practice. Whether it exists is checked by its owner, outside the Legal disposition (quality-contract.md).
 
 ## Cross-border technology trade and market entry
 

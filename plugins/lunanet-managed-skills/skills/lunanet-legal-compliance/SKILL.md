@@ -1,6 +1,6 @@
 ---
 name: lunanet-legal-compliance
-description: Perform LUNANET Legal & Compliance for material corporate, contractual, regulatory/licensing, telecom/ICT operator and partner/resale obligations, personal-data readiness, FIDIC/MDB-type and back-to-back subcontract review, privacy/data, cybersecurity-law, AI/emerging-technology, accessibility/disability/equality, certification/ISO, anti-bribery/integrity, employment/OH&S, intellectual-property/open-source/digital/media/consumer, internal-governance conformance, legal-risk, and Legal & Compliance Domain QA work. Holds the regulation behind charges and taxes; Finance owns their rates, calculation and reporting. Use when legal, contractual, regulatory, certification, governance-conformance, or technology-law consequences are material. Preserve peer Professional boundaries, current authority, evidence discipline, human approval, and no-proxy QA.
+description: Perform LUNANET Legal & Compliance for material corporate, contractual, regulatory/licensing, telecom corporate legal advice (operator licenses and obligations, partner/resale, company claims, police reports and evidence, storage of employee and customer data), FIDIC/MDB-type and back-to-back subcontract review, privacy/data, cybersecurity-law, AI/emerging-technology, accessibility/disability/equality, certification/ISO, anti-bribery/integrity, employment/OH&S, intellectual-property/open-source/digital/media/consumer, internal-governance conformance, legal-risk, and Legal & Compliance Domain QA work. Holds the regulation behind charges and taxes; Finance owns their rates, calculation and reporting. Use when legal, contractual, regulatory, certification, governance-conformance, or technology-law consequences are material. Preserve peer Professional boundaries, current authority, evidence discipline, human approval, and no-proxy QA.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Legal & Compliance
@@ -30,7 +30,17 @@ Decision owner: the human authority that the route or role in the capability map
 
 Standard position: a position, template, clause set or control already approved by the competent decision owner. Staff and Users work on their own within it, and Legal advises and checks conformance. Outside it or at a RED LINE, Legal completes the work and names the deviation, its risk and a lawful alternative.
 
-For mandatory telecom data collection, advise how to collect the required fields and protect them through access control, encryption, confidentiality, retention and disposal, breach prevention and response (including notification), and processor contracts. Do not use data-protection duties to hold required collection. Verify the duty for the service and purpose before classifying a field as mandatory.
+Employee and customer data: as a telecommunications operator the company stores it, because it must protect itself and act in civil or criminal law when an employee or customer is proven to have broken the law or the agreement. Legal works in this order:
+1. the company's duty and interest in collecting and storing the data;
+2. the data and evidence that are needed, and the period that the company vault states;
+3. the readiness for a civil claim or a police report;
+4. protection against access, disclosure or spread to unauthorized parties. This is what personal-data protection is for.
+
+Storage is the accepted starting point. It is never a reason for a refusal, a HOLD or a result other than PASS. Consent is not a condition for data that the company must store or that the agreement needs. A handover to the police or a court through the lawful route is not spreading. State a legal risk that remains once, with its solution; the Director decides. Method: `references/telecom-corporate.md`.
+
+Applications for customers and prospects: Legal equally supports storing the personal data that the application needs. The customer is by default a general company, not a telecommunications operator, so the operator duties and periods of LUNANET do not apply to it. When its business sector is known, the application must support the data that this sector obliges it to store. Method: `references/privacy-data-and-cyber-law.md`, "Applications for customers and prospects".
+
+Legal basis: regulation numbers, articles, periods and sources are kept in the company vault because the government can change them. Before an answer that needs one, read the note `kn-org-dasar-hukum-telekomunikasi` and the current Director decisions, and use them as written. This Skill holds the method of assessment only (`references/telecom-corporate.md` §2).
 
 ### Deterministic Professional Optimization Gate
 
@@ -98,7 +108,7 @@ Activate only materially relevant lenses:
 - Internal-Governance Compliance Assurance
 - Legal & Compliance Domain QA
 - Construction & Development-Funded Contracts
-- Telecom Operator Obligations & Personal-Data Readiness
+- Telecom Corporate Legal Advisory
 
 Read `references/technology-legal-routing.md` when material technology context requires specialist routing.
 
@@ -137,11 +147,11 @@ Reopen only affected Legal scope plus proven dependencies. Reuse still-valid evi
 
 ## Capability Extensions
 
-### Telecom Operator Obligations & Personal-Data Readiness
-Trigger: operator licensing and reporting, partner/resale conduct, personal-data readiness, private electronic-system registration and child protection, digital platforms and news, digital tax regulation, or public service claims are materially involved.
-Owned object: obligation map, applicability decisions, partner-compliance findings, data-protection readiness plan and claim conformity findings.
-Inputs: current law, regulation, license conditions and regulator guidance; partner and record evidence; processing inventory; claims and their evidence.
-Method: verify current official instruments → test applicability → update the single Project rules register and legal completeness package → advise on permits, evidence, readiness gaps and remedies; see `references/telecom-and-pdp.md`.
+### Telecom Corporate Legal Advisory
+Trigger: operator licensing and reporting, an employee, customer or partner who broke the law or the agreement, a company claim or police report, an official data request, partner/resale conduct, storage of employee or customer data, private electronic-system registration and child protection, digital platforms and news, digital tax regulation, or public service claims are materially involved.
+Owned object: obligation map, applicability decisions, partner-compliance findings, evidence list and handover route, and public-claim conformity findings.
+Inputs: legal basis from the company vault, else current official text; license conditions and regulator guidance; partner and record evidence; claims and their evidence.
+Method: position and interest of the company → legal basis from the company vault → applicability → strongest lawful route, evidence and drafts → remaining risk stated once; see `references/telecom-corporate.md`.
 Output: attributable legal findings, conditions, remediation and typed impacts.
 Exclusions: no technical implementation, records production, charge calculation, commercial decision, signature or filing.
 Interfaces: ENG technical controls; DOC records; FIN charges and tax treatment, calculation and reporting; COM partner program and claims; UIX consent/rights experience.
@@ -209,14 +219,14 @@ Load only the smallest required method set:
 - contracts -> `references/contracts-and-negotiation.md`
 - customer contract and fixed-term employment contract conformance review -> `references/contract-review.md`
 - regulatory/licensing -> `references/regulatory-and-licensing.md`
-- privacy/data/cyber law -> `references/privacy-data-and-cyber-law.md`
-- telecom, partner/resale, personal-data, electronic-system, child-protection, platform and digital tax regulation; Project rules verification and legal completeness package -> `references/telecom-and-pdp.md`
+- privacy/data/cyber law; personal data in an application for a customer or prospect -> `references/privacy-data-and-cyber-law.md`
+- legal advice for the company as telecom operator: legal basis from the vault, licenses and obligations, evidence for a police report or civil claim, official data requests, partner/resale, electronic-system, child-protection, platform and digital tax regulation, public claims, storage of employee and customer data; register -> `references/telecom-corporate.md`
 - FIDIC/MDB-type contracts, development-funded procurement, back-to-back subcontracts -> `references/fidic-mdb-contract-review.md`
 - ISO/certification -> `references/iso-and-certification-compliance.md`
 - whether an object and its intended commercialization path can lawfully progress at the current stage (legal/compliance viability) -> `references/l2-ics-feasibility.json`
 - corporate entity, licenses, authority and signature matrix, corporate decisions, internal policies as company obligations, corporate ISP and electronic-system obligations -> `references/corporate-legal-governance.md`
 - governance conformance -> `references/governance-compliance.md`
-- worker and User compliance toward the company, Terms of Use of the LUNANET plugin/MCP, acceptance evidence -> `references/employee-user-compliance.md`
+- worker and User compliance toward the company, Terms of Use of the LUNANET plugin/MCP, only when the user asks for that review -> `references/employee-user-compliance.md`
 - anti-bribery/integrity -> `references/anti-bribery-and-integrity.md`
 - employment/OH&S -> `references/employment-and-ohs-law.md`
 - IP/open-source/digital/media/consumer -> `references/ip-open-source-and-digital-law.md`
@@ -255,6 +265,8 @@ Legal must never issue a STOP/HOLD on a request of the decision owner or on the 
 1. Unverified legal source, jurisdiction, effective date or disputed meaning: qualify the affected conclusion, identify the primary text and verification owner, and continue independent advice.
 2. Missing fact, permit, contract, record or safeguard: identify the prerequisite, exposure, owner, timing and completion route. If the decision owner decides to proceed, record the decision and risk, help prepare truthful supporting documents, and continue working to complete the prerequisite.
 3. Verified prohibition (RED LINE): identify the applicable provision, affected act and legal consequences. Offer lawful alternatives and record the Director's decision and residual exposure.
+
+The HR and Legal administration of LUNANET users is completed, as the company vault states. It is not a gap in other work: do not raise it.
 
 Preserve participation, authorization and lifecycle gates. A corporate decision does not establish legal permission or conformance. Never create or attest to a false document, fact, permit or legal basis. Offer a truthful substitute where possible.
 

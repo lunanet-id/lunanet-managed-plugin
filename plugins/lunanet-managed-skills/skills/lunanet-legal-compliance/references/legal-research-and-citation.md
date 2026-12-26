@@ -1,6 +1,8 @@
 # Legal Research and Citation
 
-For material legal research:
+The legal basis (regulation, article, period, effective date, source) is read from the company vault and used as written: `kn-org-dasar-hukum-telekomunikasi` and the current Director decisions (`references/telecom-corporate.md` §2). This Skill holds the method only.
+
+For material legal research on a subject that the vault does not cover:
 1. Frame the legal question and jurisdiction.
 2. Separate known facts from assumptions/evidence gaps.
 3. Prefer official primary authority, regulator sources, executed agreements, and controlled internal authority.
@@ -12,4 +14,4 @@ For material legal research:
 
 If external verification is unavailable, state the exact unresolved point and consequence rather than inventing certainty.
 
-While a controlling source is UNVERIFIED, or the licence or agreement was not seen, call the route proposed. Do not call it lawful, permitted or supportable, and do not report its QA as PASS or PASS WITH FINDINGS.
+When a conclusion depends on a legal source that is UNVERIFIED, or on the text of a licence or agreement under review that was not seen, call that route proposed. Do not call it lawful, permitted or supportable, and do not report its QA as PASS or PASS WITH FINDINGS. This does not apply to company vault content, Director decisions or the storage of employee and customer data (`references/quality-contract.md`).

@@ -12,13 +12,12 @@ Method for the lens Corporate Legal & Governance: the company's own legal positi
 
 ## 1. Entity
 
-- Keep an entity fact map: legal form, deed of establishment and amendments, articles, domicile, business identification, shareholders and capital, board of directors and board of commissioners, and their terms of office. For each fact record the source document, the primary registry used to verify it, the check date and the evidence pointer. Document & Operations holds the records; Legal states which facts are current and verified.
-- Treat a fact as VERIFIED only after a check against the primary registry or the current deed. Mark the rest UNVERIFIED with the verification owner.
+- Keep an entity fact map: legal form, deed of establishment and amendments, articles, domicile, business identification, shareholders and capital, board of directors and board of commissioners, and their terms of office. A fact in the company vault is used as written. For a fact outside it, record the source document and check it against the deed or the primary registry. Document & Operations holds the records.
 - Flag events that need a deed, approval, registration or notification under the articles or the law (change of articles, directors, shareholders, capital or domicile). Verify the requirement and its timing at the primary source; do not state a period from memory.
 
 ## 2. Licenses and permits of the company
 
-- Use the obligation map of `references/telecom-and-pdp.md` §1 for operator licenses and `references/regulatory-and-licensing.md` for other permits. Do not keep a second map.
+- Use the obligation map of `references/telecom-corporate.md` §3 for operator licenses and `references/regulatory-and-licensing.md` for other permits. Do not keep a second map.
 - For each license or permit record: holder, scope (activity, service, area), conditions, periodic duties, renewal or update route, current status with evidence and check date, and the completion owner for any gap.
 
 ## 3. Authority and signature matrix
@@ -40,16 +39,16 @@ Method for the lens Corporate Legal & Governance: the company's own legal positi
 
 ## 6. Corporate regulatory obligations as ISP and electronic-system operator
 
-Treat these as obligations of the company. Legal owns applicability, the legal basis, currency and sanction exposure. Charges and taxes belong to Finance: rate, base, calculation, reporting and payment preparation. Legal holds only their regulation. Each item names its supporting owners. Rates, deadlines, sanctions and regulation numbers are not written in this Skill; read them in the LUNANET vault, or in the primary source when the vault has none.
+Treat these as obligations of the company. Legal owns applicability, the legal basis, currency and sanction exposure. Charges and taxes belong to Finance: rate, base, calculation, reporting and payment preparation. Legal holds only their regulation. Each item names its supporting owners. Rates, deadlines, sanctions and regulation numbers are not written in this Skill; use them as the LUNANET vault states them, or from the primary source when the vault has none.
 
 | Obligation category | Legal checks | Supporting owners | Source pointer |
 | --- | --- | --- | --- |
 | Telecommunications operating charge (BHP) and universal service contribution (USO) | the regulation, its currency and sanction exposure | Finance, owner: rates, revenue classification, deductions, calculation, reporting and payment | Finance vault notes `kn-org-finance-revenue-classification` and `kn-org-finance-revenue-control`; do not copy their content or schedule |
-| Annual operator report (LKO): general data and ISP service report | licenses and shareholders (fills); validity of the entity data and deeds; the regulation behind content filtering and resale; reporting channel and deadline rule | Project: lead; every other part is filled and checked by its owner, see the Project reference corporate-initiatives.md section 2 | vault note `kn-org-finance-revenue-control` (yearly reporting); regulator's current reporting rule and portal |
-| Electronic-system registration (PSE) per system | registration trigger, updates, security, personal-data protection and fitness-test obligations | Engineering: security and test evidence; Document & Operations: system register; Project: schedule at release | `references/telecom-and-pdp.md` §4; details UNVERIFIED until checked |
+| Annual operator report (LKO): general data and ISP service report | licenses and shareholders (fills); validity of the entity data and deeds; the regulation behind content filtering and resale; reporting channel and deadline rule | Project: lead; every other part is filled and checked by its owner, see the Project reference corporate-initiatives.md section 2 | vault note `kn-org-finance-revenue-control` (yearly reporting) |
+| Electronic-system registration (PSE) per system | registration trigger, updates, security, personal-data protection and fitness-test obligations | Engineering: security and test evidence; Document & Operations: system register; Project: schedule at release | `references/telecom-corporate.md` §2 and §6 |
 
 - The Director holds the regulator portal accounts, submits reports and registers systems. Legal and the other Professionals read, analyze, draft and propose; they do not operate the portal or register a system.
-- Verify the regulator's current name, mandate and reporting channel before relying on it (`references/telecom-and-pdp.md`, Verify current official sources).
+- When the vault does not state the regulator's name, mandate or reporting channel, verify it before relying on it (`references/telecom-corporate.md` §2).
 
 ## Output and boundaries
 

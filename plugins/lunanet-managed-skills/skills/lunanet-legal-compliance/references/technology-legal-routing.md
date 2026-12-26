@@ -24,7 +24,7 @@ For a material technology context, route through:
 `Technology/Work Object -> Relevant Legal Lens -> Jurisdiction/Authority -> Rights/Obligations/Prohibitions -> Risk -> Required Condition -> Typed Impact -> Evidence/Acceptance`.
 
 Examples of specialist triggers:
-- connectivity/telecom -> licensing, lawful use, customer obligations, interception/privacy where applicable;
+- connectivity/telecom -> licensing, lawful use, customer obligations, storage of subscriber and log data, handover to the authorities, protection against spreading;
 - cloud/data center -> data location, contracts, security-law, service obligations;
 - software/API/mobile -> IP/open-source, privacy, consumer/platform terms;
 - communications/omnichannel -> telecom, privacy, recording/consent, messaging rules;

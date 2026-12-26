@@ -1,6 +1,6 @@
 {
   "name": "lunanet-managed-skills",
-  "version": "4.0.0+4.0.0.l6",
+  "version": "4.0.1+4.0.1.l6",
   "description": "Official LUNANET plugin for AI assistants: the Host Runtime Adapter (lunanet-hra), the LUNANET Professional skills, the CWS operational service, and a connection to LUNANET MSP Governance (MCP server lunanet-msp-governance, OAuth).",
   "author": {
     "name": "LUNANET",
