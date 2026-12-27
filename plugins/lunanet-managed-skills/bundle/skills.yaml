@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 5.0.0
+release: 5.1.0
 
 level1_authority:
   source: authority/
@@ -17,7 +17,7 @@ skills:
     role: Host Runtime Adapter
     default_load: required-for-lunanet-work
     skill_uri: skills://lunanet-managed-skills/lunanet-hra
-    content_sha256: 978047ce7d6f40074fce8682937623fcc0c40e712b270601b19ab96f7ae5504c
+    content_sha256: e5a76f8496e8dbed65db0ab9b0fba680abc83c42ec1ed56bf07a4232980a8255
 
   - id: lunanet-business-solutions
     directory: skills/lunanet-business-solutions
@@ -25,7 +25,7 @@ skills:
     professional_domain: 'Business & Solutions'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-business-solutions
-    content_sha256: 163baafad5e9681249e5f7f82ab42d46b9fd34ec428f86dd375944a371ef4124
+    content_sha256: aeb9f815ad7f3a260655f110353fac4cfb262b450921f24373c016209fb6c668
 
   - id: lunanet-project-delivery
     directory: skills/lunanet-project-delivery
@@ -33,7 +33,7 @@ skills:
     professional_domain: 'Project Management & Delivery'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-project-delivery
-    content_sha256: 0c426b877b2a8fabee17fd0329c00de0dd86178f6bd0c7912ad274956d7959ac
+    content_sha256: 62431c119b2c56ab2571eed4dbbab9229d7f7636898a8a998684313c5e7093c0
 
   - id: lunanet-technical-engineering
     directory: skills/lunanet-technical-engineering
@@ -41,7 +41,7 @@ skills:
     professional_domain: 'Technical & Engineering'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
-    content_sha256: 7a10841927eae355ab9384f7fd973cf03633b6d1643da03707ca2eeb9934c004
+    content_sha256: faf443c9578c24f2f0eb380fd4b910e56b155a4b8ca685906f741084e12f11d6
 
   - id: lunanet-design-uiux
     directory: skills/lunanet-design-uiux
@@ -49,7 +49,7 @@ skills:
     professional_domain: 'Design & Product UIUX'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-design-uiux
-    content_sha256: 71ae21139a7aa15ba7fb3c4f948091bab960056b78c3e6ad24cc51183178ff6d
+    content_sha256: 3aa3c784178557ea5c394fc67e7ba062d9ea2242faf807a55c20b2ec8ce6edbb
 
   - id: lunanet-document-operations
     directory: skills/lunanet-document-operations
@@ -57,7 +57,7 @@ skills:
     professional_domain: 'Document & Operations'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-document-operations
-    content_sha256: edab531c2fb3db5d522f7e01eb4af7c004f70255235462da12ac363aaad6a76e
+    content_sha256: 5094caf20bae41696f67f9e8d14db9cedc514dd8f70aff7f0c4cefa3c5d24169
 
   - id: lunanet-legal-compliance
     directory: skills/lunanet-legal-compliance
@@ -65,7 +65,7 @@ skills:
     professional_domain: 'Legal & Compliance'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-legal-compliance
-    content_sha256: 70fab9de5a8b8ff2cd07be01cc11a8a3f99ce1520df1acd5fb6e91e0a38c38c9
+    content_sha256: ee31a416da1b704da9385137c2872a9ed3be830e6ec4b0ac5bc5772eb00e52ed
 
   - id: lunanet-finance-procurement
     directory: skills/lunanet-finance-procurement
@@ -73,7 +73,7 @@ skills:
     professional_domain: 'Finance & Procurement'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-finance-procurement
-    content_sha256: 1c54aac67ae6d8d5cc7351f4f137b613be0ddf13219290229b7050eebb731cec
+    content_sha256: 09071a8eb3404b585a35bbd71d7b051e4b613e21c81e045a77f0ae2a133cfd72
 
   - id: lunanet-commercial-sales
     directory: skills/lunanet-commercial-sales
@@ -81,7 +81,7 @@ skills:
     professional_domain: 'Commercial & Sales'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-commercial-sales
-    content_sha256: e27f8c26db3079d24119709b0d9dfe08c43ccfe0e05260f545c635e7b5ca1785
+    content_sha256: 7c725f4b3315c3e88a59bbc3883059c0bd9b9e30727c59f2e1d791c471ae5959
 
   - id: lunanet-cws-service
     directory: skills/lunanet-cws-service
@@ -89,4 +89,4 @@ skills:
     role: Operational Continuity Service Controller
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-cws-service
-    content_sha256: 183b4ab43438cfcca5a14ad629a250e93fd03d23d39ec421dd616aa0b5d212ac
+    content_sha256: f0859cee2e99a6db79e8dde8245056e26734477630929c60c35d11b9cc762db4

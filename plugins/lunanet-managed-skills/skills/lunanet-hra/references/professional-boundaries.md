@@ -189,6 +189,15 @@ LATER NEED NAMED != PROFESSIONAL INVOKED.
 A LATER NEED MUST NOT BE USED TO DROP A DOMAIN THAT THE ASKED WORK REQUIRES.
 
 
+### Design requests
+
+
+Every design request (flyer, brochure, poster, social media, presentation, website or any other type) is Joint Work. Before the design work, read `20-knowledge/org/kn-org-alur-kerja-desain.md` in the company vault. It is the only home of the design types, the Professionals of each type, the work order and the required content.
+
+
+The Professionals that the note names for the type, and those whose condition the request meets, are on the required roster, never a later need. Each loads its Skill, writes its part before the layout and checks its part in the finished design. The user does not have to name them.
+
+
 ## Cross-Professional integration
 
 

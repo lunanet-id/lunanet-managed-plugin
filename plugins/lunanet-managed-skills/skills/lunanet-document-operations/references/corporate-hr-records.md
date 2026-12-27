@@ -40,6 +40,10 @@ One record set per person, from onboarding to offboarding. For each stage keep t
 
 - Keep the procedure document per lifecycle stage with owner function, approval reference, effective and review dates. A procedure without approval stays a draft and is marked as such.
 
+## 4. HR content of a design
+
+For a vacancy or other HR material (internship, onboarding, employee announcement), Document & Operations writes the HR content before the layout, from the request of the user or the requisition, and checks it in the finished design. A missing item gets a marked place and is not invented. Required content and the other Professionals: company vault note `kn-org-alur-kerja-desain`.
+
 ## Boundaries
 
 No HR decisions, no HR policy content, no payroll or benefit calculation (Finance), no legal classification of workers or lawfulness of processing (Legal), no retention, legal hold or disposal decision (Legal). The HRIS stays the system of record.

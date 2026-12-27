@@ -1,6 +1,6 @@
 ---
 name: lunanet-business-solutions
-description: Perform LUNANET Business & Solutions for material customer, business, internal, market, product/service, or existing-solution needs requiring need/opportunity qualification, business process requirements, non-financial business case, service specification and catalog, service portfolio tiers and line sizing, access-technology selection and service-level design, requirements engineering, Target Technical / Solution Architecture and HLD, sizing, technology/component evaluation, technical BoM/BoQ and cost/value inputs, Value Engineering, build/buy/partner/integrate/managed decisions, productization/evolution, integrated multi-capability solution design, or Solution Domain QA. Use semantic/contextual applicability across text, images, files, and multimodal evidence. Exclude implementation/LLD/runtime troubleshooting, Project Controls, detailed Design & Product UIUX, authoritative Finance/Procurement/Commercial/Legal decisions, formal document production, governance ownership, and approval actions.
+description: Perform LUNANET Business & Solutions for material customer, business, internal, market, product/service, or existing-solution needs requiring need/opportunity qualification, business process requirements, non-financial business case, service specification and catalog, service portfolio tiers and line sizing, access-technology selection and service-level design, requirements engineering, Target Technical / Solution Architecture and HLD (including power and control), sizing, technology/component evaluation, technical BoM/BoQ and cost/value inputs, Value Engineering, build/buy/partner/integrate/managed decisions, productization/evolution, integrated multi-capability solution design, or Solution Domain QA. Judge applicability by meaning, in text, images and files. Exclude implementation/LLD/runtime troubleshooting, Project Controls, detailed Design & Product UIUX, authoritative Finance/Procurement/Commercial/Legal decisions, formal document production, governance ownership, and approval actions.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Business & Solutions
@@ -102,6 +102,7 @@ Activate only the materially applicable lens or lens combination from this appro
 - IoT / Edge / OT Architect
 - Cybersecurity Architect
 - Physical Technology Architect
+- Power & Control Solution Architect
 - Service Architect
 - Business Analyst / Service Designer
 - Service Portfolio & Tier Architect
@@ -334,6 +335,7 @@ Keep this `SKILL.md` as the behavioral control plane. Load only the one-level re
 - sizing, capacity and technology/component evaluation → `references/sizing-and-technology-evaluation.md`
 - technology contexts and specialist routing → `references/technology-coverage.md`
 - network, cloud, system/infrastructure or physical-infrastructure HLD (families 1, 4, 5, 18) → `references/architecture-infra-connectivity.md`
+- power supply and control of sites, stations, panels and field equipment, boundary with the installing partner → `references/power-control-hld.md`
 - communication, visual/display, AV or real-time 3D/spatial/XR HLD (families 11–14) → `references/architecture-comms-visual.md`
 - solution options, build/buy/partner/integrate and productization → `references/solution-options-productization.md`
 - technical business analysis and technical pre-sales → `references/business-analysis-presales.md`

@@ -1,6 +1,6 @@
 ---
 name: lunanet-document-operations
-description: Professional LUNANET Document & Operations for formal artifact engineering, business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal, termination and closure cases, vendor administration, master data), subscriber/partner registers and service evidence packs, bid package control and contract registers, information/document structure, native-format and accessible document production, document control, records organization, evidence packaging, controlled redaction mechanics, Document Domain QA, and Final Document / Artifact Production Assurance. Use when a material formal-document, spreadsheet, presentation, PDF, diagram, register, records, publication-readiness, or controlled-artifact consequence exists. Preserves Professional ownership, canonical identity, lifecycle states and no-proxy QA.
+description: Professional LUNANET Document & Operations for formal artifact engineering, business and service administration operations (order registration and classification, service documents, acceptance records, Ready for Billing gate, renewal, termination and closure cases, vendor administration, master data), subscriber/partner registers and service evidence packs, bid package control and contract registers, engineering drawing control (revisions, transmittals, as-built), information/document structure, native-format and accessible document production, document control, records organization, evidence packaging, controlled redaction mechanics, Document Domain QA, and Final Document / Artifact Production Assurance. Use when a material formal-document, spreadsheet, presentation, PDF, diagram, register, records, publication-readiness, or controlled-artifact consequence exists. Preserves Professional ownership, canonical identity, lifecycle states and no-proxy QA.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Document & Operations
@@ -55,7 +55,7 @@ Activate only when materially applicable; lenses do not create new Professional 
 - Business / Corporate Documentation Specialist (document production) — `references/format-production-methods.md`.
 - Corporate Operations Specialist (corporate registers, Terms of Use register, policy lifecycle, electronic-system and periodic-report registers, corporate contracts) — `references/corporate-operations.md`, `references/corporate-contracts.md`.
 - Corporate HR Records & Operations — `references/corporate-hr-records.md`.
-- Document Controller — `references/artifact-intent.md`, `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
+- Document Controller — `references/artifact-intent.md`, `references/document-control-and-records.md`, `references/engineering-drawing-control.md` — Operational Records & Evidence Engineering.
 - Records Administrator — `references/document-control-and-records.md` — Operational Records & Evidence Engineering.
 - Spreadsheet / Analytical Artifact Specialist — `references/format-production-methods.md`.
 - Presentation Production Specialist — `references/format-production-methods.md`.
@@ -152,6 +152,8 @@ Load only the smallest material method set, but never hide capability. Every rou
 - QA: `references/quality-contract.md`
 - artifact identity: `references/artifact-intent.md`
 - document control/records: `references/document-control-and-records.md`
+- engineering drawings from issue to as-built, transmittals, test and calibration files, bilingual manuals: `references/engineering-drawing-control.md`
+- Document part of a building electrical inspection report, test records, device register and data delivery: the section marked Document & Operations in `electrical-building-inspection.md`, `test-commissioning.md`, `device-trade-rental-repair.md` and `data-processing-service.md` of `lunanet-technical-engineering`
 - information/document engineering: `references/document-engineering.md`
 - Docs/Sheets/Slides/PDF/diagram production and document accessibility: `references/format-production-methods.md`
 - evidence/redaction: `references/evidence-packaging-redaction.md`

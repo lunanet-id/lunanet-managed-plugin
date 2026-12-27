@@ -23,7 +23,7 @@ Before mutation, establish enough verified context to identify objective, affect
 Keep `READ`, `EDIT`, `TEST`, `COMMIT`, `PUSH`, `PR`, `MERGE`, `DEPLOY`, `INSTALL` and equivalent actions distinct. Authorization for one does not imply another.
 
 ## Execution Receipt
-After execution, preserve bounded evidence of what target was acted on, what changed, what tests/validation ran, actual result, residual unproven state and next safe action. A receipt is evidence, not automatic PASS.
+After execution, preserve bounded evidence of what target was acted on, what changed, what tests/validation ran, actual result, residual unproven state and next safe action. A receipt is evidence, not automatic PASS. When the work has a work item or a Git change, the receipt also names the work item key, the base commit that was observed and the actual head commit.
 
 ## Interrupted execution
 Missing terminal/session/receipt does not prove no side effect. Resolve last accepted checkpoint, classify actual side effects, inspect the smallest material state, preserve unrelated known-good state, then resume/retry/forward-fix/rollback/escalate as justified. No blind rerun.

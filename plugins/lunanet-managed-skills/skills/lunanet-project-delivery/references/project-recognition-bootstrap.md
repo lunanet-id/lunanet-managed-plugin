@@ -35,6 +35,21 @@ For duplicates/conflicts:
 - retire/archive/merge only with applicable authority;
 - fresh-read the resulting control state.
 
+## One Project or several related Projects
+Start with one Project. Size, number of sites, teams, repositories or a long schedule are structured inside it with modules, parent work items and relations between work items. They are no reason for another Project ID, and neither is isolating a defect or a delay.
+
+A part gets its own Project ID only when both hold, and the reason is recorded in the request for the new Project:
+1. it has its own objective and its own acceptance; and
+2. it differs in customer or contract, in access or confidentiality, in accountable owner, or in a lifecycle that starts or ends on its own.
+
+For related Projects:
+- Each Project keeps its own register entry, tracker, hub, checkpoints, baseline and acceptance. The main Project holds only the shared objective, the target architecture (HLD) of the whole, the integration milestones and overall acceptance, the list of parts and the owners of shared components and interfaces. Parts refer to it and do not copy it.
+- Each contract has one accountable Project for its obligations, notices, customer commitments and financial position.
+- The relation and its direction are recorded in the Project Register, or in the hub of both Projects while the register has no field for it.
+- Read the progress of a part from its own tracker; do not copy or average it. Record a dependency between Projects as a relation between their work items.
+- A shared component has one owning Project. A change to it is assessed in the Projects that are shown to use it.
+- A relation gives no access, approval or authority over the other Project. The main Project is not closed while a part is open, unless a recorded decision removes that part.
+
 ## Bootstrap output
 A new governed Project should establish only the required identity, class/lifecycle/governance level, canonical routing/control foundation, objective/scope/evidence pointers, accountability, gate/acceptance basis, and next safe action required by current Project authority. Avoid speculative downstream design/execution.
 

@@ -1,6 +1,6 @@
 ---
 name: lunanet-technical-engineering
-description: Implement, integrate, secure, test, deploy, operate, troubleshoot, recover, maintain, evolve, migrate, decommission, architect at implementation/runtime/LLD level, and perform bounded Engineering Domain QA for material LUNANET technical systems across network/connectivity (including service-provider routing/addressing, wholesale transit/edge caching, FTTx/wireless/satellite access and usage assurance), data, database, cloud/data center, systems/platform, web/platform, applications (multi-tenant SaaS/e-commerce), developer toolchains, API/integration, mobile, communications (contact-center/omnichannel platforms), visual/AV (video surveillance/VSaaS), real-time 3D/XR, AI/ML/GenAI, IoT/Edge/OT, cybersecurity (managed SOC/MDR, code security review), and physical technology. Resolve current authority and actual state first; do not absorb Solution HLD, Project Controls, Design & Product UIUX design, Document & Operations, Legal, Finance/Procurement, Commercial, CWS, governance, or human approval authority.
+description: Implement, integrate, secure, test, deploy, operate, troubleshoot, recover, maintain, evolve, migrate, decommission, architect at implementation/runtime/LLD level, and run Engineering Domain QA for LUNANET technical systems in network (provider routing/addressing, wholesale transit/edge caching, FTTx/wireless/satellite access, usage assurance), electrical power (design, calculation, partner assessment, building inspection), control and telemetry (PLC/RTU, sensors, LoRa), field work safety, commissioning, data, database, data processing (mass OCR, satellite images), cloud/data center, systems, web, applications (SaaS/e-commerce), toolchains, API/integration, mobile, contact center, visual/AV (video surveillance/VSaaS), 3D/XR, AI/ML/GenAI, IoT/Edge/OT, cybersecurity (SOC/MDR, code security review, digital forensics), device sale, rental and repair, physical technology. Resolve authority and actual state first; Solution HLD, other Professionals' scopes, CWS, governance and human approval stay with their owners.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Technical & Engineering
@@ -74,6 +74,7 @@ Activate only materially applicable specialist lenses; a lens is not a new Profe
 - AI Technical Assurance Engineer
 - IoT / OT & Technical Safety Engineer
 - Communications / AV / XR & Physical Technology Engineer
+- Electrical Power & Building Electrical Engineer
 - Code Review & Secure Code Assurance Engineer
 - Debugging / RCA & Performance Engineer
 - Corporate IT & Internal Systems Engineer
@@ -313,12 +314,12 @@ Load only what the task needs. Do not blanket-load all references on ordinary wo
 - writing, changing or reviewing code → `references/coding-method.md`
 - application/API/SDK/integration/shared foundation → `references/application-api-integration.md`
 - data/database/migration → `references/data-database-and-migration.md`
-- service-provider routing/addressing, FTTx/wireless/satellite access, usage assurance and fair-usage enforcement, service availability evidence → `references/isp-network.md`
-- managed SOC/MDR: per-tenant ingestion, detection engineering, triage, playbooks, incident evidence → `references/managed-soc-mdr.md`
-- contact-center/omnichannel platform: telephony, messaging channels, routing, automated agents, CTI/WFM/QM → `references/contact-center-platform.md`
-- video management/VSaaS: camera sizing, storage, analytics, alarm receiving, footage evidence → `references/video-surveillance-vsaas.md`
-- multi-tenant SaaS and e-commerce: tenancy isolation, metering, checkout and payments, peak load → `references/saas-and-ecommerce-platform.md`
-- wholesale transit to downstream providers, exchange/peering, edge caching → `references/wholesale-transit-edge.md`
+- service-provider network, managed SOC/MDR, contact center, video surveillance/VSaaS, SaaS/e-commerce, wholesale transit/edge → the file named in the Method line of that Capability Extension
+- electrical power design, calculation, protection, earthing, installation plan, assessment of a partner → `references/electrical-power.md`; electrical inspection of a building → `references/electrical-building-inspection.md`
+- PLC/RTU, control modes, interlocks, telemetry → `references/ot-control-telemetry.md`; sensors, water level/discharge, site alarms and locks, LoRa/cellular → `references/field-instrument-radio.md`
+- factory, site, integrated and performance tests, sampling → `references/test-commissioning.md`; isolation, permit and safety of field work, partner included → `references/field-work-safety.md`
+- digital evidence → `references/digital-forensics.md`; devices sold, rented or repaired, data erasure → `references/device-trade-rental-repair.md`
+- data cleaning, large volumes, satellite images, mass OCR, blockchain → `references/data-processing-service.md`
 - MikroTik/RouterOS device, CLI, scripting, binary API or REST API work → `references/routeros.md` + `references/specialist-network.md`
 - cloud/system/platform/DevOps/reliability/operations/performance → `references/cloud-devops-reliability.md`
 - cloud, data center or systems/platform specialist depth → `references/specialist-systems-cloud-dc.md`

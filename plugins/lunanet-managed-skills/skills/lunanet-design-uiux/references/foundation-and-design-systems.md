@@ -137,7 +137,7 @@ Readiness evidence:
 Consume the current applicable brand authority (for LUNANET work, the LUNANET Design System; for a customer or product with its own brand authority, that authority) and the Product UI Profile as authority. Brand expression must not weaken task clarity, accessibility, state differentiation or system feedback.
 
 ## No duplication
-Do not create local near-duplicate components/styles because a new screen/file/chat exists. Prefer existing canonical primitives and extend with governed rationale.
+Do not create local near-duplicate components/styles because a new screen/file/chat exists, or because another user or another AI made the existing one. Look first in the applicable design system and product library, then in the code of the Project. A component that exists only in code is reconciled with the design source, not drawn again as a new one. Prefer existing canonical primitives and extend with governed rationale.
 
 ## Starting defaults
 Recommended starting points, not universal hard-coded values unless another rule makes them mandatory:

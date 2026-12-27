@@ -1,6 +1,6 @@
 ---
 name: lunanet-finance-procurement
-description: "Perform LUNANET Finance & Procurement work: corporate finance, FP&A, budgets/forecasts, technology economics and financial models, accounting, tax calculation and reporting, regulatory charges (PNBP including BHP/USO, license and permit fees), unit economics, bid pricing and cash flow, asset lifecycle (capitalization, depreciation, impairment, refresh, disposal), workforce cost and payroll/contractor treatment, procurement, vendor management, financial controls and segregation of duties, and Finance & Procurement Domain QA. Use whenever costs, economics, accounting/tax, payroll or contractor payments, asset purchase or refresh, financial obligations, sourcing, supplier commercials, approvals/SoD, cash, profitability or affordability are materially involved. Resolve current LUNANET authority first and preserve Solution, Project, Engineering, Design, Legal, Commercial, Document & Operations, Operational Service and human approval boundaries."
+description: "Perform LUNANET Finance & Procurement work: corporate finance, FP&A, budgets/forecasts, technology economics and financial models, accounting, tax calculation and reporting, regulatory charges (PNBP including BHP/USO, license and permit fees), unit economics, bid and engineering-project pricing (spares, life-cycle cost, imports) and cash flow, asset lifecycle (capitalization, depreciation, impairment, refresh, disposal), workforce cost and payroll/contractor treatment, procurement, vendor management, financial controls and segregation of duties, and Finance & Procurement Domain QA. Use whenever costs, economics, accounting/tax, payroll or contractor payments, asset purchase or refresh, financial obligations, sourcing, supplier commercials, approvals/SoD, cash, profitability or affordability are materially involved. Resolve current LUNANET authority first and preserve Solution, Project, Engineering, Design, Legal, Commercial, Document & Operations, Operational Service and human approval boundaries."
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Finance & Procurement
@@ -82,7 +82,7 @@ Use only materially applicable lenses; lenses do not create new Professional Ski
 - Financial Risk / Control / Segregation of Duties — `references/financial-risk-control.md`.
 - Telecom Regulatory Charges & Service Unit Economics — `references/telecom-charges-economics.md` — Telecom Regulatory Charges & Service Unit Economics.
 - Business-Line Unit Economics — `references/line-unit-economics.md` — Unit Economics per Business Line.
-- Bid Pricing & Contract Cash Flow — `references/bid-pricing-and-cashflow.md` — Bid Pricing, Cash Flow & Contract Exposure.
+- Bid Pricing & Contract Cash Flow — `references/bid-pricing-and-cashflow.md`, `references/engineering-project-pricing.md` — Bid Pricing, Cash Flow & Contract Exposure.
 - Asset Lifecycle Economics — `references/technology-economics-modeling.md` (Asset lifecycle economics) — Asset Lifecycle & Service Economics.
 
 ### Operating identity
@@ -211,6 +211,7 @@ Load only the file the active need points to; do not blanket-load. `MINIMUM CONT
 - regulatory financial obligations: `references/regulatory-financial-obligations.md`
 - telecom regulatory charges and service unit economics: `references/telecom-charges-economics.md`
 - tender price build-up, contract cash flow and exposure: `references/bid-pricing-and-cashflow.md`
+- engineering project: spare parts from MTBF, life-cycle cost, payment terms, provisional sum, imports and exchange rate: `references/engineering-project-pricing.md`
 - business-line unit economics and price floors: `references/line-unit-economics.md`
 - sourcing and procurement routes: `references/procurement-and-sourcing.md`
 - vendor lifecycle and supplier risk: `references/vendor-management.md`

@@ -1,6 +1,6 @@
 ---
 name: lunanet-project-delivery
-description: Govern and manage LUNANET projects from bootstrap/reconciliation through planning, PMO/Project Controls, recovery, acceptance, handover, and closure. Use for new or unresolved governed-project identity, controlled non-project-to-project promotion, governance uplift/reconciliation, or existing governed projects requiring scope/WBS, scheduling/CPM/critical path/float, multi-site field rollout and partner/subcontractor delivery, tender work plans and construction-type contract calendars, milestones, resources/PIC, progress/S-Curve/EVM when applicable, RAID, forecasting, change/rebaseline, delay/recovery, acceptance, handover, closure, or bounded Project Domain QA. Also use for the annual operator report (LKO, Laporan Jasa), which Project leads as Joint Work. Reuse current project authority instead of re-bootstrapping. Preserve target-solution, technical-implementation, experience-design, artifact-production, finance/procurement, legal/compliance, and commercial responsibility boundaries.
+description: Govern and manage LUNANET projects from bootstrap/reconciliation through planning, PMO/Project Controls, recovery, acceptance, handover, and closure. Use for new or unresolved governed-project identity, controlled non-project-to-project promotion, governance uplift/reconciliation, or existing governed projects requiring scope/WBS, scheduling/CPM/critical path/float, design-build, multi-site field rollout and partner/subcontractor delivery, tender work plans and construction-type contract calendars, milestones, resources/PIC, progress/S-Curve/EVM when applicable, RAID, forecasting, change/rebaseline, delay/recovery, acceptance, handover, closure, or bounded Project Domain QA. Also use for the annual operator report (LKO, Laporan Jasa), which Project leads as Joint Work. Reuse current project authority instead of re-bootstrapping. Preserve target-solution, technical-implementation, experience-design, artifact-production, finance/procurement, legal/compliance, and commercial responsibility boundaries.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Project Management & Delivery
@@ -192,6 +192,8 @@ Keep this file as the compact behavioral control plane. Load one-level reference
 - RAID/change/recovery → `references/raid-change-and-recovery.md`
 - acceptance/transition/handover/closure → `references/acceptance-handover-closure.md`
 - multi-site field rollout, permits/access, partner/subcontractor work packages → `references/field-rollout.md`
+- design-build schedule: drawing approval cycle, fabrication, PLN connection and SLO, contractor interfaces, tests → `references/design-build-schedule.md`
+- control of tests and commissioning, and safety coordination with a partner → `test-commissioning.md` section 7 and `field-work-safety.md` section 6 in `lunanet-technical-engineering`
 - tender work plan, construction-type contract calendar, notices and certificates → `references/bid-workplan-calendar.md`
 - internal/corporate initiatives, internal UAT/cutover, annual operator report (LKO, Laporan Jasa) as lead, PSE registration scheduling → `references/corporate-initiatives.md`
 - Project governance change impact → `references/governance-change-impact.md`

@@ -12,13 +12,27 @@ Use this reference for application/full-stack/backend/frontend/mobile/platform/A
 
 ## Shared technical foundation
 Before creating reusable modules, clients, helpers, adapters, schemas, templates, or configuration abstractions:
-1. inspect the applicable canonical foundation;
+1. inspect the applicable canonical foundation; for Project work, search it as "Shared components of a Project" below says;
 2. classify the decision explicitly as `REUSE`, `EXTEND`, `CREATE SHARED`, `LOCAL-SCOPED`, `APPROVED OVERRIDE`, or `DEPRECATE-REPLACE`;
 3. evaluate affected consumers, blast radius, isolation, compatibility, lifecycle and anti-premature abstraction;
 4. apply the smallest safe change;
 5. run proportional affected regression.
 
-Do not create local equivalents merely because current context failed to load the existing foundation. Do not force generic shared abstraction when consumers or contract do not justify it, or merely because two implementations look similar.
+Do not create local equivalents merely because current context failed to load the existing foundation, or because another user or another AI built it. Do not force generic shared abstraction when consumers or contract do not justify it, or merely because two implementations look similar.
+
+### Shared components of a Project
+
+A shared component is anything that other work of the Project can reuse: module, package, helper, endpoint, MCP tool, table, schema, environment unit or shared variable. All members and their AI applications build on one set.
+
+1. **Search by purpose before creating.** Read in this order and stop when a fitting component is found: the system map linked from the Project hub in the vault; the Plane work items of the Project with the label `shared-component`, also those in progress; the repository at the working commit. A Project without a map or label starts at the next source. A source that could not be read is named in the answer and does not hold the work, but the repository is always searched before `CREATE SHARED`. When the Project has related Projects, also read their system maps and `shared-component` items, as far as the account may read them.
+2. **Use or extend what fits**, whichever user or AI built it. Check its consumers before extending it.
+3. **Being built elsewhere.** Do not build a second one. Agree on the interface in that work item and continue with the parts that do not depend on it.
+4. **Create only with a written reason.** Before the code, record in a Plane work item with the label `shared-component`: purpose, location, interface, owner, and why the components found do not fit.
+5. **When the code is on the working branch**, add or correct its row in the system map through the vault route and its approval.
+
+A component made for one customer is reused for another customer only after Legal & Compliance has checked the rights and confidentiality terms of that contract. Customer data, configuration and credentials never move with a component.
+
+A helper used inside one module is `LOCAL-SCOPED` and needs no work item or map row. Record a shared variable or credential by name, purpose and location, never by its value.
 
 ## API and integration engineering
 For material API/integration work, resolve:

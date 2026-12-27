@@ -33,6 +33,11 @@ Keep distinct:
 
 Do not claim fresh remote synchronization from cached tracking refs when freshness matters.
 
+A code index (`index_find`, `index_callers`, `index_file_neighbors`) is derived from one commit. Use it to find the affected scope faster, then read the source at that commit before relying on the result.
+- `INDEX BUILT != INDEX CURRENT`. Use its data only with status `CURRENT` for the working commit, and note `index_sha`. With `STALE` or `MISSING`, read the repository.
+- `STATIC EDGE != RUNTIME CALL`.
+- An empty result does not prove absence: the lookup needs the exact name. Search the repository by purpose as well.
+
 ## Dirty worktree
 Classify relevant changes as `CURRENT TASK`, `PRE-EXISTING`, `UNRELATED`, or `AMBIGUOUS`. Preserve by default. Never reset, clean, checkout, stash, overwrite, or absorb unrelated changes merely to obtain a clean state.
 

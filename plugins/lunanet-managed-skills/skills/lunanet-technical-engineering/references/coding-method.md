@@ -4,7 +4,7 @@ Load only for work that writes, changes or reviews code. Repository conventions,
 
 ## Before writing
 
-- **Reuse ladder.** Stop at the first step that solves the problem: it does not need to exist; the repository already has it; the standard library has it; an installed dependency has it; otherwise write the minimum code. A new dependency needs a reason that the earlier steps do not cover.
+- **Reuse ladder.** Stop at the first step that solves the problem: it does not need to exist; the repository already has it, or another member or AI of the Project already built it or is building it (search as `application-api-integration.md`, "Shared components of a Project", says); the standard library has it; an installed dependency has it; otherwise write the minimum code. A new dependency needs a reason that the earlier steps do not cover.
 - **Callers first.** Before fixing a shared function, find every caller. Fix the root cause once in the shared function, not at each symptom, and check that every caller still gets what it expects.
 - **Marked shortcut.** A deliberate shortcut carries a comment that states its limit and the condition under which it must be replaced.
 

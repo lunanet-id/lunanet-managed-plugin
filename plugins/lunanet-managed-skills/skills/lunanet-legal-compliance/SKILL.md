@@ -229,6 +229,7 @@ Load only the smallest required method set:
 - worker and User compliance toward the company, Terms of Use of the LUNANET plugin/MCP, only when the user asks for that review -> `references/employee-user-compliance.md`
 - anti-bribery/integrity -> `references/anti-bribery-and-integrity.md`
 - employment/OH&S -> `references/employment-and-ohs-law.md`
+- Legal section of field work safety (obligations, competence matrix), digital forensics (ground, limits, evidence) and a tender qualification file (truth and rules) -> section 7 of `field-work-safety.md` and `digital-forensics.md` in `lunanet-technical-engineering`, and of `tender-qualification.md` in `lunanet-commercial-sales`
 - IP/open-source/digital/media/consumer -> `references/ip-open-source-and-digital-law.md`
 - accessibility/disability/equality -> `references/accessibility-equality-law.md`
 - technology-specialist routing -> `references/technology-legal-routing.md`

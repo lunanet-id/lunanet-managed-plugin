@@ -44,7 +44,8 @@ Surfaces and specialist families are related but not identical. One surface may 
 - Cloud/DC + Systems/Platform → `specialist-systems-cloud-dc.md`
 - Data/Database/Web/Application/Toolchain/API/Mobile → `specialist-software-data-mobile.md`
 - Communication/Visual/Real-Time3D/XR/Physical → `specialist-comms-av-xr-physical.md`
-- AI/IoT/Edge/OT/Cybersecurity → `specialist-ai-iot-ot-security.md`
+- AI/IoT/Edge/OT/Cybersecurity → `specialist-ai-iot-ot-security.md`; control, telemetry and field sensors → `ot-control-telemetry.md`, `field-instrument-radio.md`
+- Electrical power of sites, panels and buildings → `electrical-power.md`, `electrical-building-inspection.md`
 
 Method references are loaded with packs where actual-state, application/integration, migration, execution safety, cloud/operations, security or UI/UX implementation methods are material.
 

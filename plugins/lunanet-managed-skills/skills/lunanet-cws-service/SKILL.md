@@ -64,7 +64,7 @@ When a save is refused for another reason, nothing is stored: say why, show the 
 
 ## Start or continue
 
-1. Read the work item in Plane, call `cws_list`, then `cws_read` the part.
+1. Read the Project hub in the vault (`hub-prj-<year>-<number>`) when the Project has one: it says where things are, which rules apply and how the work runs. Then read the work item in Plane, call `cws_list`, and `cws_read` the part.
 2. Open the answer with one line: which part, last saved by whom with which AI, and the next step. Then continue from it. Do not ask for the earlier chat or a handover.
 3. No part for this work: start. The first save creates it.
 
@@ -79,7 +79,7 @@ Save after each finished piece of work or stage, before waiting for someone, bef
 3. Look at `previous` in the answer. When it is not the revision you last read, read it with `cws_read`, merge it with your text and save again. Drop nothing of the other party.
 4. Say that it is saved only after the tool confirms it.
 
-Work finished: change the state in Plane first, then save the part as `CLOSED`. An `OPEN` save opens it again.
+Work finished: check that every decision, finding and follow-up in the work item is done, rejected with a reason or has its own work item. Change the state in Plane, then save the part as `CLOSED`. An `OPEN` save opens it again.
 
 Never write secrets, passwords, customer personal data, salaries, names of employees under examination, contract content or offer values. Write a pointer to their own place.
 
