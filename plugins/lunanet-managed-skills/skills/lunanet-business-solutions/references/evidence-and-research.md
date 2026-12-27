@@ -27,9 +27,11 @@ Never upgrade an assumption, estimate, recommendation, intended state or execute
 `VALIDATED != BUSINESS ACCEPTED`
 
 ## Dynamic research
-Verify current authoritative sources when a material decision depends on changing facts: product/model specification, compatibility/firmware, EOL/EOS/lifecycle, licensing/subscription, availability/lead time, price, support/warranty, regulation/standard, cloud/service capability or current service state, except values the user gives.
+Verify current authoritative sources when a material decision depends on changing facts: product/model specification, compatibility/firmware, EOL/EOS/lifecycle, licensing/subscription, availability/lead time, price, support/warranty, regulation/standard, cloud/service capability or current service state, except values the company vault, a Director decision or the user gives.
 
 ## Source hierarchy
+For facts that the company vault does not state:
+
 `Official / Manufacturer / Primary → Authorized Partner / Distributor → Reputable Reseller → Marketplace / Community`
 
 Marketplace/community evidence may support market-price/availability/field-signal context but does not override official specifications or current governing authority.

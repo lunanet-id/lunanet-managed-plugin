@@ -34,7 +34,7 @@ Per contract: register number, type (customer subscription, addendum, activation
 ## 3. Validity and renewal tracking
 
 - Track end dates and send reminders to the owner function ahead of expiry. Reminder lead time is set by the owner function.
-- Limits on fixed-term employment contracts (duration, extensions, renewals) are UNVERIFIED in this Skill until Legal verifies them at the primary source. The register flags a contract for Legal review; it does not decide eligibility for extension.
+- Limits on fixed-term employment contracts (duration, extensions, renewals) follow the company vault when it states them; otherwise they are UNVERIFIED in this Skill until Legal verifies them at the primary source. The register flags a contract for Legal review; it does not decide eligibility for extension.
 
 ## 4. Completeness of customer legal documents
 

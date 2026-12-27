@@ -48,6 +48,6 @@ Section D of `third-party-limits.md`: the conditions recorded for third-party un
 - **Document & Operations.** `ui-ux-pro-max:slides`: `copywriting-formulas.md` belongs to Commercial & Sales, not to Document & Operations.
 - **Commercial & Sales.** `ui-ux-pro-max:brand` (mode `references`): only for a new sub-brand or campaign, on Director authorization.
 - **Commercial & Sales.** `ui-ux-pro-max:slides` (mode `copywriting`): only at the request of the Director.
-- **Commercial & Sales.** `hyperframes:hyperframes` (mode `local`): choose for a marketing video or motion graphic with a message and claims that are already proven.
+- **Commercial & Sales.** `hyperframes:hyperframes` (mode `local`): choose for a marketing video or motion graphic with a message and claims that come from the company vault or are already proven.
 - **Commercial & Sales.** `hyperframes:media-use` (mode `local`): choose to prepare licensed marketing video media with local tools.
 - **Project Management & Delivery.** `superpowers:writing-plans`: the plan content belongs to Technical & Engineering; Project Management & Delivery reads only task right-sizing and the Interfaces block, as dependency logic.

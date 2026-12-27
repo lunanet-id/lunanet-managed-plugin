@@ -14,7 +14,7 @@ Implementation and runtime methods for operating security monitoring, detection 
 - Per-tenant asset and log-source inventory: identity, endpoint, network edge, cloud control plane, email, critical applications; owner and criticality per source.
 - Collection path per source (agent, syslog/forwarder, API pull), time synchronization, parsing and normalization to a common schema; volume baseline (events per second, daily volume) recorded for sizing and cost.
 - Ingestion health: silent-source detection, parser-failure rate, lag; a source that stops sending is itself an alert.
-- Tenant isolation: separate indexes/partitions or enforced tenant tags, per-tenant access control for analysts, no cross-tenant query by default; retention per tenant from the contract and Legal's obligation basis.
+- Tenant isolation: separate indexes/partitions or enforced tenant tags, per-tenant access control for analysts, no cross-tenant query by default; retention per tenant from the contract and the company vault, or from Legal when neither states it.
 
 ## 2. Detection engineering
 

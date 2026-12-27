@@ -18,9 +18,9 @@ Method for the lens Corporate Operations Specialist: registers and records of th
 
 ## 1. Corporate register
 
-One register with three entry classes. Each entry: ID, class, title, source record pointer, effective date, status, owner function, Legal verification state (VERIFIED / UNVERIFIED with check date), related entries.
+One register with three entry classes. Each entry: ID, class, title, source record pointer, effective date, status, owner function, related entries; for a fact that the company vault does not state, also the Legal verification state (VERIFIED / UNVERIFIED with check date).
 
-- **Entity** — deed of establishment and amendments, articles, domicile, business identification, shareholders and capital, boards and terms of office. Legal states which facts are verified (`lunanet-legal-compliance`, Corporate Legal & Governance).
+- **Entity** — deed of establishment and amendments, articles, domicile, business identification, shareholders and capital, boards and terms of office. For facts that the company vault does not state, Legal states which are verified (`lunanet-legal-compliance`, Corporate Legal & Governance).
 - **Corporate decisions** — resolution, organ, date, subject, evidence pointer (minutes, deed), follow-up filing and its status.
 - **Authority and signature** — delegation or power of attorney, holder function, scope, period, revocation. Values of approval limits stay in the Finance control record; the register points to it.
 
@@ -49,9 +49,9 @@ One register with three entry classes. Each entry: ID, class, title, source reco
 ## 6. Mandatory periodic reports (including the annual operator report LKO)
 
 - Use the calendar of `references/subscriber-records.md` §3. For each report add: parts, owner function per part, data request date, data received, owner check, submitted by the Director, acknowledgement, evidence pointer.
-- Due dates are entered only from the primary source with its check date; otherwise the entry is UNVERIFIED.
+- Due dates come from the company vault as written, or from the primary source with its check date when the vault has none; otherwise the entry is UNVERIFIED.
 - For the LKO (Laporan Jasa), led by Project, Document & Operations fills the legal entity data, contacts, deeds, directors, employees and branches (with Corporate HR) and the customer data from the subscriber register, and supplies the license, contract and partner registers. For other reports, content and values come from the owning functions.
 
 ## Interfaces
 
-Legal: validity and currency of entity facts, licenses, decisions, policies and obligations. Finance: charges and billing data. Engineering: system and technical evidence. Project: schedules of reports and releases. HR route: worker evidence requests and decisions. Director: portal accounts, submissions, registrations.
+Legal: validity and currency of entity facts, licenses, policies and obligations that the company vault does not state. Finance: charges and billing data. Engineering: system and technical evidence. Project: schedules of reports and releases. HR route: worker evidence requests and decisions. Director: portal accounts, submissions, registrations.

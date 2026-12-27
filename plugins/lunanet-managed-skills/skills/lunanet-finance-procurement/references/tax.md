@@ -10,7 +10,7 @@ Do not hardcode current tax rates, transaction codes, forms, filing deadlines, p
 
 Use:
 
-`Transaction/Period -> Current Tax Authority -> Taxable Facts -> Classification/Treatment -> Calculation Basis -> Supporting Evidence -> Accounting/Cash Effect -> Filing/Payment Readiness -> Authorized Human Action`
+`Transaction/Period -> Company Vault, or Current Tax Authority where the vault has none -> Taxable Facts -> Classification/Treatment -> Calculation Basis -> Supporting Evidence -> Accounting/Cash Effect -> Filing/Payment Readiness -> Authorized Human Action`
 
 If the meaning of a regulation is disputed, ask Legal about that point and continue the tax work.
 

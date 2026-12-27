@@ -34,7 +34,7 @@ Verify negative paths: unauthorized role, revoked account, expired session, stal
 Internal NOC/NMS scope; Project coordinates delivery. Methods for service-network monitoring stay in `references/isp-network.md` section 4; platform depth in `references/specialist-systems-cloud-dc.md`; observability and recovery in `references/cloud-devops-reliability.md`.
 - Inventory: internal servers, network devices, applications, owners, dependencies; inventory reconciled with monitoring.
 - Monitoring and alerting mapped to internal services and their owners.
-- Logs: defined sources, time synchronization, integrity protection (append-only or tamper-evident store), access control to logs, retention per the Legal obligation basis, tested retrieval.
+- Logs: defined sources, time synchronization, integrity protection (append-only or tamper-evident store), access control to logs, retention from the company vault (from Legal when the vault does not state it), a lock against automatic deletion for a case, tested retrieval and export with time and SHA-256.
 - Servers: patch and hardening state, backup and tested restore, capacity trend.
 
 ## 4. Operator annual report: technical evidence assembly
@@ -50,7 +50,7 @@ No values are estimated to fill a gap. Engineering never submits the report or o
 
 ## 5. Electronic-system registration: security and fitness-test evidence
 
-Per electronic system the company operates and registers: obligations for security, personal-data protection and fitness testing exist; their details and applicability are UNVERIFIED here and are resolved by Legal. The Director registers; Engineering never operates the registration portal. Engineering prepares:
+Per electronic system the company operates and registers: obligations for security, personal-data protection and fitness testing exist; their details and applicability follow the company vault when it states them; otherwise they are UNVERIFIED here and are resolved by Legal. The Director registers; Engineering never operates the registration portal. Engineering prepares:
 - system record: components, hosting, interfaces, data flows, personal-data stores, owners;
 - security control evidence per `references/cybersecurity-contract.md`: access control, encryption, logging, vulnerability scan and remediation, backup and restore test, incident path;
 - fitness-test evidence pack built against the criteria Legal supplies; gaps returned as nonconformity facts, not conclusions.

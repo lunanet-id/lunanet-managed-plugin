@@ -29,7 +29,7 @@ One record set per person, from onboarding to offboarding. For each stage keep t
 | Offboarding | resignation or termination decision reference, asset return, access revocation evidence, final settlement handover to Finance, clearance |
 
 - Each record names the deciding function as a reference; the record does not decide.
-- Biometric attendance records follow the Legal package for employee biometrics (DPIA, notice, equivalent non-biometric route); Document & Operations keeps the records and access control only.
+- Biometric attendance records follow the Legal method for employee biometrics (`lunanet-legal-compliance`, `references/privacy-data-and-cyber-law.md`); Document & Operations keeps the records and access control only.
 
 ## 2. Aggregate employee data for reporting
 

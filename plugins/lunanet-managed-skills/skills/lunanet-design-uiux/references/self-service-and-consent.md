@@ -22,7 +22,7 @@ Experience methods for subscriber/customer portals, support channels and the pri
 
 ## 3. Privacy, consent and data-subject rights
 
-- Consent: separate purposes, no pre-ticked boxes, clear language, record what was shown and when, easy withdrawal with the same effort as giving consent; cookie/tracking consent with a real reject option.
+- Consent is asked only for a purpose that Legal bases on consent; data that the company must store or the agreement needs gets a notice, not a consent step. Consent: separate purposes, no pre-ticked boxes, clear language, record what was shown and when, easy withdrawal with the same effort as giving consent; cookie/tracking consent with a real reject option.
 - Data-subject requests: discoverable entry point, identity verification proportionate to risk, status tracking, response within the period set by Legal.
 - Transparency: privacy notice reachable from every data-collection point; explain why each field is needed.
 

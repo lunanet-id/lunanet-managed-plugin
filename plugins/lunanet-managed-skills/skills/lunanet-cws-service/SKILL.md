@@ -43,18 +43,20 @@ Work on a LUNANET Project uses CWS by itself, without a request from the user. Q
 
 For non-project work, do not call `cws_save` and do not say that it was saved in CWS. Non-project work continues from the user persona: `references/user-persona.md` in the `lunanet-hra` skill.
 
-## Project conditions, once per conversation
+## Plane account, once per conversation
 
-1. Ask Plane MCP for `member` `me`. That address must be the same as `email` from `msp_whoami`.
-2. Open the Project through Plane MCP.
-3. Send as `plane_email` only the address that Plane answered, never the one from `msp_whoami` or from memory.
+Call `plane_account_check` of the LUNANET MCP server before the Project work, as its description says. The server compares the accounts. Do not compare addresses and do not ask the user.
 
-When a condition is missing or a save is refused, nothing is stored. Say which condition is missing, show the position and next action in the chat, and continue the work.
+- `MATCH`: continue without a word about it.
+- `MISMATCH`, `NOT_CONNECTED` or `UNAVAILABLE`: hold only the Project work and give the sentence of the answer, once. Work that is not Project work continues.
+
+For `cws_save`, get a new `plane_proof` from `account_proof` of Plane MCP just before the save.
+
+When a save is refused for another reason, nothing is stored: say why, show the position and next action in the chat, and continue the work.
 
 | Case | What the AI says |
 |---|---|
-| Plane MCP is not connected | connect Plane MCP with the account that has the MSP address |
-| The addresses differ, or `PLANE_EMAIL_MISMATCH` | both addresses, and that the Plane connection is made again with the MSP address; the MSP address is not changed |
+| `PLANE_ACCOUNT_MISMATCH` | as `MISMATCH` above |
 | `PROJECT_ACCESS_DENIED` | the Project may not be registered, or the user may not be a member; name both, unless the answer says that the user may only read |
 | `PLANE_UNAVAILABLE` | Plane does not answer; save later |
 | `SECRET_DETECTED` | remove the secret and save again |

@@ -8,7 +8,7 @@ File by stable role, preserve canonical links, distinguish active canonical from
 
 Preserve revision history and exact pinned/signed/frozen evidence; never rewrite historical approval/acceptance truth. Do not renumber or backfill closed work unless current lineage, a live dependency or audit evidence needs it. Archive classification does not authorize disposal.
 
-**RECORDS ORGANIZATION != RETENTION / LEGAL HOLD / REGULATORY PRESERVATION / DISPOSAL AUTHORITY.** Return those decisions to the applicable authority.
+**RECORDS ORGANIZATION != RETENTION / LEGAL HOLD / REGULATORY PRESERVATION / DISPOSAL AUTHORITY.** Periods come from the company vault; what it does not state goes to Legal & Compliance.
 
 Do not delete, rename or merge a record when that weakens lineage, recovery or approval evidence.
 

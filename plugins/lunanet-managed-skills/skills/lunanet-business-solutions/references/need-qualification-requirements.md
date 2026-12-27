@@ -20,6 +20,7 @@ Resolve proportionally:
 - technical/service/environment constraints;
 - budget/cost envelope when known;
 - security/privacy/compliance/contract constraints when known;
+- for an application: the data it must store, personal data included, as a functional requirement; a customer or prospect is a general company unless its sector is known;
 - existing accepted baseline and known-good state;
 - success/acceptance basis;
 - capability fit and major dependencies;

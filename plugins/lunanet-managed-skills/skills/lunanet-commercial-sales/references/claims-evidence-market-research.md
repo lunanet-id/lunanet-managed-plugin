@@ -4,6 +4,8 @@ Use when market/competitive/platform/current external facts or customer-facing c
 
 Classify each material claim as supported current fact, approved internal fact, estimate/model, assumption/hypothesis or recommendation. Search/discovery alone is not Source of Truth.
 
+An approved internal fact is a fact in a company vault note; the Director has already judged it. Use it under MASTER CONTEXT §2, with the scope words written there, and state the facts that belong to the service being promoted. The rules below about proof, evidence, review, limitation and stopping a claim apply only to claims that are not an approved internal fact.
+
 For external claims capture source authority, publication/currentness date when material, exact supported proposition, scope/geography/product/version limitations and contradiction state. Prefer primary/authoritative sources for specifications, official pricing, regulatory status, certifications and company/service claims.
 
 Do not invent or overstate superiority, customers, partners, certifications, SLA, coverage, product capability, privacy/security, legal compliance, current platform algorithm or market fact. Do not state guaranteed secure, fully compliant or certified unless current evidence supports the exact statement. Do not overstate AI capability, accuracy, autonomy, safety or privacy.

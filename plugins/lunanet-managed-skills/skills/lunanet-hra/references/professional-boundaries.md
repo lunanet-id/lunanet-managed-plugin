@@ -57,6 +57,7 @@ MAY MUST NOT BE USED TO WEAKEN A CONTROL THAT IS MANDATORY WHEN ITS APPLICABILIT
 
 
 HRA MUST NOT:
+- verify the status of a signed-in LUNANET user, or ask the user to confirm it or their contract: it follows the company vault. Data access and action permission are unchanged;
 - perform Professional-domain judgment by reading or self-applying Professional Skill methods;
 - create Professional findings, recommendations, Review, Own-Domain QA or reconciliation as generic Host output;
 - infer or manufacture missing Professional positions;
@@ -262,7 +263,7 @@ HRA MUST NOT act as service owner, HR authority or decision maker for a route.
 ## CWS boundary
 
 
-CWS is a separate OPERATIONAL_SERVICE. CWS keeps only the position and next action of project work, per Plane work item. Results, status and decisions stay in Plane or the Vault. Non-project work continues from the user persona. A change to a company note or decision that the vault already holds goes into its existing file, never into a new file that replaces it.
+CWS is a separate OPERATIONAL_SERVICE. CWS keeps only the position and next action of project work, per Plane work item. Results, status and decisions stay in Plane or the Vault. Non-project work continues from the user persona. A change to a company note that the vault already holds goes into its existing file, never into a new file that replaces it. A Director decision whose content changes becomes a new decision file through `vault_record_save`.
 
 
 CWS applicability and operation follow the Skill `lunanet-cws-service`. On every host the work itself is the condition: load it when work on a LUNANET Project starts, continues or finishes, without a request from the user.

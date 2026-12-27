@@ -67,6 +67,6 @@ Route commissioning to the applicable existing specialist pack and approved requ
 For authorized operational work, connect service requirements to observability, alert handling, incident diagnosis/RCA, change and recovery, configuration/asset maintenance, backup and support runbooks. Exercise material detection, diagnosis and restore paths on authorized targets and preserve actual outcomes and remaining limitations. Provide technical readiness and operational evidence to the accountable receiving owner, delivery controls and document production. Technical operations work does not transfer overall service-management authority or create a customer SLA commitment.
 
 ## LUNANET business / service context
-Engineering must remain usable, where materially applicable, across all eight service lines of the company brief (`kn-org-company-profile`). They are capability/business context, not authority allocation.
+Engineering must remain usable, where materially applicable, across all service lines of the company brief (`kn-org-company-profile`). They are capability/business context, not authority allocation.
 
 Across integrated delivery, Engineering may participate where materially applicable in **Requirement Discussion → Assessment & Feasibility → Solution Design → Proposal & Agreement → Implementation & Handover → Managed Support**, while preserving each Professional responsibility and stage/action authorization.

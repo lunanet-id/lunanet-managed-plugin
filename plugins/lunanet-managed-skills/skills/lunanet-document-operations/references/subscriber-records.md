@@ -1,6 +1,6 @@
 # Subscriber & Partner Records and Service Evidence
 
-Records and evidence methods for an access and hosting provider. Legal owns which records are mandatory and their retention; Finance owns revenue and charges; Engineering owns the measured data; Commercial owns partner and customer relationships.
+Records and evidence methods for an access and hosting provider. The company vault states which records are kept and how long; Legal advises on what it does not state; Finance owns revenue and charges; Engineering owns the measured data; Commercial owns partner and customer relationships.
 
 ## Invariants
 
@@ -9,7 +9,7 @@ Records and evidence methods for an access and hosting provider. Legal owns whic
 
 ## 1. Subscriber and service register
 
-- One register entry per active service: customer and legal entity, site, service and product version, access technology, activation and effective date, sales or partner channel, status (active, suspended, terminated) with dates.
+- One register entry per active service: customer and legal entity with identity, deed, registration and person in charge, site, service and product version, access technology, activation and effective date, sales or partner channel, status (active, suspended, terminated) with dates.
 - Reconcile periodically against: network/provisioning inventory (every active service has a provisioned resource and vice versa), billing (every billable service is invoiced), and partner reports.
 - Differences become exception records with owner and due date; never edited away.
 

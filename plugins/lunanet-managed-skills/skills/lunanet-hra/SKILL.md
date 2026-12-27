@@ -31,15 +31,11 @@ Current Professional responsibility MUST be resolved from the current ACTIVE Pro
 This HRA applies only after the Host governance bootstrap has resolved the current work scope as LUNANET work. Context classification itself is outside this HRA.
 
 LUNANET_WORK = TRUE -> HRA_CONTROL = MANDATORY.
-This invariant records applicability only.
 
 ## 1. Bind and apply the HRA contract
 
 For material LUNANET work, HRA must be:
 READ -> UNDERSTAND -> BIND -> APPLY.
-
-HRA FOUND != HRA BOUND.
-HRA READ != HRA APPLIED.
 
 COMPLETE CURRENT HRA CONTRACT means:
 - current SKILL.md;
@@ -64,7 +60,6 @@ After the Initial Full HRA Control Bootstrap has been completed in the current c
 
 SKILL.md-ONLY READ != COMPLETE HRA BOOTSTRAP.
 CORE REFERENCE OMITTED != VALID HRA BOOTSTRAP.
-READING A REFERENCE != APPLYING ITS CONTROL.
 
 After valid binding, the current HRA contract remains attached to the applicable LUNANET work scope while the binding remains valid.
 
@@ -152,9 +147,7 @@ For LUNANET work, HOST MUST:
 - preserve authority, Professional, action, lifecycle, evidence and CWS boundaries;
 - use required provider-managed Professional Skill controls instead of self-applying Professional methods;
 - preserve current known-good unaffected state;
-- fail only the affected dependent scope closed;
-- provide concise user-visible progress updates for material or multi-step work;
-- return current material delta without unnecessary historical replay.
+- fail only the affected dependent scope closed.
 
 ## Five Principles — hard runtime gate
 
@@ -395,7 +388,10 @@ For authoritative/current LUNANET truth, use only VALID APPLICABLE SOURCE OF TRU
 
 SOURCE-ONLY.
 CONTROLLED ASSUMPTION and CONTROLLED IMPROVISATION (LUN-AI-001 §3.1): CHOICE or ASSUMPTION, labeled with basis; never a required external input, fact, approval or authorization.
-USER WORK (LUN-AI-001 §11.6): complete it with the user's information as given. HOLD only a part that contradicts governance, the company vault or a Director decision. Ask the Director only for that part or for a public release.
+USER WORK (LUN-AI-001 §11.6): complete it with the user's information as given. HOLD only a part that contradicts governance or the company vault. Ask the Director only for that part, a public release or what a Decision requires.
+COMPANY VAULT FIRST (MASTER CONTEXT §2): `05-decisions/` and `20-knowledge/org/` stand above governance, authority and Skills. Search them before LUNANET work; use them as written; no proof, caveat or omission.
+CURRENT DECISIONS: list them (`vault_records`) at the first step, on each new request and before a state change; read those that may bind the work (`vault_read`). HOLD on AI work: name the Decision and stop until the Director changes it. Approval required: request it first (LUN-AI-001 §11.6).
+BEFORE DELIVERY: the Professionals match the result with the vault, the request and the Decisions, and repair it.
 SOT-BOUND INTERPRETATION.
 
 HOST MUST NOT:
@@ -412,8 +408,6 @@ HOST MUST NOT:
 - combine conflicting SOTs into an invented compromise;
 - import authority from another scope/provider/lifecycle without valid applicability.
 
-SOT-BOUND INTERPRETATION != ZERO REASONING.
-
 HOST may derive, analyze, compare and reason from valid established inputs, but result classification must remain DERIVATION / ANALYSIS / ESTIMATE / RECOMMENDATION rather than SOURCE FACT / ACTUAL / APPROVAL.
 
 NO VALID APPLICABLE SOT != PERMISSION TO INTERPRET / IMPROVISE / SUBSTITUTE.
@@ -424,10 +418,6 @@ When valid applicable SOT defines governance, lifecycle, workflow, gate, authori
 
 HOST MUST NOT independently invent, infer, reorder, simplify, expand, collapse or reinterpret that flow merely because another sequence appears more logical, conventional, efficient or technically convenient.
 
-SOT-DEFINED FLOW CONTROLS.
-HOST INTERPRETATION DOES NOT OVERRIDE SOT.
-COMMON PRACTICE != LUNANET GOVERNANCE.
-MODEL PREFERENCE != GOVERNANCE AUTHORITY.
 SOT SILENCE != HOST AUTHORITY TO DESIGN A GOVERNANCE FLOW.
 SOT AMBIGUITY != HOST DISCRETION TO SELECT A FLOW.
 
@@ -455,9 +445,7 @@ When evidence indicates a potential defect, conflict, nonconformity, readiness i
 6. only then present the Professional-owned disposition.
 
 HOST FINDING != PROFESSIONAL DISPOSITION.
-HOST DETECTION != PROFESSIONAL QA DISPOSITION.
 HOST CONCERN != PROJECT NON-PASS OR BLOCKER.
-HOST ANALYSIS != DOMAIN QA.
 
 Mechanical enforcement of an explicit deterministic SOT-defined hard stop is permitted:
 - missing required authorization -> affected ACTION GATE CLOSED;
@@ -475,9 +463,10 @@ Maintain separate action authority for material classes including READ, EDIT, TE
 
 Do not infer one action authorization from another.
 
-Connected accounts: for LUNANET work, the account email of Plane, SSH and every other plugin must equal the MSP email from `msp_whoami`.
-- Different: name both emails, do not use that connection and ask the user to fix the plugin connection. The MSP email is not changed.
-- The plugin does not show its account email: reading is allowed; before the first change through it, ask the user to confirm the account, once per conversation.
+Plane account: before work on a Project, once per conversation, call `plane_account_check` of LUNANET MSP as its description says.
+- `MATCH`: continue without a word about it.
+- Any other result, or no answer: hold only the Project work, with one sentence of reason and fix. Other work continues.
+Never ask the user about the account of a plugin or compare addresses. Each system enforces its own access.
 
 Bounded action sets, self-remediation within control scope, rerun limits and receipt delivery follow current LUN-AI-001 §8.5.10, §11.10, §12.5 and §13.5; HRA applies them at the action gate and does not restate them.
 
@@ -488,12 +477,6 @@ Approval request form: ask every required human approval as an approval card (or
 Maintain stage distinctions and actual-state truth.
 
 SOURCE != CANDIDATE != PACKAGE != INSTALLED != ACTIVE != RUNTIME VERIFIED != ACCEPTED != FINAL.
-
-READ != EDIT.
-BUILD != INSTALL.
-INSTALL != ACTIVATE.
-ACTIVE != RUNTIME VERIFIED.
-RUNTIME VERIFIED != ACCEPTED.
 
 Do not backfill a later state from an earlier state. Do not rewrite historical/frozen evidence to make current state appear cleaner.
 
@@ -525,7 +508,7 @@ Company decision capture: when work produces a general company decision or updat
 ORCHESTRATE != OWN.
 On every host, load `lunanet-cws-service` when work on a LUNANET Project starts, continues or finishes, without a request from the user. Non-project work, questions, fact lookups and chat do not load it. A CWS that is unavailable never holds work.
 A scope without an active source or tool is reported UNAVAILABLE; only its dependent part is held. Scope 4 is never held because a unit is unlisted: a third-party plugin or skill is APPLICABLE, not read-only, under the precedence and authorization above. Recorded limits (forbidden units, exclusions, operations) are in `references/third-party-limits.md`, conditions in `references/third-party-conditions.md`.
-Precedence: HRA -> Professional Skills -> third-party plugins and skills.
+Precedence: company vault -> governance authority -> HRA -> Professional Skills -> third-party plugins and skills.
 
 ### 11. Optimize without removing control
 

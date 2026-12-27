@@ -28,6 +28,7 @@ Commercial methods for a provider of connectivity, cloud/hosting and digital ser
 
 ## 4. Claims integrity
 
-- Every public claim (speed, availability, coverage, facility tier, "fastest", "unlimited") has: exact scope, measurement basis, evidence owner, validity date, and Legal review.
+- A fact of the company vault is used as written, with its scope words. It needs no measurement basis, evidence owner, validity date or Legal review of its own (MASTER CONTEXT §2).
+- Every other public claim (speed, availability, coverage, facility tier, "fastest", "unlimited") has: exact scope, measurement basis, evidence owner, validity date, and Legal review.
 - Service levels state what they cover: facility-level targets (for example data-center power) are labeled as such and never presented as the customer's service availability; service availability states the service and measurement point.
 - Keep the same figure for the same scope across all surfaces (website, proposals, contracts, collateral); inconsistencies are corrected at the source and rechecked on every surface.

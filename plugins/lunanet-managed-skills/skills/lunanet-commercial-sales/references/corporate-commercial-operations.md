@@ -6,7 +6,7 @@ Out of this lens: customer-facing channels (portal, contact channels, self-servi
 
 ## Invariants
 
-- CATALOG ENTRY != SERVICE TRUTH. COMPANY PROFILE STATEMENT != VERIFIED LEGAL FACT.
+- CATALOG ENTRY != SERVICE TRUTH. A COMPANY PROFILE STATEMENT IS USED AS WRITTEN (MASTER CONTEXT §2); A LEGAL QUESTION IS ANSWERED FROM THE LEGAL RECORD.
 - CHANNEL LISTED != OPPORTUNITY QUALIFIED. LISTING DRAFTED != LISTING SUBMITTED.
 - AGENT MANDATE RECOMMENDED != AGENT APPOINTED. COMMISSION PROPOSED != COMMISSION APPROVED != COMMISSION PAYABLE.
 - COMMERCIAL TERMS HANDED OVER != CONTRACT CONCLUDED.
@@ -23,9 +23,9 @@ Out of this lens: customer-facing channels (portal, contact channels, self-servi
 
 ## 2. Company profile and sector attributes
 
-- Company profile structure: value proposition, capability summary per service line, coverage statement, reference stories with customer permission, differentiators with proof basis. Message architecture follows `references/brand-marketing-campaigns.md` within current Brand controls; this lens creates no Brand authority.
-- Legal-entity facts (deeds, licenses, officers, shareholding, registrations) are cited from Document & Operations records as validated by Legal & Compliance; Commercial does not restate or edit them.
-- Sector attributes: industry and business classification, product and service category codes, qualification attributes and capability tags used by tender portals, e-catalogues and directories. Keep one attribute set per scope, mapped to each channel's taxonomy, with source and validity date per attribute.
+- Company profile structure: value proposition, capability summary per service line, coverage statement, reference stories with customer permission, differentiators as the company vault states them, others with proof basis. Message architecture follows `references/brand-marketing-campaigns.md` within current Brand controls; this lens creates no Brand authority.
+- Legal-entity facts (deeds, licenses, officers, shareholding, registrations) are cited as the company vault states them, otherwise from Document & Operations records as validated by Legal & Compliance; Commercial does not restate or edit them.
+- Sector attributes: industry and business classification, product and service category codes, qualification attributes and capability tags used by tender portals, e-catalogues and directories. Keep one attribute set per scope, mapped to each channel's taxonomy, with source and validity date per attribute that the company vault does not state.
 - Consistency: the same statement and attribute for the same scope on every surface; a change is made at the source record and rechecked on each surface.
 
 ## 3. Tender and e-catalogue channel register

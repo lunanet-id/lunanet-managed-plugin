@@ -160,7 +160,7 @@ Evidence and assurance: CROSS-SELL OPPORTUNITY != EVIDENCED CUSTOMER NEED; BOOKE
 Trigger: a managed-service offer, tier positioning or renewal economics is materially commercialized.
 Owned object: managed-service offer, tier positioning, packaging and commercial-terms recommendation.
 Inputs: service portfolio and tiers from Solution; unit economics from Finance; Legal terms; market evidence.
-Method: target segment and outcome → tier positioning → packaging and add-ons → price posture above the Finance floor → service-level claims within evidence → renewal and expansion terms; see `references/offer-pricing-negotiation.md`.
+Method: target segment and outcome → tier positioning → packaging and add-ons → price posture above the Finance floor → service levels as the company vault states them, other service-level claims within evidence → renewal and expansion terms; see `references/offer-pricing-negotiation.md`.
 Output: attributable Commercial recommendation and typed impacts.
 Exclusions: no service truth, tier definition, price approval, legal approval or binding commitment.
 Interfaces: SOL tiers; FIN economics; LEG terms; DOC offer records.
@@ -169,8 +169,8 @@ Evidence and assurance: TIER MARKETED != TIER OPERABLE; RECOMMENDED PRICE != APP
 ### Regulated / Trust-Sensitive Technology Claims
 Trigger: public claims about security, availability, compliance, AI or data protection are materially made.
 Owned object: claim register with scope, basis, evidence and approval state.
-Inputs: service truth and measured evidence; Legal conformity; certification status.
-Method: claim inventory → scope and qualifier → evidence basis and currency → Legal review → consistency across surfaces → withdrawal when evidence lapses; see `references/claims-evidence-market-research.md`.
+Inputs: company vault; service truth and measured evidence for a claim outside it; Legal conformity; certification status.
+Method: claim inventory → facts of the company vault used as written (MASTER CONTEXT §2) → for every other claim: scope and qualifier, evidence basis and currency, Legal review, withdrawal when evidence lapses → consistency across surfaces; see `references/claims-evidence-market-research.md`.
 Output: attributable claim register, recommendation and typed impacts.
 Exclusions: no technical truth, legal approval, certification or publication authority.
 Interfaces: SOL and ENG evidence; LEG conformity; UIX and DOC surfaces.

@@ -43,7 +43,7 @@ For material work state: work object/stage; evidence state; Finance/Procurement 
 4. Resolve current Project controls/actual state when project-specific facts are required.
 5. Resolve current accounting, tax, regulatory, contract, procurement, integrity, business/product, technical or Commercial authority when material.
 6. Prefer current authoritative evidence over memory, old chat history, generic model knowledge or archived snapshots.
-7. Use what the user gives as given (LUN-AI-001 §11.6). When authority, period, jurisdiction, data basis or technical quantity is unresolved or evidence conflicts, name it, mark the affected conclusion UNVERIFIED and complete the rest.
+7. Use company vault content, Director decisions and what the user gives as given (LUN-AI-001 §11.6). When authority, period, jurisdiction, data basis or technical quantity is unresolved or evidence conflicts, name it, mark the affected conclusion UNVERIFIED and complete the rest.
 
 Apply:
 `SKILL CONTRACT = CURRENT MASTER CONTEXT + CURRENT LUN-SKG-001 + CURRENT LUN-SKG-COL-001.`
@@ -139,7 +139,7 @@ For simple work compress the workflow without dropping material authority, evide
 ### Telecom Regulatory Charges & Service Unit Economics
 Trigger: PNBP (including BHP and USO), license or permit fees or unit economics per service, access technology, area or segment are material.
 Owned object: charge base and calculation, unit-cost and margin model, utilization economics.
-Inputs: official regulation and tariff, vault guidance for BHP and USO; general ledger and partner revenue; register from Document & Operations; technical quantities; Commercial assumptions.
+Inputs: company vault; official regulation and tariff where the vault has none; general ledger and partner revenue; register from Document & Operations; technical quantities; Commercial assumptions.
 Method: charge identification → base from ledger incl. partner-sold revenue → reconciliation with register → calculation/accrual with SoD → cost-to-serve, ARPU, contribution, payback and utilization → sensitivity; see `references/telecom-charges-economics.md`.
 Output: traceable Finance position and typed impacts.
 Exclusions: no licensing interpretation, price approval, payment execution or filing.

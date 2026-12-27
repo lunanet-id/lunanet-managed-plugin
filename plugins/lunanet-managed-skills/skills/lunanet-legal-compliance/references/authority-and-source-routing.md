@@ -2,8 +2,8 @@
 
 Resolve authority by applicability, jurisdiction, effective period, subject, and controlled-source status.
 
-The company vault and Director decisions come first for the work. Substantive precedence among the other sources, when applicable:
-`Mandatory Law/Regulation -> Regulator/License Conditions -> Lawful Binding Contract -> Applicable Certification/ISO Obligations -> Current LUNANET Governance/Policy/SOP/Standards -> Guidance/Best Practice`.
+The company vault and Director decisions come first for the work (MASTER CONTEXT §2); LUNANET certification/ISO obligations are part of the vault. Substantive precedence among the other sources, when applicable:
+`Mandatory Law/Regulation -> Regulator/License Conditions -> Lawful Binding Contract -> Current LUNANET Governance/Policy/SOP/Standards -> Guidance/Best Practice`.
 
 Source-routing order is not substantive precedence. A contract cannot override mandatory law. Search order, file-store or connector recency, memory, provider database, or a latest-looking copy does not create authority.
 

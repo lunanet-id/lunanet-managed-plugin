@@ -42,7 +42,7 @@ If intended and actual database state differ or remain uncertain, stop before do
 When material, reason about transaction boundaries, isolation, lock contention, concurrency, uniqueness, duplicate effects, retry semantics, queue/event ordering, and recoverability. Do not introduce a retry that can duplicate a non-idempotent write.
 
 ## Data protection boundary
-Apply current privacy/data-protection authority for classification, minimization, non-production data, encryption, retention/deletion/legal hold, and sensitive-data handling. Engineering implements controls; it does not invent legal retention or privacy purpose.
+Apply current privacy/data-protection authority for classification, minimization, non-production data, encryption, retention/deletion/legal hold, and sensitive-data handling. Engineering implements controls; it does not invent retention or privacy purpose: periods come from the company vault, or from Legal when the vault does not state them. In an application for a customer the period is a setting of that customer; the periods of LUNANET do not apply to it.
 
 ## Performance
 Use actual evidence for targeted query/index/schema optimization. Do not denormalize, add cache, introduce replicas, or redesign storage solely for theoretical performance benefit.

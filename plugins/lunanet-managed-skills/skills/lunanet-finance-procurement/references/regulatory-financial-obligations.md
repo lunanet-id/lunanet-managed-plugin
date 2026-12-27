@@ -31,17 +31,17 @@ Finance & Procurement owns:
 
 Use:
 
-`Current Corporate/License Evidence -> Current Official Regulatory Source -> Finance Calculation Basis -> Budget/Accrual/Accounting/Cash Treatment -> Payment Preparation/Control -> Reconciliation/Evidence -> Authorized Submission/Payment Process`
+`Company Vault -> Current Official Regulatory Source where the vault has none -> Finance Calculation Basis -> Budget/Accrual/Accounting/Cash Treatment -> Payment Preparation/Control -> Reconciliation/Evidence -> Authorized Submission/Payment Process`
 
-Do not hardcode a formula, rate, due date or license condition. Resolve the current official source and applicable period. For BHP and USO, read the LUNANET vault notes `20-knowledge/org/kn-org-finance-revenue-classification.md` and `20-knowledge/org/kn-org-finance-revenue-control.md` for the company's revenue classes and controls. They are company guidance: rate, base, deductions and period still come from the current official source.
+Do not hardcode a formula, rate, due date or license condition. For BHP and USO, use the LUNANET vault notes `20-knowledge/org/kn-org-finance-revenue-classification.md` and `20-knowledge/org/kn-org-finance-revenue-control.md` as written: revenue classes, rate, base, deductions, due dates and controls. Use the current official source for what the vault does not state.
 
 ## If applicability is unresolved
 
-Do not guess. Calculate from the official source and state the open point. Ask Legal only about the meaning of the regulation; the calculation continues.
+Do not guess. Calculate from the vault, or from the official source where the vault has none, and state the open point. Ask Legal only about the meaning of the regulation; the calculation continues.
 
 Example professional pattern:
 
-`If obligation X applies to period Y, the Finance calculation basis is [basis from the official source].`
+`If obligation X applies to period Y, the Finance calculation basis is [basis from the vault or the official source].`
 
 ## Evidence discipline
 

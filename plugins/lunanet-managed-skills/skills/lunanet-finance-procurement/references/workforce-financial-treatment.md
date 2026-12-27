@@ -6,7 +6,7 @@ Model workforce cost and apply its accounting, tax and social-security treatment
 ## Invariants
 `CONTRACT LABEL != LEGAL CLASSIFICATION.` `PAYROLL CALCULATED != PAYROLL RECONCILED.` `PAYROLL PREPARED != PAYROLL APPROVED / PAID.` `ACCRUED != PAID.` `ESTIMATED WITHHOLDING != FILED LIABILITY.`
 
-Do not embed tax rates, contribution rates, wage floors, caps or filing deadlines; resolve them from the current authority for the period. For social security (jaminan sosial), read the programs, contribution rates, caps and deadlines in the LUNANET vault first; use the official source where the vault has none.
+Do not embed tax rates, contribution rates, wage floors, caps or filing deadlines; use them as the LUNANET vault states them (social security, jaminan sosial, is there), and the official source for the period where the vault has none.
 
 ## Method
 

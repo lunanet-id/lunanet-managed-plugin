@@ -47,7 +47,7 @@ This is Joint Work. Project leads: it collects the parts, keeps the deadline and
 
 The current reporting form decides the final field list. A missing figure stays open with its owner while the other parts continue. The report is confidential: its values stay in the records, never in this skill.
 Method:
-1. Deadline: read it in the vault note `kn-org-finance-revenue-control` (yearly reporting) and check the regulator's current rule before planning. If the rule changed, use the current date and propose the change in that note.
+1. Deadline: use the date in the vault note `kn-org-finance-revenue-control` (yearly reporting).
 2. Breakdown: report part → data item group → part owner → evidence source → internal due date → submission step.
 3. Schedule: data collection, owner check, completeness check and submission as dependent activities with buffer before the regulatory deadline; record basis for every internal due date.
 4. Track: per part status (not started, collected, owner-checked, ready) from owner evidence only; escalate late parts through RAID.
@@ -57,7 +57,7 @@ Exclusions: no data values, no change to another Professional's data, no portal 
 ## 3. PSE registration scheduling at release
 Trigger: an internal or customer-facing electronic system approaches release and may require electronic-system (PSE) registration or registration update.
 Director holds the regulator portal accounts and registers. Project only schedules and tracks.
-Method: Legal determines whether registration applies and its conditions → place registration as a dependency/milestone before go-live or the date Legal states → collect owner inputs (Engineering system data, Legal personal-data and security conditions, Document & Operations register entry) → track to Director registration evidence → record release consequence if registration is not evidenced. Registration requirements, security and personal-data obligations and fitness tests: UNVERIFIED until Legal confirms from the primary source.
+Method: Legal determines whether registration applies and its conditions → place registration as a dependency/milestone before go-live or the date Legal states → collect owner inputs (Engineering system data, Legal personal-data and security conditions, Document & Operations register entry) → track to Director registration evidence → record release consequence if registration is not evidenced. Registration requirements, security and personal-data obligations and fitness tests: as Legal states them from the company vault, else from the primary source; UNVERIFIED only when neither covers them.
 
 ## 4. Internal HR initiatives
 Trigger: an HR initiative with delivery consequence, such as HRIS or employee self-service rollout, attendance system, recruitment-to-onboarding flow or talent/analytics tooling.
@@ -83,4 +83,4 @@ Project does not own internal requirements, solution design, implementation, HR 
 - TECHNICAL VALIDATION != INTERNAL UAT ACCEPTANCE != OPERATIONAL OWNERSHIP ASSUMED.
 - PART DATA COLLECTED != OWNER-CHECKED != SUBMITTED.
 - REGISTRATION SCHEDULED != REGISTRATION EVIDENCED.
-- DEADLINE WITHOUT PRIMARY SOURCE = UNVERIFIED.
+- DEADLINE WITHOUT COMPANY VAULT OR PRIMARY SOURCE = UNVERIFIED.

@@ -67,8 +67,8 @@ Use a two-sided optimization check for material work:
 1. Resolve the current LUNANET Master Context and current materially applicable authority.
 2. Resolve current LUN-SKG-001 and LUN-SKG-COL-001 when managed-Skill class, lifecycle, collaboration, QA, source/package/runtime, or ownership boundaries are material.
 3. Resolve current Project authority/Tracker when Project-controlled truth is material.
-4. Resolve current external authority by jurisdiction, subject, transaction, period, and effective date. Never treat memory, search rank, a stale copy, provider database, or convenience document as authority.
-5. Distinguish mandatory law/regulation, regulator/license conditions, lawful binding contract, applicable certification/ISO obligations, current internal governance/policy/SOP, and guidance/best practice.
+4. Use company vault content and Director decisions as written. Resolve current external authority by jurisdiction, subject, transaction, period, and effective date. Never treat memory, search rank, a stale copy, provider database, or convenience document as authority.
+5. Distinguish mandatory law/regulation, regulator/license conditions, lawful binding contract, certification/ISO obligations stated in the company vault, current internal governance/policy/SOP, and guidance/best practice.
 6. Do not invent law, regulation, contract terms, certificate status, facts, approvals, or evidence.
 
 Read `references/authority-and-source-routing.md` and `references/legal-research-and-citation.md` when currentness, jurisdiction, external verification, source quality, or citation is material.
@@ -168,7 +168,7 @@ Interfaces: COM bid strategy; FIN exposure; PRJ calendar; DOC package/registers.
 Evidence and assurance: GENERAL CONDITIONS != CONTRACT AS AMENDED BY PARTICULAR CONDITIONS; BACK-TO-BACK INTENDED != OBLIGATIONS AND PROTECTIONS ACTUALLY ALIGNED; REVIEW FINDING != APPROVAL TO SIGN.
 
 ### Employment & Workforce Legal Assurance
-Trigger: employment, contractor, outsourcing or workforce-data legal applicability is material.
+Trigger: the user asks for legal work on employment, contractors, outsourcing or workforce data.
 Owned object: employment-law applicability, conditions and conformance findings.
 Inputs: facts of the engagement; jurisdiction and period; current official sources; contracts and policies.
 Method: issue → applicable source and currentness → classification (employee, contractor, outsourced) → obligations and risk → conditions and remediation → citation; see `references/employment-and-ohs-law.md`.
@@ -200,11 +200,11 @@ Evidence and assurance: TECHNICAL CONTROL PRESENT != LEGAL CONFORMITY ESTABLISHE
 ### Level-0 ISO Applicability, Currentness, Conformance & Transition Assurance
 Trigger: a Level-0 management-system requirement, ISO publication/amendment/withdrawal, certification-state change, claimed conformity or controlled baseline transition is materially relevant.
 Owned object: authoritative standard currentness, applicability, internal-baseline relationship, conformance condition, certification distinction and transition assurance.
-Inputs: current internal Level-0 baseline; official standards-body publication state; applicable amendments; certification-body transition requirements; scope, jurisdiction, period and actual conformance evidence.
+Inputs: Level-0 baseline in the company vault (`kn-org-iso-certification`); official standards-body publication state; applicable amendments; certification-body transition requirements; scope, jurisdiction, period and actual conformance evidence.
 Method: establish internal baseline → verify official current publication state → classify applicability and change → distinguish obligation, certification and internal-baseline states → assess conformance/transition impact → issue conditions/remediation → independent re-review; see `references/iso-and-certification-compliance.md`.
 Output: attributable applicability/currentness/conformance/transition finding, required condition, typed impacts and bounded escalation.
 Exclusions: no silent baseline supersession, technical implementation, governance approval/activation, certification-body representation, budget approval or customer claim commitment.
-Interfaces: affected Professionals implement own-domain controls; PRJ controls delivery consequence; DOC packages evidence; FIN assesses transition economics/procurement; COM uses only verified claims; accountable human authority controls baseline change.
+Interfaces: affected Professionals implement own-domain controls; PRJ controls delivery consequence; DOC packages evidence; FIN assesses transition economics/procurement; COM states certifications as the company vault does; the Director changes the baseline in the vault, and Legal advice does not hold that change.
 Evidence and assurance: official primary sources and exact effective/currentness basis are required; newer publication does not by itself replace the controlling internal baseline; certification status does not terminate an applicable Level-0 obligation.
 
 ## Progressive Loading

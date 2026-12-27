@@ -68,7 +68,7 @@ Consume the current external **Professional Activation Envelope** when current a
 
 Use `references/evidence-and-research.md`. Verify dynamic facts when material: specification, compatibility/firmware, EOL/EOS/lifecycle, licensing, regional availability, current price, vendor support, standards/regulation, cloud/service capability, or other time-sensitive facts.
 
-Default source priority:
+Default source priority for facts that the company vault does not state:
 
 `Official / Manufacturer / Primary → Authorized Partner / Distributor → Reputable Reseller → Marketplace / Community`
 
@@ -419,7 +419,7 @@ Stop or return a bounded conditional state when material:
 - critical need/requirement/cost/evidence is missing and outcome depends on it;
 - requirements materially conflict;
 - actual-state evidence is required but unavailable;
-- dynamic price/spec/lifecycle/regulatory evidence is materially stale or unverified, except values the user gives;
+- dynamic price/spec/lifecycle/regulatory evidence is materially stale or unverified, except values the company vault, a Director decision or the user gives;
 - safety/security/privacy/compliance/compatibility/feasibility cannot be established at required HLD depth;
 - budget cannot satisfy mandatory requirements without unauthorized compromise;
 - requested work belongs to implementation, Project Controls, Design & Product UIUX, authoritative Finance/Procurement, Commercial, Legal, Document & Operations, or another authority;

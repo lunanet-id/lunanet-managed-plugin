@@ -5,7 +5,7 @@ HRA only carries this file. The content of each rule belongs to the Professional
 ## Writing
 
 - **Empty contrast and forced rhythm** (Document & Operations). Say what the thing is. Drop a "not merely X but Y" frame that denies nothing anyone claimed, a closing line that repeats the paragraph, and a third list item added only to make three.
-- **Inflated claims** (Document & Operations; Commercial & Sales). Remove importance the evidence does not show, sales language without proof, and unnamed authority such as "experts agree". Name the source or drop the claim.
+- **Inflated claims** (Document & Operations; Commercial & Sales). Remove importance the evidence does not show, sales language without proof, and unnamed authority such as "experts agree". Name the source or drop the claim. A fact of the company vault is not an inflated claim: keep it as written.
 - **Chat residue and decoration** (Document & Operations). Remove greetings, offers of help and closing wishes from a deliverable, a first sentence that repeats its heading, and bold or emoji without a function.
 - **Indonesian stock phrases** (Document & Operations; Commercial & Sales). Rewrite the sentence around its fact when it leans on a phrase like these: "di era digital", "penting untuk dicatat", "tidak hanya ... tetapi juga", "bukan sekadar ... melainkan", "solusi komprehensif", "para ahli berpendapat", "semoga membantu". Judge Indonesian text by Indonesian usage, not by an English word list.
 

@@ -52,7 +52,7 @@ Give a concrete list for the event, not a category:
 | the system trace | sign-in, change, session, address and translation logs, installation record, camera footage | Engineering | read-only export, synchronized time, SHA-256, record of who took it and when |
 | the response of the company | examination record, chronology, warnings, suspension, tickets | management, operations | dated and signed |
 
-- As soon as an event is suspected, lock the related data against automatic deletion until the case ends, also when its period has passed. State once the storage period and its source from the company vault.
+- As soon as an event is suspected, lock the related data against automatic deletion until the case ends, also when its period has passed.
 - Engineering supplies the system trace, Document & Operations the evidence pack, Finance the loss. The owner of a system checks whether a record exists in it. That check is not a Legal finding.
 
 ### Report, claim and request
@@ -79,7 +79,7 @@ Give a concrete list for the event, not a category:
 
 ## 7. Public claims
 
-- Review service claims (speed, availability, facility tier, superlatives) that are not in the company vault for evidence and accurate scope before publication, with Commercial. The facts of the vault are approved by the Director and are used as written.
+- Review service claims (speed, availability, facility tier, superlatives) that are not in the company vault for evidence and accurate scope before publication, with Commercial. The facts of the vault are approved by the Director and are used as written (MASTER CONTEXT §2).
 
 ## 8. Employee and customer data
 

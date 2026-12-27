@@ -38,7 +38,7 @@ Output: lifecycle model, gate list, urgent and restoration rules as requirements
 
 ## 4. Internal systems: HR/ESS and finance/ERP
 Method: internal process → capability map → requirements → options (`BUILD / BUY / INTEGRATE / HYBRID`) → target HLD → integration and data ownership → migration concept → acceptance intent.
-- HR/ESS capability areas: employee and organization data, attendance (biometric data needs LEG data-protection input and a DPIA), leave and requests, recruitment to onboarding, talent, employee analytics. HR data content and records: DOC; personal-data rules: LEG.
+- HR/ESS capability areas: employee and organization data, attendance (biometric data: LEG input and the impact assessment run alongside the design), leave and requests, recruitment to onboarding, talent, employee analytics. HR data content and records: DOC; personal-data rules: LEG.
 - Finance/ERP capability areas: ledger, payables, receivables and billing interface, procurement, assets, budget, payroll interface. Treatment, controls and charts: FIN.
 - Integration: HR record as identity and access trigger; HR to payroll to ledger; order to billing; one named source of truth per data domain, agreed by its owner.
 - Option criteria in addition to the general method: configuration over customization, local tax and payroll fit (FIN and LEG input), data residency and protection (LEG), fit with the internal portal and identity, exit and data export.

@@ -12,6 +12,7 @@ Use this order where applicable:
 Stop when sufficient evidence exists. Do not collect duplicate proof.
 
 ## Source ownership
+- Company vault and Director decisions: company provisions, above governance authority, used as written without verification. Device, runtime and test state is still checked at its own source.
 - Git authority repository (authority files pinned at the current Director release tag and recorded in the Current Authority Index, resolved through current Master Context): governance authority. An identity that the index records resolves to its Git file or its `vault_pointer`; a pointer that the index does not record is unresolved and follows the bounded resolution path of current Master Context, and the dependent scope holds while it stays unresolved. Another copy is never a fallback.
 - Applicable Project Master Context and Project placement routing, or the workspace-placement routing of current Master Context for non-Project work: requirements, architecture, project control and handover.
 - GitHub/designated SCM: remote repository, branch, commit, PR, CI, release, and collaboration state.
