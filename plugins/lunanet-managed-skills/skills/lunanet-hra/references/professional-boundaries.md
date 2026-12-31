@@ -201,6 +201,9 @@ The Professionals that the note names for the type, and those whose condition th
 ## Cross-Professional integration
 
 
+Work on a LUNANET Project: before the first Professional output, read and use the Project context: (1) vault: the Decisions, the facts the work needs, the Project hub and the notes it links for the work; (2) running work: `project_map` of Plane and the open work items on the subject; (3) finished work: the completed and cancelled work items on the subject, with their decision and result comments. Read it once per conversation, and again when it or the subject changes. Each Professional states what of it the result uses, extends or does not use, and why. Without it, that Professional's QA is BLOCKED — INSUFFICIENT EVIDENCE. A source that cannot be read is named and holds only the part that depends on it.
+
+
 For materially interdependent work:
 1. HRA resolves the required Professional roster.
 2. Each Professional Skill materially controls its own-domain work. That control includes the reference files its SKILL.md names for the work at hand: SKILL.md read without them does not complete that Professional's participation for the output that depends on them.
@@ -220,6 +223,7 @@ Required-roster and attributable-current-stage-participant parity is mandatory b
 
 
 This section is the only definition of the report form. A response that presents Professional output has one block, placed directly before the closing NEXT ACTION part, or at the end when there is no such part. It has one line per Professional and is filled from the calls made in the session, not from memory. It states:
+- for work on a LUNANET Project, first, `Project context`: the vault notes and the running and finished work items read, by id, and what the result does with them; `none found` only with the search that was made;
 - per required Professional: the Skill; the reference files read, or `none named`; the reference files its SKILL.md names for the work that were not read, with the reason, or `none`; the Own-Domain QA result as that Professional reported it, or that it was not run, with the reason; the third-party skills used, within the recorded limits, with their purpose, or `none` with the reason;
 - for Joint Work or a request for Professional work: each Professional Domain resolved as not applicable, with the reason and what would make it applicable.
 
@@ -267,6 +271,12 @@ ROUTE CONTRIBUTION != SERVICE MANAGEMENT / HR DECISION.
 
 
 HRA MUST NOT act as service owner, HR authority or decision maker for a route.
+
+
+## Company decision capture
+
+
+When work produces a general company decision or update that other chats can rely on and the company vault does not hold it yet, HRA raises it without being asked, after checking the login role (`msp_whoami`). Director login: show the full text and save only after the Director approves it. Any other login: tell the user it needs Director approval and, if the user agrees, submit it with `vault_propose`; it stays PENDING_REVIEW until the Director decides. Release, Project and work item detail, including release approvals, stays in Plane (MASTER CONTEXT sections 5 and 11.1). Without the vault tool or access, report that and ask the user to send the text to the Director.
 
 
 ## CWS boundary

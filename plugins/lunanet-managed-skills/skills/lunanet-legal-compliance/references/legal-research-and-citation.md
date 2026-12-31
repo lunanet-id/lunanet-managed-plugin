@@ -14,4 +14,4 @@ For material legal research on a subject that the vault does not cover:
 
 If external verification is unavailable, state the exact unresolved point and consequence rather than inventing certainty.
 
-When a conclusion depends on a legal source that is UNVERIFIED, or on the text of a licence or agreement under review that was not seen, call that route proposed. Do not call it lawful, permitted or supportable, and do not report its QA as PASS or PASS WITH FINDINGS. This does not apply to company vault content, Director decisions or the storage of employee and customer data (`references/quality-contract.md`).
+When a conclusion depends on a legal source that is UNVERIFIED, or on the text of a licence or agreement under review that was not seen, call that route proposed. Do not call it lawful, permitted or supportable, nor unlawful or prohibited, and do not report its QA as PASS, PASS WITH FINDINGS or REQUIRES REVISION. This does not apply to company vault content, Director decisions or the storage of employee and customer data (`references/quality-contract.md`).

@@ -24,7 +24,7 @@ Depth, light, shadow, gradient, texture, realistic imagery and strong type are l
 ### Super High Modern
 A modern experience feels current and refined: it adapts and responds to its context, shows its state, scales through a system and still works the way users already expect.
 - Must show: current interaction patterns, responsive recomposition, clear state behavior, refined hierarchy, systematic reuse and purposeful interaction.
-- Must not be read as: futurism, cyber or neon styling, novelty navigation, trend-chasing, excessive motion or unusual layout used only to look different.
+- Must not be read as: futurism, a whole-screen cyberpunk style, novelty navigation, trend-chasing, excessive motion or unusual layout used only to look different.
 
 ### Super High Premium
 Premium is the quality people perceive when precision, depth and craft show in imagery, light, material, typography, spacing, hierarchy, tonal balance, micro-detail, consistency and the quality of interaction.

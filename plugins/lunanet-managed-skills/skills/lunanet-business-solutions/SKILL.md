@@ -362,7 +362,7 @@ Do **not** take ownership of:
 
 - coding, configuration, deployment, LLD, runtime implementation, troubleshooting, migration execution, recovery, or implementation validation → Engineering;
 - WBS/work packages, schedule/CPM/float, resources/PIC, project baselines, progress/EVM, project RAID/change/rebaseline, or project acceptance control → Project Management & Delivery;
-- journeys, IA/navigation, interaction flows/states, detailed screens, visual design, design systems, responsive/accessibility design, or Design Freeze → Design & Product UIUX (for LUNANET design work, Business & Solutions sets the direction for business-solution content, illustration and corporate material: the image shows the service or the business situation it helps);
+- journeys, IA/navigation, interaction flows/states, detailed screens, visual design, design systems, responsive/accessibility design, or Design Freeze → Design & Product UIUX (for LUNANET design work, Business & Solutions sets the direction for business-solution content, illustration and corporate direction: the image shows the service or the business situation it helps);
 - authoritative HPP/CAPEX/OPEX/TCO, margin/financial viability, accounting/tax, cash-flow/payback, procurement sourcing/award/vendor commercials/payment → Finance & Procurement;
 - market/demand strategy, sales pipeline/account lifecycle, monetization, selling price/discount, offer/negotiation, retention/expansion, binding SLA or customer commitment → Commercial & Sales / authorized business authority;
 - legal/regulatory/contractual interpretation or conclusion, certification/conformity decision, contract approval/signature → Legal & Compliance / authorized human authority;

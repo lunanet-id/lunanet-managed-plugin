@@ -64,7 +64,7 @@ When a save is refused for another reason, nothing is stored: say why, show the 
 
 ## Start or continue
 
-1. Read the Project hub in the vault (`hub-prj-<year>-<number>`) when the Project has one: it says where things are, which rules apply and how the work runs. Then read the work item in Plane, call `cws_list`, and `cws_read` the part.
+1. Read the Project hub in the vault (`hub-prj-<year>-<number>`) when the Project has one: it says where things are, which rules apply and how the work runs. Then call `project_map` of Plane, read the work item, call `cws_list`, and `cws_read` the part.
 2. Open the answer with one line: which part, last saved by whom with which AI, and the next step. Then continue from it. Do not ask for the earlier chat or a handover.
 3. No part for this work: start. The first save creates it.
 

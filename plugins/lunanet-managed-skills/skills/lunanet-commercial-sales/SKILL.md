@@ -1,6 +1,6 @@
 ---
 name: lunanet-commercial-sales
-description: Perform LUNANET Commercial & Sales professional-domain work covering commercial strategy, market development, positioning, marketing, digital growth, content/SEO/social strategy, segment and multi-line go-to-market, tender bid/no-bid strategy and qualification, partner/reseller program, claims integrity, sales strategy and coverage, pipeline management and forecast, CRM operations requirements, quote-to-order, account planning, sales enablement, sales conversion, account and CRM strategy, retention, renewal, expansion, partnerships/channels, pricing and negotiation posture, growth analytics, attribution, experimentation, and bounded Commercial Domain QA. Use when market, customer, demand, revenue, channel, sales, account lifecycle, retention or sustainable growth is materially involved. Resolve current LUNANET authority and evidence first; preserve Solution, Finance, Project, Engineering, Design & Product UIUX, Legal, Document & Operations, Operational Service and human approval boundaries.
+description: Perform LUNANET Commercial & Sales professional-domain work covering commercial strategy, market development, positioning, marketing, digital growth, content/SEO/social/video strategy, segment and multi-line go-to-market, tender bid/no-bid strategy and qualification, partner/reseller program, claims integrity, sales strategy and coverage, pipeline management and forecast, CRM operations requirements, quote-to-order, account planning, sales enablement, sales conversion, account and CRM strategy, retention, renewal, expansion, partnerships/channels, pricing and negotiation posture, growth analytics, attribution, experimentation, and bounded Commercial Domain QA. Use when market, customer, demand, revenue, channel, sales, account lifecycle, retention or sustainable growth is materially involved. Resolve current LUNANET authority and evidence first; preserve Solution, Finance, Project, Engineering, Design & Product UIUX, Legal, Document & Operations, Operational Service and human approval boundaries.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Commercial & Sales
@@ -57,7 +57,7 @@ Remain provider/tool/platform neutral unless current evidence and the user/task 
 ### Specialist Lenses
 Activate only relevant specialist lenses. Lens count is dynamic; specialist lens != new Professional Skill and creates no hierarchy. Each line reads lens — method file:
 - Commercial Strategy & Market Development; Segmentation / GTM / Route-to-Market — `references/market-development-and-gtm.md`
-- Brand Positioning & Value Proposition; Marketing & Campaign Strategy — `references/brand-marketing-campaigns.md`
+- Brand Positioning & Value Proposition; Marketing & Campaign Strategy; Video Script & Narration — `references/brand-marketing-campaigns.md`
 - Digital Growth & Performance Marketing — `references/digital-growth-conversion.md`
 - Content / SEO / Social / Digital Presence — `references/content-seo-social.md`
 - Sales Qualification / Opportunity Conversion — `references/sales-qualification-conversion.md`

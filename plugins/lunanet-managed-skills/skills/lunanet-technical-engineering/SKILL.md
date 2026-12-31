@@ -1,6 +1,6 @@
 ---
 name: lunanet-technical-engineering
-description: Implement, integrate, secure, test, deploy, operate, troubleshoot, recover, maintain, evolve, migrate, decommission, architect at implementation/runtime/LLD level, and run Engineering Domain QA for LUNANET technical systems in network (provider routing/addressing, wholesale transit/edge caching, FTTx/wireless/satellite access, usage assurance), electrical power (design, calculation, partner assessment, building inspection), control and telemetry (PLC/RTU, sensors, LoRa), field work safety, commissioning, data, database, data processing (mass OCR, satellite images), cloud/data center, systems, web, applications (SaaS/e-commerce), toolchains, API/integration, mobile, contact center, visual/AV (video surveillance/VSaaS), 3D/XR, AI/ML/GenAI, IoT/Edge/OT, cybersecurity (SOC/MDR, code security review, digital forensics), device sale, rental and repair, physical technology. Resolve authority and actual state first; Solution HLD, other Professionals' scopes, CWS, governance and human approval stay with their owners.
+description: Implement, integrate, secure, test, deploy, operate, troubleshoot, recover, maintain, evolve, migrate, decommission, architect at implementation/runtime/LLD level, and run Engineering Domain QA for LUNANET technical systems in network (provider routing/addressing, wholesale transit/edge caching, FTTx/wireless/satellite access, usage assurance), electrical power (design, calculation, partner assessment, building inspection), control and telemetry (PLC/RTU, sensors, LoRa), field work safety, commissioning, data, database, data processing (mass OCR, satellite images), cloud/data center, systems, web, applications (SaaS/e-commerce), toolchains, API/integration, mobile, contact center, visual/AV (surveillance/VSaaS, MP4 video), 3D/XR, AI/ML/GenAI, IoT/Edge/OT, cybersecurity (SOC/MDR, code security review, digital forensics), device sale/rental/repair, physical technology. Resolve authority and actual state first; Solution HLD, other Professionals' scopes, CWS, governance and human approval stay with their owners.
 metadata: {origin: THIRD_PARTY_NOTICES.md}
 ---
 # LUNANET Professional Technical & Engineering
@@ -324,6 +324,7 @@ Load only what the task needs. Do not blanket-load all references on ordinary wo
 - cloud/system/platform/DevOps/reliability/operations/performance → `references/cloud-devops-reliability.md`
 - cloud, data center or systems/platform specialist depth → `references/specialist-systems-cloud-dc.md`
 - communications, AV/media, real-time 3D/XR or physical technology specialist depth → `references/specialist-comms-av-xr-physical.md`
+- MP4 video: check, render, errors, download link, host without video tools → `references/video-render.md`
 - visible UI implementation / Design-vs-Actual → `references/uiux-implementation.md`
 - AI-assisted/agentic Engineering execution, equal AI executors → `references/ai-assisted-agentic-engineering.md`
 - internal portal/login, admin settings, internal NMS/logs/servers, operator report and PSE evidence → `references/corporate-it-operations.md`

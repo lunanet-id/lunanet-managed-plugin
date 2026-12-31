@@ -230,6 +230,7 @@ Load only the smallest required method set:
 - anti-bribery/integrity -> `references/anti-bribery-and-integrity.md`
 - employment/OH&S -> `references/employment-and-ohs-law.md`
 - Legal section of field work safety (obligations, competence matrix), digital forensics (ground, limits, evidence) and a tender qualification file (truth and rules) -> section 7 of `field-work-safety.md` and `digital-forensics.md` in `lunanet-technical-engineering`, and of `tender-qualification.md` in `lunanet-commercial-sales`
+- conditions for an AI voice and for a LUNANET video -> section "Conditions for the voice and the video" of `brand-marketing-campaigns.md` in `lunanet-commercial-sales`
 - IP/open-source/digital/media/consumer -> `references/ip-open-source-and-digital-law.md`
 - accessibility/disability/equality -> `references/accessibility-equality-law.md`
 - technology-specialist routing -> `references/technology-legal-routing.md`

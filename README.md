@@ -5,8 +5,8 @@
 # LUNANET Managed Skills
 
 <p align="center">
-  <a href="https://github.com/lunanet-id/lunanet-managed-plugin/tree/binding/5.1.0.l6"><img alt="versi: 5.1.0+5.1.0.l6" src="https://img.shields.io/static/v1?label=versi&message=5.1.0%2B5.1.0.l6&color=1f4e79"></a>
-  <a href="https://github.com/lunanet-id/lunanet-managed-plugin/tree/binding/5.1.0.l6"><img alt="binding: 5.1.0" src="https://img.shields.io/static/v1?label=binding&message=5.1.0&color=1f4e79"></a>
+  <a href="https://github.com/lunanet-id/lunanet-managed-plugin/tree/binding/5.2.0.l6"><img alt="versi: 5.2.0+5.2.0.l6" src="https://img.shields.io/static/v1?label=versi&message=5.2.0%2B5.2.0.l6&color=1f4e79"></a>
+  <a href="https://github.com/lunanet-id/lunanet-managed-plugin/tree/binding/5.2.0.l6"><img alt="binding: 5.2.0" src="https://img.shields.io/static/v1?label=binding&message=5.2.0&color=1f4e79"></a>
   <a href="https://github.com/lunanet-id/lunanet-managed-plugin/tree/main/plugins/lunanet-managed-skills/skills"><img alt="skill: 10" src="https://img.shields.io/static/v1?label=skill&message=10&color=1f4e79"></a>
   <a href="#isi"><img alt="MCP: lunanet-msp-governance" src="https://img.shields.io/static/v1?label=MCP&message=lunanet-msp-governance&color=1f4e79"></a>
   <a href="#pemasangan"><img alt="aplikasi: Claude | ChatGPT | Codex | Antigravity" src="https://img.shields.io/static/v1?label=aplikasi&message=Claude%20%7C%20ChatGPT%20%7C%20Codex%20%7C%20Antigravity&color=1f4e79"></a>
@@ -148,7 +148,7 @@ Buka [HOST-INSTRUCTION.md](HOST-INSTRUCTION.md), salin seluruh isinya (**Copy ra
 
 ## Verifikasi
 
-Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `5.1.0`. Metode A: halaman plugin juga menampilkan versi `5.1.0+5.1.0.l6` dan 10 skill.
+Di sesi baru, minta: *"Panggil `governance_get_binding`."* Hasil benar: `state` = `VALID` dan `pinnedTag` = `5.2.0`. Metode A: halaman plugin juga menampilkan versi `5.2.0+5.2.0.l6` dan 10 skill.
 
 ## Pembaruan
 
@@ -180,7 +180,7 @@ Setelah memperbarui, mulai sesi baru dan ulangi verifikasi. Metode B tidak perlu
 - `plugins/lunanet-managed-skills/bundle/skills.yaml` dan `plugins/lunanet-managed-skills/bundle/releases.yaml`: roster dan metadata rilis, byte-exact dengan binding governance.
 - [HOST-INSTRUCTION.md](HOST-INSTRUCTION.md): instruksi host, byte-exact dengan binding governance.
 
-Versi `5.1.0+5.1.0.l6` · Binding `5.1.0` · Tag `binding/5.1.0.l6`
+Versi `5.2.0+5.2.0.l6` · Binding `5.2.0` · Tag `binding/5.2.0.l6`
 
 ## Hook statis
 

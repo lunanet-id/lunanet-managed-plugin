@@ -3,7 +3,7 @@
 # (algorithm sorted-sha-path-list-v1, see bundle/releases.yaml), plus top-level release (Active Release = release tag).
 # Skill Status is a runtime fact: it comes from direct runtime evidence and is never recorded here.
 bundle: lunanet-managed-skills
-release: 5.1.0
+release: 5.2.0
 
 level1_authority:
   source: authority/
@@ -17,7 +17,7 @@ skills:
     role: Host Runtime Adapter
     default_load: required-for-lunanet-work
     skill_uri: skills://lunanet-managed-skills/lunanet-hra
-    content_sha256: e5a76f8496e8dbed65db0ab9b0fba680abc83c42ec1ed56bf07a4232980a8255
+    content_sha256: 219b0f46613eaabbc4eeb20af4ad89109ea4bd70c38b8a0d4f3f8d1c110789d3
 
   - id: lunanet-business-solutions
     directory: skills/lunanet-business-solutions
@@ -25,7 +25,7 @@ skills:
     professional_domain: 'Business & Solutions'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-business-solutions
-    content_sha256: aeb9f815ad7f3a260655f110353fac4cfb262b450921f24373c016209fb6c668
+    content_sha256: 2d7f0f7fa4f78a3080e8811f04c1e2a0b5d78ed5f333801124cfcd42039d19b5
 
   - id: lunanet-project-delivery
     directory: skills/lunanet-project-delivery
@@ -41,7 +41,7 @@ skills:
     professional_domain: 'Technical & Engineering'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-technical-engineering
-    content_sha256: faf443c9578c24f2f0eb380fd4b910e56b155a4b8ca685906f741084e12f11d6
+    content_sha256: 9b26878ab17b7a9ff8312ac01893860fc0f716c1adcdcdbe866a707e42ed0910
 
   - id: lunanet-design-uiux
     directory: skills/lunanet-design-uiux
@@ -49,7 +49,7 @@ skills:
     professional_domain: 'Design & Product UIUX'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-design-uiux
-    content_sha256: 3aa3c784178557ea5c394fc67e7ba062d9ea2242faf807a55c20b2ec8ce6edbb
+    content_sha256: 35bdc938e2f202e6549d19f96603ed72d5bd8e4afbef9a2726b3be9a12abfd89
 
   - id: lunanet-document-operations
     directory: skills/lunanet-document-operations
@@ -65,7 +65,7 @@ skills:
     professional_domain: 'Legal & Compliance'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-legal-compliance
-    content_sha256: ee31a416da1b704da9385137c2872a9ed3be830e6ec4b0ac5bc5772eb00e52ed
+    content_sha256: 9c53d306a193f3dde6251dec5858683354fd21d04448033ae40c86a70a6ab36a
 
   - id: lunanet-finance-procurement
     directory: skills/lunanet-finance-procurement
@@ -81,7 +81,7 @@ skills:
     professional_domain: 'Commercial & Sales'
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-commercial-sales
-    content_sha256: 7c725f4b3315c3e88a59bbc3883059c0bd9b9e30727c59f2e1d791c471ae5959
+    content_sha256: 36dcb614262d10ac0263f7b0f5efcf36be23499f9052d9b5b96ed5562e31118e
 
   - id: lunanet-cws-service
     directory: skills/lunanet-cws-service
@@ -89,4 +89,4 @@ skills:
     role: Operational Continuity Service Controller
     default_load: metadata-only
     skill_uri: skills://lunanet-managed-skills/lunanet-cws-service
-    content_sha256: f0859cee2e99a6db79e8dde8245056e26734477630929c60c35d11b9cc762db4
+    content_sha256: b97b946553e6fb4ba5a4fdcd1992f74a3db8bf04bac3bca5dc58ca1ac1c9c16f

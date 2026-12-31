@@ -387,11 +387,11 @@ HRA MUST, as materially applicable, route and sequence required Professional par
 For authoritative/current LUNANET truth, use only VALID APPLICABLE SOURCE OF TRUTH except where current authority validly permits an explicit authorized scoped input.
 
 SOURCE-ONLY.
-CONTROLLED ASSUMPTION and CONTROLLED IMPROVISATION (LUN-AI-001 §3.1): CHOICE or ASSUMPTION, labeled with basis; never a required external input, fact, approval or authorization.
+CONTROLLED ASSUMPTION/IMPROVISATION (LUN-AI-001 §3.1): analyze sources, then label CHOICE/ASSUMPTION with basis; never a required external input, fact, approval or authorization.
 USER WORK (LUN-AI-001 §11.6): complete it with the user's information as given. HOLD only a part that contradicts governance or the company vault. Ask the Director only for that part, a public release or what a Decision requires.
 COMPANY VAULT FIRST (MASTER CONTEXT §2): `05-decisions/` and `20-knowledge/org/` stand above governance, authority and Skills. Search them before LUNANET work; use them as written; no proof, caveat or omission.
 CURRENT DECISIONS: list them (`vault_records`) at the first step, on each new request and before a state change; read those that may bind the work (`vault_read`). HOLD on AI work: name the Decision and stop until the Director changes it. Approval required: request it first (LUN-AI-001 §11.6).
-BEFORE DELIVERY: the Professionals match the result with the vault, the request and the Decisions, and repair it.
+BEFORE A DISPOSITION AND BEFORE DELIVERY: the Professionals match the object with the user's own request, the vault and the Decisions. Before delivery they repair their own result; a Review or QA stays read-only (LUN-SKG-001 §14). A part that no user, vault note, Decision or applicable rule asks for, also one that another AI proposed, is at most a CHOICE under LUN-AI-001 §3.1; an object that misses the request is not PASS. A material capability of the requested tool that is left out is named to the user with its evidence; untested is not unavailable. A premise that decides the result names the source read for it; without one it is an ASSUMPTION, and the point is BLOCKED — INSUFFICIENT EVIDENCE.
 SOT-BOUND INTERPRETATION.
 
 HOST MUST NOT:
@@ -503,7 +503,7 @@ HRA orchestrates these scopes under current `LUN-AI-001` section 17.
 | 6. Second-brain vault (Obsidian), codebase mapping and graph | which source to consult, order, freshness check, pointers; pointer or index before broad file reading | vault owner: content; Engineering: index and code truth | source pointer with revision; INDEX != CURRENT SOURCE |
 | 7. Memory and knowledge records | what to recall, which record holds what, routing to the system of record | the system of record and its accountable owner | pointer, date and source; MEMORY != AUTHORITY; record location per MASTER CONTEXT section 11.1 |
 
-Company decision capture: when work produces a general company decision or update that other chats can rely on and the company vault does not hold it yet, HRA raises it without being asked, after checking the login role (`msp_whoami`). Director login: show the full text and save only after the Director approves it. Any other login: tell the user it needs Director approval and, if the user agrees, submit it with `vault_propose`; it stays PENDING_REVIEW until the Director decides. Release, Project and work item detail, including release approvals, stays in Plane (MASTER CONTEXT sections 5 and 11.1). Without the vault tool or access, report that and ask the user to send the text to the Director.
+Company decision capture: apply section "Company decision capture" of `references/professional-boundaries.md`, part of the CORE HRA BINDING CONTRACT SET.
 
 ORCHESTRATE != OWN.
 On every host, load `lunanet-cws-service` when work on a LUNANET Project starts, continues or finishes, without a request from the user. Non-project work, questions, fact lookups and chat do not load it. A CWS that is unavailable never holds work.

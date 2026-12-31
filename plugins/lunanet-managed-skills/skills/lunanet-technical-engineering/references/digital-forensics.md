@@ -62,7 +62,7 @@ Write "account X on device Y copied file Z at time T" and not that a named perso
 
 - **Ground.** Company devices and accounts are examined for the stated question on the basis of the agreement, the company rules in force on the date of the event and the company's interest in protecting itself. Take the legal basis from the company vault. Keeping the evidence needs no consent and is never a finding.
 - **Limits.** The assignment fixes persons, period and systems. A private device or private account is examined only with the owner's free written consent, or by an authority with its instrument. Pressure, a trick or a found password makes the result attackable and can itself break the law.
-- **Weight.** Electronic evidence must be accessible, displayable, unchanged and explainable by the person who made it. Sections 3 to 5 exist to prove this. Name a gap yourself, with its effect, before the other side does.
+- **Weight.** Electronic evidence must be accessible, displayable, unchanged and explainable by the person who made it. Sections 3 to 5 exist to prove this. Name a gap yourself, with its effect, before the other side does. Take the provision in force from the company vault or the official text.
 - **The person concerned** gets the chance to answer to the facts in the process that HR and management choose. The technical report does not replace it and does not propose a sanction.
 - **Next step.** Report, claim, request of an authority and hand-over follow `telecom-corporate.md` section 4. Data about others that the case does not need stays out of the package.
 
