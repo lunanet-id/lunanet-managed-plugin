@@ -19,7 +19,7 @@ Keep principle, normative rule, implementation mapping and acceptance criterion 
 
 Every material experience jointly expresses five pillars. No single pillar justifies breaking usability, accessibility, product truth or higher authority, and none may be traded away to maximize another.
 
-Depth, light, shadow, gradient, texture, realistic imagery and strong type are legitimate means in every context, used in proportion; the brand's Design System sets how much each context carries. A flat, stiff or template-like result is a defect even when every rule below is met. The pillars and the design laws direct expression; they are never a reason to remove it.
+Depth, light, shadow, gradient, texture, imagery and strong type are legitimate means in every context, used in proportion; the brand's Design System sets how much each context carries. A flat, stiff or template-like result is a defect even when every rule below is met. The pillars and the design laws direct expression; they are never a reason to remove it.
 
 ### Super High Modern
 A modern experience feels current and refined: it adapts and responds to its context, shows its state, scales through a system and still works the way users already expect.

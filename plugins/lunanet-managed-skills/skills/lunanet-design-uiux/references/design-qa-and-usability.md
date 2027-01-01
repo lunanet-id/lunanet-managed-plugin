@@ -27,7 +27,7 @@ Apply proportionally to the exact assessed scope:
 8. Interaction / Action Hierarchy / Overlays / Motion / State / Recovery
 9. Screen / Visual Information / Data Experience, sustained use and density
 10. Brand alignment, color and tonality, supported-theme behavior (Light and Dark completeness and parity where both are supported)
-11. Foundation / Design System conformance, including its visual language: depth, light, realistic imagery and composition at the level the context calls for
+11. Foundation / Design System conformance, including its visual language: depth, light, the image style set for the design type, and composition at the level the context calls for
 12. Responsive / Adaptive / Input Modes
 13. Accessibility / Inclusive Design / Human Factors
 14. Content / Localization / State / Recovery / Trust
