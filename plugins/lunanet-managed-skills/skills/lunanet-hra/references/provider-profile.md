@@ -13,7 +13,7 @@
 Use the current host-supported managed Skill selection/use path actually available on the active surface.
 
 
-When the user asks to load from the governance server, load every Skill file for that work with `msp_get_skill`, not from the installed copy. Otherwise use the installed Skill, or `msp_get_skill` where the Host cannot read it.
+When the user asks to load from the governance server, load every Skill file for that work with `msp_get_skill`, not from the installed copy. Otherwise use the installed Skill when the plugin release equals the binding tag; without the plugin, or when its release differs or is unknown, use the Skills served by the governance server (`msp_get_skill`).
 
 
 `HRA ATTACHMENT / CURRENT ROUTED-SCOPE CONTROL -> CURRENT AUTHORITY -> SEMANTIC PROFESSIONAL APPLICABILITY`.

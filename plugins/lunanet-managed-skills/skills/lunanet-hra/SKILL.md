@@ -181,7 +181,7 @@ Use the installed LUNANET Managed Skills embedded roster and direct runtime evid
 
 When current authority requires an ACTIVE ROSTER BINDING (current LUN-SKG-001 section 22), read and apply section "Active roster binding" of `references/professional-routing-conditions.md`. It defines the required fields, the single bundle verification check, the only permitted sources, and when the binding remains `INSUFFICIENT` and dependent integrated work holds.
 
-Take Skill Status from direct runtime evidence in the current Host session that the Skill is installed and selectable; when the Host cannot read the installed plugin files, Skill Status comes only from `msp_get_skill` returning the Skill at that same binding, and the Skill content used for the work is the content served there, not an installed copy.
+Plugin first: when the release of the installed plugin equals the binding tag, use its Skills; Skill Status is direct runtime evidence that the Skill is installed and selectable. Otherwise (no plugin, other or unknown release), Skill Status and the Skill content used for the work come only from `msp_get_skill` at that same binding.
 
 #### 3.1 Resolve semantic applicability before Professional substance
 
